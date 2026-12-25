@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 8: Sports and Games — Tiếng Anh 6 · Lớp 6A03</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-2" class="khtn-page antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="flex items-center gap-2 font-extrabold text-base"><span>📗</span><span>Unit 8 · Sports and Games</span></div>
+      <div class="khtn-header-actions">
+        <button type="button" id="themeToggle" class="khtn-icon-btn" aria-pressed="false" title="Đổi giao diện Sáng / Tối"><span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel" class="khtn-btn-text">Tối</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <header class="khtn-surface p-5 flex flex-wrap items-center justify-between gap-3" style="border-top: 3px solid var(--page-accent);">
+      <div class="space-y-1">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">📗 Tiếng Anh 6 Tập 2 · Unit 8 · Nguyên lý gốc &amp; Nâng cao NSHM</div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">Unit 8: Sports and Games</h1>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <span id="chStarStatus" class="px-3.5 py-2 rounded-full text-sm font-extrabold khtn-surface-soft khtn-nums">Chưa làm Quiz (0/5 ⭐)</span>
+        <button id="u08ShareBtn" type="button" onclick="window.copyShareLink && window.copyShareLink('u08ShareBtn')" class="khtn-cta-subtle min-h-[44px]">🔗 Chia sẻ</button>
+      </div>
+    </header>
+
+    <section id="panel-ly-thuyet" class="space-y-5"><div id="chTheoryMount" class="space-y-5"></div></section>
+
+    <section id="panel-lab" class="hidden space-y-5" aria-label="Phòng Lab Trục Thời Gian Quá Khứ Đơn và Máy Soi Đuôi ed">
+      <div class="khtn-masthead space-y-1.5">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 PHÒNG LAB TƯƠNG TÁC SVG · PAST SIMPLE &amp; -ED LAB</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Trục Thời Gian Quá Khứ Đơn &amp; Máy Soi Đuôi -ed</h2>
+        <p class="text-base khtn-muted">Chọn Động từ và Thể câu (+ / − / ?) để thấy <strong>nam châm did</strong> hút sạch đuôi <strong>-ed / V2</strong> trả về nguyên thể và soi đèn <strong>3 nhóm phát âm -ed (/ɪd/ · /t/ · /d/)</strong>!</p>
+      </div>
+      <div class="khtn-lab-split">
+        <div class="khtn-lab-stage">
+          <svg id="u08LabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 326" class="w-full h-auto" role="img" aria-label="Sơ đồ Trục Thời Gian Quá Khứ Đơn, nam châm did và 3 nhóm phát âm đuôi ed"></svg>
+          <div class="w-full flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div id="u08LabSentence" class="text-base sm:text-lg font-extrabold" style="color: var(--page-accent);">Duong played table tennis yesterday.</div>
+            <button id="u08LabSpeakBtn" type="button" class="khtn-cta min-h-[44px]">🔊 Nghe câu mẫu (en-US)</button>
+          </div>
+        </div>
+        <div class="khtn-lab-controls">
+          <div class="khtn-surface p-4 space-y-3">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">1. Chọn Động từ (Có quy tắc &amp; Bất quy tắc)</div>
+            <div id="u08VerbGroup" class="grid grid-cols-2 gap-2">
+              <button type="button" data-verb="play" class="khtn-seg-btn border khtn-divider is-active">play (/d/)</button>
+              <button type="button" data-verb="watch" class="khtn-seg-btn border khtn-divider">watch (/t/)</button>
+              <button type="button" data-verb="want" class="khtn-seg-btn border khtn-divider">want (/ɪd/)</button>
+              <button type="button" data-verb="stop" class="khtn-seg-btn border khtn-divider">stop (/t/ · pp)</button>
+              <button type="button" data-verb="win" class="khtn-seg-btn border khtn-divider">win (V2: won)</button>
+              <button type="button" data-verb="go" class="khtn-seg-btn border khtn-divider">go (V2: went)</button>
+            </div>
+            <div class="text-sm font-extrabold pt-1" style="color: var(--page-accent);">2. Chọn Thể câu (+ / − / ?)</div>
+            <div id="u08FormGroup" class="khtn-seg-group w-full justify-between">
+              <button type="button" data-form="pos" class="khtn-seg-btn flex-1 is-active">+ Khẳng định</button>
+              <button type="button" data-form="neg" class="khtn-seg-btn flex-1">− Phủ định</button>
+              <button type="button" data-form="que" class="khtn-seg-btn flex-1">? Nghi vấn</button>
+            </div>
+            <div class="text-sm khtn-muted pt-1">Mẹo: Chuyển qua <strong>− Phủ định</strong> hoặc <strong>? Nghi vấn</strong> để xem nam châm <strong>did</strong> hút biến đuôi quá khứ ngay trước mắt!</div>
+          </div>
+          <div id="u08LabReadout" class="khtn-lab-readout"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-tu-luan" class="hidden space-y-5"><div id="chEssayMount" class="space-y-5"></div></section>
+    <section id="panel-quiz" class="hidden space-y-5"><div id="chQuizMount" class="space-y-5"></div></section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u08-data.js"></script>
+  <script src="assets/data/adv/u08-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var VERBS = {
+        play:  { past: 'played',  ed: 'd',  ipa: '/pleɪd/',  comp: 'table tennis yesterday', rule: 'Kết thúc bằng nguyên âm /eɪ/ (hữu thanh) → thêm -ed đọc /d/.' },
+        watch: { past: 'watched', ed: 't',  ipa: '/wɒtʃt/',  comp: 'the football match last night', rule: 'Kết thúc bằng âm vô thanh /tʃ/ → thêm -ed đọc /t/.' },
+        want:  { past: 'wanted',  ed: 'id', ipa: '/ˈwɒntɪd/', comp: 'to join the karate club', rule: 'Kết thúc bằng âm /t/ → thêm -ed đọc thành thêm 1 âm tiết /ɪd/!' },
+        stop:  { past: 'stopped', ed: 't',  ipa: '/stɒpt/',  comp: 'running after the marathon', rule: '1 âm tiết phụ-nguyên-phụ → gấp đôi p (stopped) và âm cuối /p/ vô thanh nên đọc /t/.' },
+        win:   { past: 'won',     ed: 'ir', ipa: '/wʌn/',    comp: 'the chess contest yesterday', rule: 'Động từ BẤT QUY TẮC: win → won (tuyệt đối không thêm -ed thành winned!).' },
+        go:    { past: 'went',    ed: 'ir', ipa: '/went/',   comp: 'swimming last Sunday', rule: 'Động từ BẤT QUY TẮC: go → went (không thêm -ed); khi có did trả về go!' }
+      };
+      var lab = { verb: 'play', form: 'pos', sentence: '' };
+      function escXml(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+      function buildData() {
+        var v = VERBS[lab.verb], blocks = [], explain = '', magnet = false;
+        if (lab.form === 'pos') {
+          blocks = [
+            { l: 'Chủ ngữ', t: 'Duong', c: 'var(--page-accent)' },
+            { l: v.ed === 'ir' ? 'Bất quy tắc V2!' : 'V-ed (' + v.ipa + ')', t: v.past, c: 'var(--ok)' },
+            { l: 'Bổ ngữ & Mốc quá khứ', t: v.comp + '.', c: 'var(--muted)' }
+          ];
+          explain = 'Ở thể <strong>Khẳng định (+)</strong>, động từ chia quá khứ thành <strong>' + v.past + ' ' + v.ipa + '</strong>. ' + v.rule;
+        } else if (lab.form === 'neg') {
+          magnet = true;
+          blocks = [
+            { l: 'Chủ ngữ', t: 'Duong', c: 'var(--page-accent)' },
+            { l: '🧲 Nam châm DID', t: 'didn\'t', c: 'var(--active-beacon)' },
+            { l: 'Trả về V-inf!', t: lab.verb, c: 'var(--ok)' },
+            { l: 'Bổ ngữ', t: v.comp + '.', c: 'var(--muted)' }
+          ];
+          explain = 'Nam châm <strong>didn\'t</strong> đã hút sạch dấu quá khứ của <em>' + v.past + '</em> → động từ lập tức quay về nguyên thể <strong>' + lab.verb + '</strong> (cấm viết <em>didn\'t ' + v.past + '</em>!).';
+        } else {
+          magnet = true;
+          blocks = [
+            { l: '🧲 Nam châm DID', t: 'Did', c: 'var(--active-beacon)' },
+            { l: 'Chủ ngữ', t: 'Duong', c: 'var(--page-accent)' },
+            { l: 'Trả về V-inf!', t: lab.verb, c: 'var(--ok)' },
+            { l: 'Bổ ngữ', t: v.comp + '?', c: 'var(--muted)' }
+          ];
+          explain = 'Đảo nam châm <strong>Did</strong> lên đầu câu hỏi → động từ chính quay về nguyên thể <strong>' + lab.verb + '</strong> (cấm viết <em>Did Duong ' + v.past + '?</em>!).';
+        }
+        return { v: v, blocks: blocks, sentence: blocks.map(function (b) { return b.t; }).join(' '), explain: explain, magnet: magnet };
+      }
+
+      function renderLab() {
+        var svg = document.getElementById('u08LabSvg');
+        if (!svg) return;
+        var d = buildData(), v = d.v, n = d.blocks.length, gap = 10;
+        var wLast = n === 3 ? 252 : 210, wEach = Math.floor((556 - wLast - gap * (n - 1)) / (n - 1)), x = 22;
+        var blocksSvg = d.blocks.map(function (b, i) {
+          var bw = i === n - 1 ? wLast : wEach, cx = x + Math.round(bw / 2);
+          var out = '<rect x="' + x + '" y="96" width="' + bw + '" height="88" rx="12" fill="var(--surface)" stroke="' + b.c + '" stroke-width="2"/>' +
+            '<text x="' + cx + '" y="120" text-anchor="middle" font-size="11" font-weight="800" fill="' + b.c + '">' + escXml(b.l) + '</text>' +
+            '<text x="' + cx + '" y="158" text-anchor="middle" font-size="' + (i === n - 1 ? '13' : '18') + '" font-weight="800" fill="var(--ink)">' + escXml(b.t) + '</text>';
+          x += bw + gap;
+          return out;
+        }).join('');
+        var magnetBar = d.magnet
+          ? '<rect x="22" y="192" width="556" height="28" rx="8" fill="var(--surface-soft)" stroke="var(--active-beacon)" stroke-width="1.3"/><text x="300" y="210" text-anchor="middle" font-size="12" font-weight="800" fill="var(--active-beacon)">🧲 NAM CHÂM DID ĐANG BẬT: Hút ' + escXml(v.past) + ' → trả về nguyên thể ' + escXml(lab.verb) + '!</text>'
+          : '<rect x="22" y="192" width="556" height="28" rx="8" fill="var(--surface-soft)" stroke="var(--ok)" stroke-width="1.3"/><text x="300" y="210" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ok)">✓ KHÔNG CÓ DID (THỂ KHẲNG ĐỊNH): Chia trực tiếp ' + escXml(lab.verb + ' → ' + v.past + ' ' + v.ipa) + '</text>';
+        var edGroups = [
+          { k: 'id', title: '/ɪd/ · Sau /t, d/', ex: 'wanted · started · needed', c: 'var(--active-beacon)' },
+          { k: 't',  title: '/t/ · Sau âm vô thanh', ex: 'watched · stopped · laughed', c: 'var(--ok)' },
+          { k: 'd',  title: '/d/ · Hữu thanh còn lại', ex: 'played · scored · cycled', c: 'var(--page-accent)' }
+        ];
+        var edSvg = v.ed === 'ir'
+          ? '<rect x="22" y="242" width="556" height="66" rx="12" fill="var(--surface-soft)" stroke="var(--active-beacon)" stroke-width="1.8"/>' +
+            '<text x="300" y="269" text-anchor="middle" font-size="13" font-weight="800" fill="var(--active-beacon)">⚡ ĐỘNG TỪ BẤT QUY TẮC (V2): ' + escXml(lab.verb.toUpperCase() + ' → ' + v.past.toUpperCase() + ' ' + v.ipa) + '</text>' +
+            '<text x="300" y="292" text-anchor="middle" font-size="12" fill="var(--ink)">Không thuộc 3 nhóm thêm -ed — nhớ bảng bất quy tắc Unit 8 (win-won, go-went, eat-ate, take-took)!</text>'
+          : edGroups.map(function (g, idx) {
+              var gx = 22 + idx * 189, active = v.ed === g.k;
+              return '<rect x="' + gx + '" y="242" width="178" height="66" rx="11" fill="' + (active ? 'var(--surface)' : 'var(--surface-soft)') + '" stroke="' + (active ? g.c : 'var(--border)') + '" stroke-width="' + (active ? '2.4' : '1.2') + '"/>' +
+                '<text x="' + (gx + 89) + '" y="266" text-anchor="middle" font-size="12.5" font-weight="800" fill="' + (active ? g.c : 'var(--muted)') + '">' + (active ? '★ ' : '') + escXml(g.title) + '</text>' +
+                '<text x="' + (gx + 89) + '" y="290" text-anchor="middle" font-size="11.5" font-weight="' + (active ? '800' : '600') + '" fill="var(--ink)">' + escXml(g.ex) + '</text>';
+            }).join('');
+        svg.innerHTML = '<rect x="6" y="6" width="588" height="314" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>' +
+          '<text x="24" y="30" font-size="12.5" font-weight="800" fill="var(--page-accent)">TRỤC THỜI GIAN: QUÁ KHỨ ĐƠN (ĐÃ KẾT THÚC HẲN TRONG QUÁ KHỨ)</text>' +
+          '<line x1="48" y1="54" x2="552" y2="54" stroke="var(--border)" stroke-width="3"/>' +
+          '<circle cx="140" cy="54" r="10" fill="var(--active-beacon)"/><text x="140" y="79" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--active-beacon)">PAST (yesterday / last / ago)</text>' +
+          '<circle cx="320" cy="54" r="6" fill="var(--muted)"/><text x="320" y="79" text-anchor="middle" font-size="11" fill="var(--muted)">NOW</text>' +
+          '<circle cx="500" cy="54" r="6" fill="var(--muted)"/><text x="500" y="79" text-anchor="middle" font-size="11" fill="var(--muted)">FUTURE</text>' +
+          blocksSvg + magnetBar +
+          '<text x="24" y="235" font-size="11.5" font-weight="800" fill="var(--muted)">MÁY SOI 3 NHÓM PHÁT ÂM ĐUÔI -ED (TỰ SÁNG ĐÈN THEO ĐỘNG TỪ):</text>' + edSvg;
+        lab.sentence = d.sentence;
+        document.getElementById('u08LabSentence').textContent = d.sentence;
+        document.getElementById('u08LabReadout').innerHTML = '<strong>🔑 Nguyên lý Quá khứ đơn đang chạy:</strong> ' + d.explain;
+      }
+
+      function bindGroup(sel, attr, key) {
+        document.querySelectorAll(sel).forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            lab[key] = btn.getAttribute(attr);
+            document.querySelectorAll(sel).forEach(function (b) { b.classList.toggle('is-active', b === btn); });
+            renderLab();
+          });
+        });
+      }
+
+      function initLab() {
+        bindGroup('#u08VerbGroup [data-verb]', 'data-verb', 'verb');
+        bindGroup('#u08FormGroup [data-form]', 'data-form', 'form');
+        var spk = document.getElementById('u08LabSpeakBtn');
+        if (spk) spk.addEventListener('click', function () { if (window.startTTS) window.startTTS('u08-lab-en', 'Past Simple Lab', lab.sentence, 'en-US'); });
+        if (window.SubjectProgress && window.SubjectProgress.markNodeVisited) window.SubjectProgress.markNodeVisited('u08-lt');
+        renderLab();
+      }
+
+      window.ChapterEngine.init({
+        id: 'u08', code: 'Unit 8', title: 'Sports and Games',
+        principleTitle: 'Trục Quá khứ đơn, Nam châm DID & Câu mệnh lệnh thẳng gọn',
+        principle: 'Quá khứ đơn khóa chặt mọi việc đã kết thúc bằng <strong>was / were</strong> hoặc <strong>V-ed / V2</strong> — hễ câu phủ định hoặc nghi vấn gọi nam châm <strong>did / didn\'t</strong> thì động từ lập tức quay về <strong>nguyên thể (V-inf)</strong>; còn Câu mệnh lệnh mở đầu thẳng bằng <strong>V-inf</strong> hoặc <strong>Don\'t / Never + V-inf</strong>.',
+        bridge: {
+          prev: { label: 'Unit 7 · Television', href: 'unit-07-television.html' },
+          next: { label: 'Unit 9 · Cities of the World', href: 'unit-09-cities-of-the-world.html' },
+          why: 'Bước từ Hiện tại & Liên từ (Unit 7) sang trục thời gian Quá khứ đơn và Câu mệnh lệnh, đặt nền móng đối chiếu với Tương lai đơn (Unit 10) và năng lực quá khứ could (Unit 12).'
+        },
+        lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u08) || [],
+        formulaHeading: '🙈 Bảng Quy tắc Vàng Unit 8 — Chế độ Che ô tự kiểm tra',
+        formulaCols: ['Trọng tâm Unit 8', 'Công thức / Quy tắc chuẩn', 'Ví dụ & Ghi nhớ nhanh'],
+        formulaTable: [
+          ['Quá khứ đơn: To Be', 'I / He / She / It → was / wasn\'t<br/>You / We / They → were / weren\'t · Hỏi: Was/Were + S...?', 'There was a match last night.<br/>Were you at the gym?'],
+          ['Quá khứ đơn: Động từ thường', '(+) S + V-ed / V2 · (−) S + didn\'t + V-inf<br/>(?) Did + S + V-inf? (Nam châm did hút đuôi!)', 'I played chess and won.<br/>I didn\'t see you. · Did you sleep?'],
+          ['3 Nhóm phát âm đuôi -ed', '• /ɪd/ sau âm /t, d/<br/>• /t/ sau âm vô thanh /p, k, f, s, ʃ, tʃ/ · /d/ còn lại', 'wanted /ɪd/ · watched, stopped /t/<br/>played, scored /d/'],
+          ['Câu mệnh lệnh (Imperatives)', '(+) V-inf (+ please)<br/>(−) Don\'t / Do not / Never + V-inf', 'Chew it. / Tidy up your room.<br/>Don\'t swallow it. / Don\'t miss!'],
+          ['play / do / go & Bẫy NSHM', 'play (bóng/đấu) · do (karate, aerobics) · go (-ing)<br/>equipment (0 -s) · prefer V-ing to V-ing · free entry', 'do karate · go cycling<br/>The equipment is great.']
+        ],
+        traps: [
+          { title: 'Đã mượn did / didn\'t nhưng vẫn giữ V-ed / V2', wrong: 'I didn\'t saw you at the gym. / Did you went swimming yesterday?', right: 'Nam châm <strong>did / didn\'t</strong> trả động từ về nguyên thể: <strong>I didn\'t see you... / Did you go swimming...?</strong>' },
+          { title: 'Thêm "-s" vào equipment và chia sai play / do / go', wrong: 'The sports equipments are great. / Duong plays karate and does cycling.', right: '<strong>equipment</strong> không đếm được (0 -s, chia <em>is</em>); võ &amp; bài tập dùng <strong>do karate</strong>, môn <em>-ing</em> dùng <strong>go cycling</strong>.' },
+          { title: 'Mệnh lệnh phủ định sai cấu trúc & Bẫy prefer ... than', wrong: 'No park here! / Not touch the dog! / I prefer playing sports than surfing.', right: 'Mệnh lệnh phủ định dùng <strong>Don\'t + V-inf</strong> (<em>Don\'t park here!</em>); thích hơn dùng <strong>prefer V-ing TO V-ing</strong>.' }
+        ],
+        essays: [
+          {
+            id: 'u08-es-1', level: 'basic', badge: 'Chuẩn SGK · Writing tr. 23',
+            title: 'Viết đoạn văn ngắn (40–50 từ) về môn thể thao hoặc trò chơi yêu thích theo đủ 5 câu hỏi gợi ý SGK.',
+            hint: 'Trả lời đủ 5 ý: Tên môn → Số người chơi → Tần suất chơi → Dụng cụ cần thiết → Lý do yêu thích (chia ở Hiện tại đơn).',
+            steps: [
+              '<strong>Bước 1 (Tên &amp; Số người):</strong> <em>My favourite sport is football. It is a popular team sport with eleven players on each team.</em>',
+              '<strong>Bước 2 (Tần suất &amp; Dụng cụ):</strong> <em>I usually play football with my classmates three times a week. We only need a ball and sports shoes.</em>',
+              '<strong>Bước 3 (Lý do):</strong> <em>I love it because it helps me stay fit, healthy, and learn teamwork.</em> (49 từ — chuẩn barem!)'
+            ]
+          },
+          {
+            id: 'u08-es-2', level: 'adv', badge: 'Nâng cao NSHM Q2 · Biến đổi câu 9–10đ',
+            title: 'Viết lại 4 câu chuẩn đề NSHM Q2: (1) She started playing tennis when she was eight. (SINCE) · (2) She last went to the cinema two years ago. (WAS) · (3) James first played cricket when he was ten. And now he is eighteen. (AGO) · (4) "Don\'t forget to lock the door," my mother said to me. (REMINDED)',
+            hint: 'Dùng HTHT + since; The last time ... was ...; tự trừ 18 − 10 = 8 năm; và cấu trúc remind sb to V.',
+            steps: [
+              '<strong>Câu 1:</strong> Đổi <em>started playing ... when</em> sang HTHT + <em>since</em> → <strong>She has played tennis since she was eight.</strong>',
+              '<strong>Câu 2:</strong> Mẫu <em>The last time S + V2 + was + time ago</em> → <strong>The last time she went to the cinema was two years ago.</strong>',
+              '<strong>Câu 3:</strong> Trừ số năm (18 − 10 = 8) → <strong>James first played cricket eight years ago.</strong>',
+              '<strong>Câu 4:</strong> Đổi lời nhắc <em>Don\'t forget to V</em> sang <em>remind sb to V</em> → <strong>My mother reminded me to lock the door.</strong>'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Phát âm & Trọng âm', q: 'Chọn đáp án chứa từ có trọng âm rơi vào âm tiết KHÁC với ba từ còn lại:', opts: ['biology', 'geography', 'literature', 'gymnastics'], ans: 2, exp: '<strong>\'literature</strong> nhấn trọng âm <strong>1</strong>, còn <em>bi\'ology, ge\'ography, gym\'nastics</em> đều nhấn âm <strong>2</strong>.' },
+          { tag: 'Nam châm DID & Be', q: 'There ________ an exciting match last night, so Minh ________ to bed early. ________ it too?', opts: ['was – didn\'t go – Did you watch', 'were – didn\'t went – Did you watch', 'was – didn\'t went – Were you watch', 'is – didn\'t go – Did you watched'], ans: 0, exp: '<em>an exciting match</em> số ít quá khứ dùng <strong>was</strong>; sau nam châm <strong>didn\'t / Did</strong> động từ quay về nguyên thể: <strong>didn\'t go</strong> và <strong>Did you watch</strong>.' },
+          { tag: 'Imperatives & HTTD', q: '________ this amazing space exhibition! And be quiet — the lecturer ________ about our solar system right now.', opts: ['Not miss – talks', 'Don\'t miss – is talking', 'No miss – is talking', 'Don\'t missing – talks'], ans: 1, exp: 'Câu mệnh lệnh phủ định dùng <strong>Don\'t + V-inf</strong> (<em>Don\'t miss</em>), và lệnh <em>Be quiet</em> kéo theo Hiện tại tiếp diễn (<strong>is talking</strong>).' },
+          { tag: 'Word Form & Equipment', q: 'Our gym has great sports ________, and every ________ in the race must show good ________.', opts: ['equipments – competition – sportsman', 'equipment – competitor – sportsmanship', 'equipment – competitive – championship', 'equipments – competitor – sportsmanship'], ans: 1, exp: '<strong>equipment</strong> không thêm <em>-s</em>; người thi đấu là <strong>competitor</strong>; tinh thần thể thao thượng võ là <strong>sportsmanship</strong>.' },
+          { tag: 'Biến đổi NSHM Q2', q: 'Nam started playing badminton when he was nine. Now he is fourteen. Chọn câu viết lại ĐÚNG chuẩn NSHM:', opts: ['Nam has started playing badminton since he was nine.', 'Nam first played badminton fourteen years ago.', 'Nam has played badminton since he was nine.', 'Nam played badminton for five years since he was nine.'], ans: 2, exp: 'Công thức chuẩn NSHM: <em>started V-ing when S + V2</em> ↔ <strong>has/have + V3 + since + S + V2</strong> → <strong>Nam has played badminton since he was nine.</strong> (Nếu dùng <em>ago</em> thì 14 − 9 = <em>five years ago</em>.)' }
+        ],
+        onLabInit: initLab,
+        onLabShow: function () { if (window.SubjectProgress && window.SubjectProgress.markNodeVisited) window.SubjectProgress.markNodeVisited('u08-lab'); renderLab(); }
+      });
+    })();
+  </script>
+</body>
+</html>

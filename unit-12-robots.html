@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 12: Robots · Tiếng Anh 6 (Lớp 6A03)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-2" class="khtn-page antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="khtn-legacy-header-left flex items-center gap-2 min-w-0">
+        <a href="index.html" class="khtn-cta-subtle min-h-[40px]">← Bản đồ Tiếng Anh 6</a>
+      </div>
+      <div class="flex items-center gap-2 ml-auto shrink-0">
+        <span id="chStarStatus" class="khtn-star-pill" aria-live="polite">⭐ 0 / 5 sao</span>
+        <button id="shareBtn" type="button" onclick="copyShareLink('shareBtn')" class="khtn-cta-subtle min-h-[40px] text-sm">🔗 Chia sẻ</button>
+        <button id="themeToggle" type="button" class="khtn-cta-subtle min-h-[40px] text-sm" aria-pressed="false">
+          <span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <!-- CHẶNG 1: LÝ THUYẾT & ÔN NHANH 5 PHÚT -->
+    <section id="panel-ly-thuyet" class="space-y-6">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <!-- CHẶNG 2: LAB TƯƠNG TÁC SVG (SPLIT-WORKBENCH) -->
+    <section id="panel-lab" class="hidden space-y-5">
+      <div class="khtn-masthead space-y-2">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 Phòng Lab Tương Tác SVG · Unit 12 · Robots</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Đấu Trường 3 Robot &amp; Trục Năng Lực (Superlative &amp; Ability Lab)</h2>
+        <p class="text-base khtn-muted">Chọn tiêu chí so sánh để xem Robot vô địch nâng cúp phát sáng và sinh ngay câu <strong>So sánh nhất</strong> + câu biến đổi <strong>No robot is...</strong>; sau đó kéo trục thời gian <strong>2015 → Now → 2035</strong> để nắm chắc <strong>Nguyên lý</strong> <em>could / can / will be able to</em>!</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-lab-stage">
+          <svg id="robotLabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 378" role="img" aria-label="Đấu trường 3 robot so sánh nhất và trục năng lực theo thời gian" class="w-full h-auto">
+            <rect x="6" y="6" width="548" height="366" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <rect x="18" y="16" width="524" height="214" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="32" y="38" font-size="13" font-weight="800" fill="var(--muted)">PHẦN 1 · ĐẤU TRƯỜNG 3 ROBOT (SUPERLATIVE PODIUM)</text>
+            <g id="labTrophy" transform="translate(442, 46)">
+              <circle cx="0" cy="14" r="18" fill="var(--ok)" opacity="0.2"/>
+              <path d="M -10 6 L 10 6 L 7 18 L -7 18 Z" fill="var(--ok)" stroke="var(--ink)" stroke-width="1.5"/>
+              <rect x="-3" y="18" width="6" height="6" fill="var(--ok)"/>
+              <rect x="-8" y="24" width="16" height="4" rx="2" fill="var(--ink)"/>
+              <text x="0" y="15" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">#1</text>
+            </g>
+            <!-- Robot Alpha -->
+            <g id="robCardAlpha">
+              <rect id="robBoxAlpha" x="32" y="76" width="146" height="84" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+              <rect x="46" y="92" width="32" height="24" rx="6" fill="var(--muted)"/>
+              <circle cx="56" cy="104" r="3" fill="#FFFFFF"/>
+              <circle cx="68" cy="104" r="3" fill="#FFFFFF"/>
+              <rect x="48" y="120" width="28" height="26" rx="5" fill="var(--page-accent)" opacity="0.85"/>
+              <text x="90" y="102" font-size="15" font-weight="800" fill="var(--ink)">Alpha</text>
+              <text id="robStatAlpha" x="90" y="124" font-size="14" font-weight="800" fill="var(--page-accent)">90 cm</text>
+              <text x="90" y="144" font-size="12" font-weight="600" fill="var(--muted)">Home bot</text>
+            </g>
+            <!-- Robot Beta -->
+            <g id="robCardBeta">
+              <rect id="robBoxBeta" x="206" y="76" width="148" height="84" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+              <rect x="220" y="88" width="34" height="26" rx="6" fill="var(--muted)"/>
+              <circle cx="231" cy="101" r="3" fill="#FFFFFF"/>
+              <circle cx="243" cy="101" r="3" fill="#FFFFFF"/>
+              <rect x="220" y="118" width="34" height="28" rx="6" fill="var(--active-beacon)" opacity="0.85"/>
+              <text x="266" y="102" font-size="15" font-weight="800" fill="var(--ink)">Beta</text>
+              <text id="robStatBeta" x="266" y="124" font-size="14" font-weight="800" fill="var(--page-accent)">125 cm</text>
+              <text x="266" y="144" font-size="12" font-weight="600" fill="var(--muted)">AI Teacher</text>
+            </g>
+            <!-- Robot Giga -->
+            <g id="robCardGiga">
+              <rect id="robBoxGiga" x="382" y="76" width="146" height="84" rx="12" fill="var(--surface)" stroke="var(--ok)" stroke-width="2.5"/>
+              <rect x="396" y="84" width="36" height="28" rx="7" fill="var(--ok)"/>
+              <circle cx="408" cy="98" r="3.5" fill="#FFFFFF"/>
+              <circle cx="420" cy="98" r="3.5" fill="#FFFFFF"/>
+              <rect x="394" y="116" width="40" height="32" rx="6" fill="var(--ok)" opacity="0.88"/>
+              <text x="444" y="102" font-size="15" font-weight="800" fill="var(--ink)">Giga</text>
+              <text id="robStatGiga" x="444" y="124" font-size="14" font-weight="800" fill="var(--ok)">160 cm</text>
+              <text x="444" y="144" font-size="12" font-weight="600" fill="var(--muted)">Worker bot</text>
+            </g>
+            <rect x="32" y="168" width="496" height="52" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.3"/>
+            <text id="labSupEn" x="46" y="190" font-size="15" font-weight="800" fill="var(--ink)">Giga is the tallest of the three robots.</text>
+            <text id="labSupAlt" x="46" y="211" font-size="13.5" font-weight="700" fill="var(--page-accent)">↔ NSHM: No robot here is taller than Giga.</text>
+
+            <!-- PHẦN 2: TRỤC NĂNG LỰC -->
+            <rect x="18" y="240" width="524" height="120" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="32" y="262" font-size="13" font-weight="800" fill="var(--muted)">PHẦN 2 · TRỤC NĂNG LỰC THEO THỜI GIAN (COULD → CAN → WILL BE ABLE TO)</text>
+            <line x1="76" y1="286" x2="484" y2="286" stroke="var(--border)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="76" cy="286" r="7" fill="var(--muted)"/>
+            <circle cx="280" cy="286" r="7" fill="var(--muted)"/>
+            <circle cx="484" cy="286" r="7" fill="var(--muted)"/>
+            <circle id="labTimeGlow" cx="484" cy="286" r="14" fill="var(--ok)" opacity="0.22"/>
+            <circle id="labTimeDot" cx="484" cy="286" r="8.5" fill="var(--ok)" stroke="var(--surface)" stroke-width="2"/>
+            <rect id="labTimeBadge" x="32" y="304" width="144" height="44" rx="10" fill="var(--ok)"/>
+            <text id="labTimeForm" x="104" y="331" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">will be able to</text>
+            <rect x="188" y="304" width="340" height="44" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.3"/>
+            <text id="labTimeEn" x="202" y="323" font-size="14" font-weight="800" fill="var(--ink)">In 2035, robots will be able to guard our house.</text>
+            <text id="labTimeVi" x="202" y="341" font-size="12.5" font-weight="600" fill="var(--muted)">Năm 2035, robot sẽ có thể canh giữ ngôi nhà của mình.</text>
+          </svg>
+          <div class="flex flex-wrap justify-center gap-2.5 w-full pt-1">
+            <button id="labSpeakSup" type="button" class="khtn-cta min-h-[44px] text-sm">🔊 Nghe câu So sánh nhất (en-US)</button>
+            <button id="labSpeakTime" type="button" class="khtn-cta-subtle min-h-[44px] text-sm">🔊 Nghe câu Năng lực (en-US)</button>
+          </div>
+        </div>
+
+        <div class="khtn-lab-controls">
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🏆 Bước 1 · Chọn tiêu chí thi đấu 3 Robot</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-stat-key="height" class="khtn-cta min-h-[44px] text-sm">📏 Height (Chiều cao)</button>
+              <button type="button" data-stat-key="weight" class="khtn-cta-subtle min-h-[44px] text-sm">⚖️ Weight (Cân nặng)</button>
+              <button type="button" data-stat-key="price" class="khtn-cta-subtle min-h-[44px] text-sm">💰 Price (Giá tiền)</button>
+              <button type="button" data-stat-key="smart" class="khtn-cta-subtle min-h-[44px] text-sm">🧠 Smartness (Thông minh)</button>
+            </div>
+          </div>
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">⏱️ Bước 2 · Chọn mốc thời gian năng lực</div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <button type="button" data-time-key="past" class="khtn-cta-subtle min-h-[44px] text-sm">⏪ 2015 (could)</button>
+              <button type="button" data-time-key="now" class="khtn-cta-subtle min-h-[44px] text-sm">⏱️ Now (can)</button>
+              <button type="button" data-time-key="future" class="khtn-cta min-h-[44px] text-sm">🚀 2035 (will be able to)</button>
+            </div>
+          </div>
+          <div id="robotLabReadout" class="khtn-lab-readout text-base" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 3: BẪY, TỰ LUẬN & NÂNG CAO NSHM -->
+    <section id="panel-tu-luan" class="hidden space-y-6"><div id="chEssayMount" class="space-y-6"></div></section>
+    <!-- CHẶNG 4: THỬ THÁCH 5 SAO -->
+    <section id="panel-quiz" class="hidden space-y-6"><div id="chQuizMount" class="space-y-6"></div></section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u12-data.js"></script>
+  <script src="assets/data/adv/u12-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var STAT_DATA = {
+        height: {
+          vals: { Alpha: '90 cm', Beta: '125 cm', Giga: '160 cm' }, winner: 'Giga', tx: 455,
+          en: 'Giga is the tallest of the three robots.',
+          alt: '↔ NSHM: No robot here is taller than Giga.',
+          note: '<strong>Nguyên lý tính từ ngắn:</strong> <em>tall</em> (1 âm tiết) + 3 robot → thêm <strong>the + -est</strong> (<em>the tallest</em>). Đổi NSHM: <em>No robot here is taller than / as tall as Giga.</em>'
+        },
+        weight: {
+          vals: { Alpha: '18 kg', Beta: '42 kg', Giga: '75 kg' }, winner: 'Giga', tx: 455,
+          en: 'Giga is the heaviest of the three robots.',
+          alt: '↔ NSHM: No robot here is heavier than Giga.',
+          note: '<strong>Nguyên lý đuôi -y:</strong> <em>heavy</em> (2 âm tiết kết thúc bằng <em>-y</em>) đổi <em>y → iest</em> → <strong>the heaviest</strong> (tuyệt đối KHÔNG viết <em>the heaviest than</em>!).'
+        },
+        price: {
+          vals: { Alpha: '$950', Beta: '$2,400', Giga: '$1,600' }, winner: 'Beta', tx: 280,
+          en: 'Beta is the most expensive of the three robots.',
+          alt: '↔ NSHM: No robot here is as expensive as Beta.',
+          note: '<strong>Nguyên lý tính từ dài:</strong> <em>expensive</em> (3 âm tiết) dùng <strong>the most expensive</strong> (cấm <em>expensivest</em>). Ở chiều ngược lại, Alpha là <em>the cheapest / the least expensive</em>.'
+        },
+        smart: {
+          vals: { Alpha: '82 IQ', Beta: '99 IQ', Giga: '78 IQ' }, winner: 'Beta', tx: 280,
+          en: 'Beta is the smartest and best teacher robot here.',
+          alt: '↔ NSHM: No robot here is smarter than Beta.',
+          note: '<strong>Nguyên lý kết hợp:</strong> <em>smart → the smartest</em>; tính từ bất quy tắc <em>good → <strong>the best</strong></em> (cấm viết <em>the more best</em>!).'
+        }
+      };
+      var TIME_DATA = {
+        past:   { cx: 76, color: 'var(--muted)', form: 'could + V-inf', en: 'In 2015, robots couldn\'t understand our feelings.', vi: 'Năm 2015, robot chưa thể hiểu cảm xúc của chúng ta.', note: '<strong>Quá khứ (2015 / Some years ago):</strong> dùng <strong>could / couldn\'t + V-inf</strong>.' },
+        now:    { cx: 280, color: 'var(--page-accent)', form: 'can + V-inf', en: 'Nowadays, robots can do the dishes and clean floors.', vi: 'Ngày nay, robot có thể rửa bát và lau sàn nhà.', note: '<strong>Hiện tại (Now / Nowadays):</strong> dùng <strong>can / can\'t + V-inf</strong>.' },
+        future: { cx: 484, color: 'var(--ok)', form: 'will be able to', en: 'In 2035, robots will be able to guard our house.', vi: 'Năm 2035, robot sẽ có thể canh giữ ngôi nhà của mình.', note: '<strong>Tương lai (In 2035 / Soon):</strong> bắt buộc đủ 4 từ <strong>will be able to + V-inf</strong> (cấm bỏ <em>be</em>, cấm <em>will can</em>!).' }
+      };
+      var curStat = 'height', curTime = 'future';
+
+      function updateRobotLab() {
+        var s = STAT_DATA[curStat], t = TIME_DATA[curTime];
+        ['Alpha', 'Beta', 'Giga'].forEach(function (name) {
+          var isWin = name === s.winner;
+          var box = document.getElementById('robBox' + name);
+          var st = document.getElementById('robStat' + name);
+          box.setAttribute('stroke', isWin ? 'var(--ok)' : 'var(--border)');
+          box.setAttribute('stroke-width', isWin ? '2.6' : '1.5');
+          st.textContent = s.vals[name];
+          st.setAttribute('fill', isWin ? 'var(--ok)' : 'var(--page-accent)');
+        });
+        document.getElementById('labTrophy').setAttribute('transform', 'translate(' + s.tx + ', 44)');
+        document.getElementById('labSupEn').textContent = s.en;
+        document.getElementById('labSupAlt').textContent = s.alt;
+        document.getElementById('labTimeGlow').setAttribute('cx', t.cx);
+        document.getElementById('labTimeGlow').setAttribute('fill', t.color);
+        document.getElementById('labTimeDot').setAttribute('cx', t.cx);
+        document.getElementById('labTimeDot').setAttribute('fill', t.color);
+        document.getElementById('labTimeBadge').setAttribute('fill', t.color);
+        document.getElementById('labTimeForm').textContent = t.form;
+        document.getElementById('labTimeEn').textContent = t.en;
+        document.getElementById('labTimeVi').textContent = t.vi;
+        document.querySelectorAll('[data-stat-key]').forEach(function (b) { var on = b.getAttribute('data-stat-key') === curStat; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.querySelectorAll('[data-time-key]').forEach(function (b) { var on = b.getAttribute('data-time-key') === curTime; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.getElementById('robotLabReadout').innerHTML = '<p class="text-base"><strong>🏆 So sánh nhất:</strong> ' + s.note + '</p><p class="text-base mt-2"><strong>⏱️ Trục năng lực:</strong> ' + t.note + '</p>';
+      }
+
+      function initRobotLab() {
+        document.querySelectorAll('[data-stat-key]').forEach(function (b) { b.addEventListener('click', function () { curStat = b.getAttribute('data-stat-key'); updateRobotLab(); }); });
+        document.querySelectorAll('[data-time-key]').forEach(function (b) { b.addEventListener('click', function () { curTime = b.getAttribute('data-time-key'); updateRobotLab(); }); });
+        document.getElementById('labSpeakSup').addEventListener('click', function () { if (window.startTTS) window.startTTS('u12-lab-sup-' + curStat, 'Superlatives', STAT_DATA[curStat].en, 'en-US'); });
+        document.getElementById('labSpeakTime').addEventListener('click', function () { if (window.startTTS) window.startTTS('u12-lab-time-' + curTime, 'Ability', TIME_DATA[curTime].en, 'en-US'); });
+        updateRobotLab();
+        if (window.SubjectProgress && window.SubjectProgress.markNodeVisited) window.SubjectProgress.markNodeVisited('u12-lt');
+      }
+
+      ChapterEngine.init({
+        id: 'u12',
+        code: 'Unit 12',
+        title: 'Robots',
+        principleTitle: 'So sánh nhất Superlatives (≥ 3 đối tượng) &amp; Trục năng lực could / can / will be able to',
+        principle: '<strong>Nguyên lý gốc:</strong> <strong>So sánh nhất</strong> chọn 1 ngôi vương trong <strong>từ 3 đối tượng trở lên</strong> và LUÔN có mạo từ <strong>the</strong> (<em>the + adj-est</em> / <em>the most + adj</em> / <em>the best</em>); còn nói về năng lực theo thời gian nhớ trục 3 bậc: Quá khứ <strong>could</strong> → Hiện tại <strong>can</strong> → Tương lai <strong>will be able to + V-inf</strong>.',
+        ttsSummary: 'Unit 12: Robots. Nguyên lý gốc: So sánh nhất dùng cho từ ba đối tượng trở lên và luôn có mạo từ the, như the tallest, the most expensive, the best. Khi nói năng lực theo thời gian nhớ trục ba bậc: quá khứ dùng could, hiện tại dùng can, tương lai dùng will be able to cộng động từ nguyên thể.',
+        bridge: {
+          prev: { label: 'Unit 11 · Our Greener World', href: 'unit-11-our-greener-world.html' },
+          next: { label: '🏆 Đấu trường Tổng ôn 10đ', href: 'tieng-anh-tong-quan-on-thi.html' },
+          why: 'Nối tiếp So sánh hơn (Unit 4) và Tương lai đơn will (Unit 10) để hoàn thiện đỉnh cao So sánh nhất &amp; will be able to — khép lại trọn vẹn chương trình Tiếng Anh 6 và bước vào Đấu trường Tổng ôn 10 điểm!'
+        },
+        lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u12) || [],
+        formulaHeading: '🙈 Bảng Quy Tắc Vàng Unit 12 — Chế độ Che ô tự kiểm tra',
+        formulaCols: ['Hạng mục', 'Công thức / Quy tắc chuẩn', 'Bẫy &amp; Ngoại lệ NSHM cần nhớ'],
+        formulaTable: [
+          ['So sánh nhất (Ngắn / -y)', 'S + be + the + adj-est (in / of...)', 'fast → fastest (0 gấp đôi); noisy → noisiest; 2 âm -le/-et/-ow/-er'],
+          ['So sánh nhất (Dài / BQT)', 'the most / the least + adj · the best / worst', 'Cấm the more best, the heaviest than; ≥ 3 đối tượng dùng nhất'],
+          ['Trục năng lực 3 thời', 'Past: could · Now: can · Future: will be able to', 'Cấm will able to (thiếu be) &amp; will can; when we are away (HTĐ)'],
+          ['4 Chiêu Biến đổi NSHM', 'No + N is adj-er than... · The more..., the more...', 'not as much noise as (U); đại từ those thay danh từ số nhiều'],
+          ['Phát âm &amp; Cụm cố định', 'Falling tone (↘) · run on electricity · agree with', 'comb /kəʊm/ (câm b); loves /z/; car\'toon · re\'pair · re\'ceive (âm 2)']
+        ],
+        traps: [
+          { title: 'Bẫy “will able to” thiếu be &amp; “will can”', wrong: 'Viết <em>In 2030, robots will able to fly</em> hoặc <em>will can fly</em>.', right: 'Bắt buộc đủ 4 từ <strong>will be able to + V-inf</strong>; mệnh đề thời gian đi kèm chia Hiện tại đơn (<em>when we are away</em>).' },
+          { title: 'Bẫy chính tả “fasttest” &amp; ghép sai “the heaviest than / the more best”', wrong: 'Viết <em>the fasttest robot</em>, <em>the more best teacher</em>, <em>the heaviest than</em>.', right: '<strong>the fastest</strong> (không gấp đôi 2 phụ âm <em>st</em>), <strong>the best</strong> và <strong>the heaviest of all</strong> (không có <em>than</em>).' },
+          { title: 'Bẫy phát âm comb / loves &amp; dịch chữ “run by electricity”', wrong: 'Đọc <em>loves</em> thành /ɪz/, nhấn âm 1 ở <em>cartoon/repair</em> và viết <em>run by electricity</em>.', right: '<strong>loves /z/</strong>, <strong>comb /kəʊm/</strong>, trọng âm 2 ở <strong>car\'toon, re\'pair, re\'ceive</strong> và cụm chuẩn <strong>run on electricity</strong>.' }
+        ],
+        essays: [
+          {
+            id: 'u12-es-dream', badge: 'Chuẩn SGK · Writing (Skills 2)',
+            title: 'Viết đoạn văn (50–60 từ) tả một chú Robot mà em muốn sở hữu (Tên, Loại, Nơi làm việc và Khả năng).',
+            hint: 'Bám 4 mảnh SGK: Name + Type → Where it can work → 3–4 khả năng dùng can + V-inf song song → Câu chốt dùng So sánh nhất!',
+            steps: [
+              '<strong>Bước 1 (Tên &amp; Loại):</strong> <em>My robot\'s name is Nova. It is a modern home and teacher robot.</em>',
+              '<strong>Bước 2 (Nơi làm việc &amp; Khả năng):</strong> <em>It can work at my house and in my garden. Every day, it can make delicious meals, do the dishes, water plants, and help me improve my English pronunciation.</em>',
+              '<strong>Bước 3 (Câu chốt So sánh nhất):</strong> <em>In the future, it will be able to understand my feelings, too. I think Nova is the smartest and most useful robot for my family!</em>'
+            ]
+          },
+          {
+            id: 'u12-es-adv', level: 'adv', badge: 'Nâng cao NSHM · Viết lại câu 9–10đ',
+            title: 'Viết lại 3 câu giữ nguyên nghĩa: (1) The Nile is the longest river in the world. (No river...) · (2) There is less noise in the country than in the city. (There isn\'t...) · (3) If she reads many science books, she will have much knowledge. (The more...)',
+            hint: 'Áp dụng Chiêu 2: No + N số ít + is + adj-er than; noise không đếm được dùng much; so sánh kép bỏ If!',
+            steps: [
+              '<strong>Bước 1 (Câu 1):</strong> <strong>No river in the world is longer than the Nile.</strong> (hoặc <em>No river in the world is as long as the Nile.</em>)',
+              '<strong>Bước 2 (Câu 2):</strong> <strong>There isn\'t as much noise in the country as (there is) in the city.</strong>',
+              '<strong>Bước 3 (Câu 3):</strong> <strong>The more science books she reads, the more knowledge she will have.</strong>'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Phát âm &amp; Trọng âm', q: 'Chọn đáp án đúng cho cả 2 ý: (1) Từ nào phát âm đuôi gạch chân KHÁC? — (2) Từ nào nhấn trọng âm 2?', opts: ['loves / repair', 'boxes / robot', 'watches / planet', 'glasses / useful'], ans: 0, exp: '<strong>loves</strong> đọc <strong>/z/</strong> (khác <em>boxes, watches, glasses</em> /ɪz/) và động từ <strong>re\'pair</strong> nhấn âm 2.' },
+          { tag: 'Bẫy will be able to', q: 'In 2035, home robots ______ guard our houses when we ______ away.', opts: ['will able to / are', 'will be able to / are', 'will be able to / will be', 'will can / are'], ans: 1, exp: 'Tương lai dùng đủ <strong>will be able to + V-inf</strong>, còn mệnh đề thời gian sau <em>when</em> chia Hiện tại đơn <strong>are</strong>.' },
+          { tag: 'So sánh nhất (≥ 3)', q: 'Among Alpha, Beta and Giga, Beta is the ______ teacher robot, and Monday is the ______ day for repairs.', opts: ['more best / worster', 'best / worst', 'better / worse', 'best than / worst'], ans: 1, exp: 'So sánh từ 3 đối tượng dùng so sánh nhất bất quy tắc: <strong>the best</strong> và <strong>the worst</strong>.' },
+          { tag: 'Biến đổi No + N &amp; those', q: 'Chọn cặp câu viết ĐÚNG ngữ pháp theo chuẩn NSHM:', opts: ['No river is longer than the Nile. / Robots today are smarter than those in the past.', 'No rivers are longest than the Nile. / Robots today are smarter than that in the past.', 'No river is more long than the Nile. / Robots today are smarter than they in the past.', 'There isn\'t as many noise here as in the city. / Cars run by electricity.'], ans: 0, exp: 'Chuẩn NSHM: <strong>No river is longer than the Nile</strong> và dùng đại từ số nhiều <strong>those</strong> thay cho <em>robots</em>.' },
+          { tag: 'So sánh kép NSHM', q: '“If Nam practises many coding lessons, he will design much better robots.” Viết lại bằng So sánh kép:', opts: ['The more coding lessons Nam practises, the better robots he will design.', 'If the more coding lessons Nam practises, the better robots he will design.', 'More coding lessons Nam practises, better robots he will design.', 'The many coding lessons Nam practises, the much better robots he designs.'], ans: 0, exp: 'Cấu trúc So sánh kép chuẩn: bỏ <em>If</em>, đưa <strong>The more... , the better...</strong> lên đầu 2 vế!' }
+        ],
+        onLabInit: initRobotLab,
+        onLabShow: updateRobotLab
+      });
+    })();
+  </script>
+</body>
+</html>

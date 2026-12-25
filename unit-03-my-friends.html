@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 3: My Friends — Tiếng Anh 6 (Lớp 6A03)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'] } } } };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-1" class="antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <a href="index.html" class="khtn-brand">📘 Unit 3 · My Friends</a>
+      <div class="khtn-header-actions">
+        <span id="chStarStatus" class="text-sm font-bold khtn-muted khtn-nums">0/5 ⭐</span>
+        <button id="themeToggle" type="button" class="khtn-icon-btn" aria-pressed="false" title="Chuyển giao diện Sáng / Tối">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span id="themeLabel" class="khtn-btn-text">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="khtn-container py-5 sm:py-7 space-y-6">
+    <section class="khtn-surface p-5 flex flex-wrap items-center justify-between gap-3" style="border-left: 4px solid var(--page-accent);">
+      <div class="space-y-1">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">📘 TẬP 1 · UNIT 3 · SGK tr. 26–35 · NSHM Q1 tr. 46–70</div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">Unit 3: My Friends</h1>
+        <p class="text-base khtn-muted">Ngoại hình &amp; Tính cách · Cặp âm /b/–/p/ &amp; Âm câm · Hiện tại tiếp diễn &amp; Bẫy Stative Verbs</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <a href="#lab" class="khtn-cta-subtle min-h-[44px] inline-flex items-center">🧪 Mở Lab 2 Thì</a>
+        <a href="#quiz" class="khtn-cta min-h-[44px] inline-flex items-center">⭐ Săn 5 sao</a>
+      </div>
+    </section>
+
+    <section id="panel-ly-thuyet" class="space-y-6">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <section id="panel-lab" class="hidden space-y-5" aria-label="Phòng Lab Đối Chiếu 2 Thì SVG">
+      <div class="khtn-masthead space-y-1.5">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 PHÒNG LAB TƯƠNG TÁC SVG · SPLIT-WORKBENCH</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Trạm Đối Chiếu 2 Thì (Present Simple vs. Continuous Lab)</h2>
+        <p class="text-base khtn-muted">Chọn <strong>Tình huống</strong> và <strong>Động từ</strong> bên phải để quan sát trục thời gian SVG biến đổi tức thì, kiểm tra chính tả -ing và phát hiện cảnh báo đỏ khi đụng Stative Verb!</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-lab-stage">
+          <svg id="u3LabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 305" class="w-full h-auto" role="img" aria-label="Sân khấu trục thời gian so sánh Hiện tại đơn và Hiện tại tiếp diễn">
+            <rect x="8" y="8" width="584" height="289" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.6"/>
+            <rect id="labBadgeBox" x="24" y="22" width="290" height="32" rx="16" fill="var(--surface-soft)" stroke="var(--page-accent)" stroke-width="1.5"/>
+            <text id="labBadgeTxt" x="169" y="43" text-anchor="middle" font-size="13.5" font-weight="800" fill="var(--page-accent)">ĐANG XẢY RA · PRESENT CONTINUOUS</text>
+            <rect id="labVerbBox" x="334" y="22" width="242" height="32" rx="10" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.3"/>
+            <text id="labVerbTxt" x="455" y="43" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">play → is playing</text>
+            <line x1="56" y1="145" x2="544" y2="145" stroke="var(--border)" stroke-width="3" stroke-linecap="round"/>
+            <polygon points="544,139 558,145 544,151" fill="var(--border)"/>
+            <text x="86" y="176" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted)">Quá khứ</text>
+            <text x="300" y="176" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">HIỆN TẠI (NOW)</text>
+            <text x="492" y="176" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted)">Tương lai gần</text>
+            <g id="labDynamicLayer"></g>
+            <rect id="labSentBox" x="24" y="198" width="552" height="82" rx="12" fill="var(--surface-soft)" stroke="var(--page-accent)" stroke-width="1.6"/>
+            <text id="labSentEn" x="300" y="232" text-anchor="middle" font-size="15.5" font-weight="800" fill="var(--ink)">Look! Nam is playing football in the yard right now.</text>
+            <text id="labSentRule" x="300" y="261" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--muted)">Quy tắc -ing: play → playing (không gấp đôi chữ y)</text>
+          </svg>
+          <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
+            <button id="u3LabSpeakBtn" type="button" class="khtn-cta min-h-[44px]">🔊 Nghe câu mẫu (en-US)</button>
+            <span id="u3LabModePill" class="text-sm font-bold khtn-muted">Trục: Hiện tại tiếp diễn</span>
+          </div>
+        </div>
+
+        <div class="khtn-surface p-4 sm:p-5 space-y-4">
+          <div class="space-y-2">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">1. Chọn Tình huống &amp; Mốc thời gian</div>
+            <div id="u3LabScenarios" class="grid grid-cols-1 gap-2">
+              <button type="button" data-sc="habit" class="toan-preset-btn min-h-[44px] text-sm font-bold text-left">🔄 Thói quen lặp lại (every day)</button>
+              <button type="button" data-sc="now" class="toan-preset-btn min-h-[44px] text-sm font-bold text-left is-active">🎬 Đang xảy ra (right now)</button>
+              <button type="button" data-sc="always" class="toan-preset-btn min-h-[44px] text-sm font-bold text-left">😤 Lời phàn nàn (always)</button>
+              <button type="button" data-sc="plan" class="toan-preset-btn min-h-[44px] text-sm font-bold text-left">📅 Kế hoạch gần (this weekend)</button>
+              <button type="button" data-sc="stative" class="toan-preset-btn min-h-[44px] text-sm font-bold text-left">🚨 Bẫy Stative Verb (have a cold)</button>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">2. Chọn Động từ kiểm tra chính tả -ing</div>
+            <div id="u3LabVerbs" class="flex flex-wrap gap-2">
+              <button type="button" data-vb="play" class="toan-preset-btn min-h-[44px] text-sm font-bold is-active">play</button>
+              <button type="button" data-vb="lie" class="toan-preset-btn min-h-[44px] text-sm font-bold">lie</button>
+              <button type="button" data-vb="swim" class="toan-preset-btn min-h-[44px] text-sm font-bold">swim</button>
+              <button type="button" data-vb="write" class="toan-preset-btn min-h-[44px] text-sm font-bold">write</button>
+              <button type="button" data-vb="have" class="toan-preset-btn min-h-[44px] text-sm font-bold">have</button>
+            </div>
+          </div>
+
+          <div id="u3LabReadout" class="khtn-lab-readout text-base leading-relaxed"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-tu-luan" class="hidden space-y-6">
+      <div id="chEssayMount" class="space-y-6"></div>
+    </section>
+
+    <section id="panel-quiz" class="hidden space-y-5">
+      <div id="chQuizMount" class="space-y-5"></div>
+    </section>
+  </main>
+
+  <footer class="khtn-container py-6 text-center text-sm khtn-muted">
+    Học liệu Tiếng Anh 6 · Lớp 6A03 (Ngôi Sao Hoàng Mai) · Chuẩn sgk-to-web v4.3
+  </footer>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u03-data.js"></script>
+  <script src="assets/data/adv/u03-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+  (function () {
+    'use strict';
+
+    var labState = { sc: 'now', vb: 'play', sentence: '' };
+    var LAB_DATA = {
+      play: {
+        habit: { en: 'Nam plays football with his friends every day.', tr: 'play → plays', rule: 'Thói quen mỗi ngày → Hiện tại đơn, thêm -s cho ngôi 3 số ít.', vi: 'Nam chơi bóng đá với bạn mỗi ngày.' },
+        now: { en: 'Look! Nam is playing football in the yard right now.', tr: 'play → is playing', rule: 'Quy tắc -ing: KHÔNG gấp đôi chữ y (play → playing).', vi: 'Nhìn kìa! Nam đang chơi bóng đá ngoài sân ngay lúc này.' },
+        always: { en: 'Nam is always playing video games late at night!', tr: 'is always playing', rule: 'HTTD + always diễn tả lời phàn nàn về thói quen xấu lặp lại.', vi: 'Nam lúc nào cũng chơi điện tử khuya!' },
+        plan: { en: 'Nam is playing basketball with class 6A03 this weekend.', tr: 'is playing (kế hoạch)', rule: 'HTTD diễn tả kế hoạch đã hẹn trước cho cuối tuần này.', vi: 'Nam sẽ đấu bóng rổ với lớp 6A03 cuối tuần này.' }
+      },
+      lie: {
+        habit: { en: 'My cat lies on the warm sofa every afternoon.', tr: 'lie → lies', rule: 'Thói quen lặp lại mỗi chiều → Hiện tại đơn (lies).', vi: 'Mèo nhà mình nằm trên sofa ấm mỗi buổi chiều.' },
+        now: { en: 'Be quiet! Peter is lying on the sofa right now.', tr: 'lie → is lying', rule: 'Quy tắc -ing: tận cùng -ie đổi thành y + ing (lie → lying).', vi: 'Giữ trật tự! Peter đang nằm trên sofa lúc này.' },
+        always: { en: 'He is always lying in bed instead of helping his mum!', tr: 'is always lying', rule: 'HTTD + always phàn nàn + quy tắc đổi ie → y (lying).', vi: 'Cậu ấy lúc nào cũng nằm ườn trên giường chẳng giúp mẹ!' },
+        plan: { en: 'We are lying on the sunny beach this weekend.', tr: 'are lying (kế hoạch)', rule: 'HTTD chỉ kế hoạch nghỉ dưỡng đã đặt lịch + đổi ie → y.', vi: 'Cuối tuần này chúng mình sẽ nằm tắm nắng trên bãi biển.' }
+      },
+      swim: {
+        habit: { en: 'Lan swims at the school pool every morning.', tr: 'swim → swims', rule: 'Thói quen mỗi sáng → Hiện tại đơn (swims).', vi: 'Lan bơi ở bể bơi trường mỗi buổi sáng.' },
+        now: { en: 'Listen! Lan is swimming in the pool right now.', tr: 'swim → is swimming', rule: 'Quy tắc -ing: 1 âm tiết 1 nguyên âm + 1 phụ âm → gấp đôi m.', vi: 'Nghe kìa! Lan đang bơi trong bể ngay lúc này.' },
+        always: { en: 'He is always swimming too far from the shore!', tr: 'is always swimming', rule: 'HTTD + always phàn nàn hành động lặp lại gây lo lắng.', vi: 'Cậu ấy cứ luôn bơi quá xa bờ!' },
+        plan: { en: 'Our friends are swimming at the water park this weekend.', tr: 'are swimming (kế hoạch)', rule: 'HTTD chỉ kế hoạch đã lên lịch + gấp đôi chữ m.', vi: 'Cuối tuần này nhóm bạn mình sẽ đi bơi ở công viên nước.' }
+      },
+      write: {
+        habit: { en: 'Mai writes in her diary every evening.', tr: 'write → writes', rule: 'Thói quen mỗi tối → Hiện tại đơn (writes).', vi: 'Mai viết nhật ký vào mỗi buổi tối.' },
+        now: { en: 'Shh! Mai is writing an email to her friend right now.', tr: 'write → is writing', rule: 'Quy tắc -ing: tận cùng -e thì bỏ e trước khi thêm -ing.', vi: 'Suỵt! Mai đang viết email cho bạn ngay lúc này.' },
+        always: { en: 'He is always writing messy notes in my notebook!', tr: 'is always writing', rule: 'HTTD + always phàn nàn + bỏ e (writing).', vi: 'Cậu ấy lúc nào cũng viết nguệch ngoạc vào vở mình!' },
+        plan: { en: 'Mai is writing our class yearbook page this weekend.', tr: 'is writing (kế hoạch)', rule: 'HTTD chỉ dự định chắc chắn cuối tuần + bỏ e.', vi: 'Cuối tuần này Mai sẽ viết trang kỷ yếu lớp mình.' }
+      },
+      have: {
+        habit: { en: 'We have a fun picnic in the park every Sunday.', tr: 'have (HTĐ)', rule: 'Thói quen Chủ nhật hằng tuần → Hiện tại đơn.', vi: 'Chúng mình đi dã ngoại vui vẻ ở công viên mỗi Chủ nhật.' },
+        now: { en: 'Look! They are having fun at the summer camp right now.', tr: 'have → are having', rule: 'have fun / have lunch là HÀNH ĐỘNG nên chia HTTD (bỏ e)!', vi: 'Nhìn kìa! Họ đang vui chơi ở trại hè ngay lúc này.' },
+        always: { en: 'They are always having noisy parties at midnight!', tr: 'are always having', rule: 'have a party là hành động → dùng HTTD + always để phàn nàn.', vi: 'Họ lúc nào cũng mở tiệc ồn ào lúc nửa đêm!' },
+        plan: { en: 'I am having a birthday party with 6A03 this weekend.', tr: 'am having (kế hoạch)', rule: 'have a party đã mời bạn → chia HTTD tương lai gần.', vi: 'Cuối tuần này mình sẽ tổ chức tiệc sinh nhật với lớp 6A03.' }
+      }
+    };
+    var SC_META = {
+      habit: { badge: 'THÓI QUEN · PRESENT SIMPLE', color: 'var(--page-accent)', pill: 'Trục: Hiện tại đơn (Lặp lại)' },
+      now: { badge: 'ĐANG XẢY RA · PRESENT CONTINUOUS', color: 'var(--ok)', pill: 'Trục: Hiện tại tiếp diễn (NOW)' },
+      always: { badge: 'PHÀN NÀN · ALWAYS + V-ING', color: 'var(--sub-nangcao)', pill: 'Trục: HTTD phàn nàn (NSHM)' },
+      plan: { badge: 'KẾ HOẠCH GẦN · THIS WEEKEND', color: 'var(--sub-tap2)', pill: 'Trục: HTTD tương lai gần' },
+      stative: { badge: '🚨 CẢNH BÁO STATIVE VERB · HTĐ', color: 'var(--active-beacon)', pill: 'Trục: Bẫy Stative Verb (0 -ing!)' }
+    };
+
+    function renderLab() {
+      var isStative = labState.sc === 'stative';
+      var item = isStative ? { en: 'Peter has a bad cold right now. (NOT is having!)', speak: 'Peter has a bad cold right now.', tr: 'have a cold → has (0 -ing!)', rule: 'CẢNH BÁO STATIVE VERB: have (bệnh/sở hữu) & be (vị trí) CẤM chia -ing!', vi: 'Peter đang bị cảm nặng lúc này (vẫn dùng Hiện tại đơn has).' } : LAB_DATA[labState.vb][labState.sc];
+      labState.sentence = item.speak || item.en;
+      var meta = SC_META[labState.sc];
+      document.getElementById('labBadgeBox').setAttribute('stroke', meta.color);
+      var bTxt = document.getElementById('labBadgeTxt'); bTxt.textContent = meta.badge; bTxt.setAttribute('fill', meta.color);
+      document.getElementById('labVerbTxt').textContent = item.tr;
+      document.getElementById('labSentBox').setAttribute('stroke', meta.color);
+      document.getElementById('labSentEn').textContent = item.en;
+      document.getElementById('labSentRule').textContent = item.rule;
+      document.getElementById('u3LabModePill').textContent = meta.pill;
+
+      var layer = document.getElementById('labDynamicLayer');
+      if (labState.sc === 'habit') layer.innerHTML = '<circle cx="110" cy="145" r="10" fill="var(--page-accent)"/><circle cx="205" cy="145" r="10" fill="var(--page-accent)"/><circle cx="300" cy="145" r="12" fill="var(--page-accent)"/><circle cx="395" cy="145" r="10" fill="var(--page-accent)"/><circle cx="490" cy="145" r="10" fill="var(--page-accent)"/><text x="300" y="106" text-anchor="middle" font-size="13" font-weight="800" fill="var(--page-accent)">🔄 Nhịp lặp lại đều đặn qua nhiều ngày (every day)</text>';
+      else if (labState.sc === 'now') layer.innerHTML = '<circle cx="300" cy="145" r="34" fill="none" stroke="var(--ok)" stroke-width="2" stroke-dasharray="5 4"/><circle cx="300" cy="145" r="20" fill="var(--ok)" fill-opacity="0.2" stroke="var(--ok)" stroke-width="2.5"/><circle cx="300" cy="145" r="8" fill="var(--ok)"/><text x="300" y="96" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ok)">🎬 REC · Ống kính quay ngay khoảnh khắc NOW</text>';
+      else if (labState.sc === 'always') layer.innerHTML = '<path d="M180 120 L195 145 L210 120 M285 112 L300 145 L315 112 M390 120 L405 145 L420 120" fill="none" stroke="var(--sub-nangcao)" stroke-width="3" stroke-linecap="round"/><circle cx="300" cy="145" r="9" fill="var(--sub-nangcao)"/><text x="300" y="96" text-anchor="middle" font-size="13" font-weight="800" fill="var(--sub-nangcao)">😤 Lặp đi lặp lại gây khó chịu (is/are always + V-ing)</text>';
+      else if (labState.sc === 'plan') layer.innerHTML = '<circle cx="300" cy="145" r="8" fill="var(--sub-tap2)"/><path d="M308 138 Q400 72 482 134" fill="none" stroke="var(--sub-tap2)" stroke-width="3" stroke-dasharray="6 4"/><rect x="448" y="124" width="88" height="30" rx="8" fill="var(--sub-tap2)"/><text x="492" y="144" text-anchor="middle" font-size="12" font-weight="800" fill="#FFFFFF">WEEKEND</text><text x="392" y="92" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--sub-tap2)">📅 Lịch đã chốt trước</text>';
+      else layer.innerHTML = '<rect x="190" y="84" width="220" height="44" rx="10" fill="var(--active-beacon)"/><text x="300" y="111" text-anchor="middle" font-size="13.5" font-weight="800" fill="#FFFFFF">🚫 CẤM V-ING · STATIVE VERB</text><circle cx="300" cy="145" r="14" fill="var(--active-beacon)" fill-opacity="0.2" stroke="var(--active-beacon)" stroke-width="2.5"/><line x1="291" y1="136" x2="309" y2="154" stroke="var(--active-beacon)" stroke-width="3"/><line x1="309" y1="136" x2="291" y2="154" stroke="var(--active-beacon)" stroke-width="3"/>';
+
+      document.getElementById('u3LabReadout').innerHTML = '<strong>💡 Nguyên lý áp dụng:</strong> ' + item.rule + '<br/><strong>🇻🇳 Nghĩa câu:</strong> ' + item.vi + (isStative ? '<br/><strong style="color: var(--active-beacon);">⚠️ Ghi nhớ thêm:</strong> <em>I am in the bathroom right now</em> (0 <em>am being</em>). Nhưng <em>have fun / have a party</em> là hành động nên vẫn chia HTTD bình thường!' : '');
+      document.querySelectorAll('#u3LabScenarios button').forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-sc') === labState.sc); });
+      document.querySelectorAll('#u3LabVerbs button').forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-vb') === (isStative ? 'have' : labState.vb)); });
+    }
+
+    function initLab() {
+      document.querySelectorAll('#u3LabScenarios button').forEach(function (btn) {
+        btn.addEventListener('click', function () { labState.sc = btn.getAttribute('data-sc'); if (labState.sc === 'stative') labState.vb = 'have'; renderLab(); });
+      });
+      document.querySelectorAll('#u3LabVerbs button').forEach(function (btn) {
+        btn.addEventListener('click', function () { labState.vb = btn.getAttribute('data-vb'); if (labState.sc === 'stative' && labState.vb !== 'have') labState.sc = 'now'; renderLab(); });
+      });
+      var spk = document.getElementById('u3LabSpeakBtn');
+      if (spk) spk.addEventListener('click', function () { if (window.startTTS && labState.sentence) window.startTTS('u3-lab-tts', 'Unit 3 Lab', labState.sentence, 'en-US'); });
+      if (window.SubjectProgress && window.SubjectProgress.getLessonStars) {
+        var rec = window.SubjectProgress.getLessonStars('u03'), stEl = document.getElementById('chStarStatus');
+        if (stEl && rec && rec.stars > 0) stEl.textContent = '⭐ ' + rec.stars + ' / 5 sao';
+      }
+      renderLab();
+    }
+
+    window.ChapterEngine.init({
+      id: 'u03',
+      code: 'Unit 3',
+      title: 'My Friends',
+      principleTitle: 'Ống kính Hiện tại tiếp diễn & Hai mảnh Ngoại hình – Tính cách',
+      principle: 'Hiện tại tiếp diễn (<strong>am/is/are + V-ing</strong>) là ống kính quay hành động đang diễn ra ngay lúc nói hoặc kế hoạch gần — nhưng tuyệt đối không quay được động từ trạng thái (<em>be</em> chỉ vị trí, <em>have</em> chỉ sở hữu/bệnh tật); còn miêu tả bạn luôn tách <strong>look like</strong> (ngoại hình) khỏi <strong>be like</strong> (tính cách).',
+      bridge: {
+        prev: { label: 'Unit 2 · My House', href: 'unit-02-my-house.html' },
+        next: { label: 'Unit 4 · My Neighbourhood', href: 'unit-04-my-neighbourhood.html' },
+        why: 'Chuyển từ tả nhà cửa tĩnh (Unit 2) sang tả con người & hành động đang diễn ra (Unit 3), tạo nền đối chiếu thì và miêu tả khu phố ở Unit 4.'
+      },
+      lessons: window.TA6_UNIT_LESSONS.u03,
+      formulaHeading: '🙈 Bảng 5 Công thức vàng Unit 3 — Chế độ Che ô tự kiểm tra',
+      formulaCols: ['Hạng mục Unit 3', 'Công thức / Quy tắc chuẩn', 'Ví dụ & Bẫy NSHM'],
+      formulaTable: [
+        ['Hiện tại tiếp diễn (+/−/?)', 'S + am/is/are (+ not) + V-ing · Am/Is/Are + S + V-ing?', 'Look! He is reading now. / Are you talking?'],
+        ['5 Quy tắc chính tả -ing', 'Bỏ -e · Giữ -ee · Gấp đôi (trừ w/x/y) · Trọng âm 2 · -ie → y', 'writing · seeing · swimming · playing · beginning · lying'],
+        ['Stative Verbs (Không -ing)', 'be (vị trí/đặc điểm), have (sở hữu/bệnh tật) → HTĐ', 'I am in the bathroom right now · Peter has a bad cold'],
+        ['Hỏi Ngoại hình vs Tính cách', 'What does sb look like? (Ngoại hình) ≠ What is sb like? (Tính cách)', 'tall, long black hair ≠ kind, creative, patient'],
+        ['Miêu tả OSASCOMP & Mạo từ', 'Size → Shape → Color · hair (0 a/an) · nose/face/body (có a/an)', 'long black hair, big blue eyes, a straight nose']
+      ],
+      traps: [
+        { title: 'Bẫy 1: Chia tiếp diễn Stative Verbs khi có right now', wrong: '<em>I am being in the bathroom right now</em> ❌ · <em>Peter is having a bad cold now</em> ❌.', right: 'Giữ Hiện tại đơn: <strong>I am in the bathroom right now</strong> · <strong>Peter has a bad cold now</strong> (khác với <em>is having fun/a party</em>).' },
+        { title: 'Bẫy 2: Âm câm /p/–/b/ & Mạo từ ẩn khi tả ngoại hình', wrong: 'Đọc lộ <em>p/b</em> ở <em>cupboard, climbing</em>; viết <em>a long hair</em> hoặc <em>straight nose</em> thiếu <em>a</em> ❌.', right: '<strong>cupboard</strong> /ˈkʌbəd/ (câm p), <strong>climbing</strong> /ˈklaɪmɪŋ/ (câm b); <strong>long black hair and a straight nose</strong>.' },
+        { title: 'Bẫy 3: Nhầm cặp Word Form sensitive/sensible & -ing/-ed', wrong: '<em>Jane is sensible (easily hurt)</em> ❌ · <em>Tom is the most bored person</em> ❌.', right: '<strong>sensitive</strong> = nhạy cảm (dễ tổn thương) ≠ <strong>sensible</strong> = hợp lý; <strong>boring person</strong> (gây chán) ≠ <strong>bored</strong> (cảm thấy chán).' }
+      ],
+      essays: [
+        { id: 'u03-es-1', level: 'basic', badge: 'SGK Skills 2 · Nhật ký 50 từ', title: 'Viết một đoạn nhật ký (khoảng 50 từ) tả người bạn thân nhất ở lớp 6A03.', hint: 'Mở đầu "Dear Diary," rồi viết đủ 4 ý: Tên & lớp → Ngoại hình (OSASCOMP) → Tính cách + dẫn chứng → Lý do quý.', steps: [
+          '<strong>Bước 1 (Mở đầu & Tên):</strong> <em>Dear Diary, my best friend is Minh. He is twelve years old and we are studying in class 6A03 together.</em>',
+          '<strong>Bước 2 (Ngoại hình chuẩn mạo từ):</strong> <em>He is tall and sporty. He has short black hair, big brown eyes, and a bright smile.</em>',
+          '<strong>Bước 3 (Tính cách & Lý do quý — trọn bài):</strong> <em>Minh is clever, funny, and very reliable. I like him because he always helps me with difficult exercises and makes everyone laugh!</em>'
+        ]},
+        { id: 'u03-es-2', level: 'adv', badge: 'NSHM 9–10đ · Đổi câu 3–5 từ', title: 'Viết lại 3 câu chuẩn NSHM: (1) <em>Chi&#39;s hair is long and black, and her nose is straight.</em> → Chi has... (2) <em>Let&#39;s have a picnic this weekend. (ABOUT)</em> (3) <em>The room doesn&#39;t have any windows. (IN)</em>', hint: 'Kiểm tra mạo từ trước hair/nose, đổi Let&#39;s sang How about + V-ing và đếm chuẩn 3–5 từ.', steps: [
+          '<strong>Bước 1 (Câu 1 — OSASCOMP & Mạo từ):</strong> <em>Chi has <strong>long black hair and a straight nose</strong>.</em> (0 <em>a</em> trước <em>hair</em>, bắt buộc <em>a</em> trước <em>nose</em>).',
+          '<strong>Bước 2 (Câu 2 — 4 từ):</strong> <em>How <strong>about having a picnic</strong> this weekend?</em> (<em>How about + V-ing</em>, bỏ <em>e</em> ở <em>having</em>).',
+          '<strong>Bước 3 (Câu 3 — 3 từ):</strong> <em>There aren&#39;t <strong>any windows in</strong> the room.</em> (đổi <em>doesn&#39;t have any</em> → <em>There aren&#39;t any ... in</em>).'
+        ]}
+      ],
+      quiz: [
+        { tag: 'Âm câm NSHM', q: 'Chọn từ có phần gạch chân phát âm KHÁC với ba từ còn lại:', opts: ['<u>b</u>rilliant', '<u>b</u>arbecue', 'clim<u>b</u>ing', 'neigh<u>b</u>or'], ans: 2, exp: 'Trong <strong>climbing</strong> /ˈklaɪmɪŋ/, chữ <strong>b</strong> đứng sau <em>m</em> là âm câm; ba từ còn lại đều phát âm /b/.' },
+        { tag: 'HTTD & Stative', q: 'Alex ______ my ruler without asking, and right now he ______ in the library with it!', opts: ['always borrows / is being', 'is always borrowing / is', 'is always borrowing / is being', 'always borrow / is'], ans: 1, exp: 'Vế 1 phàn nàn thói quen xấu dùng <strong>is always borrowing</strong>; vế 2 động từ <strong>be</strong> chỉ vị trí (Stative Verb) nên chia HTĐ <strong>is</strong>.' },
+        { tag: 'Giao tiếp', q: 'A: "What does your new coach look like?" — B: "______."', opts: ['He is very patient and kind.', 'He likes playing volleyball.', 'He is tall, sporty, and has a short beard.', 'He is hard-working and reliable.'], ans: 2, exp: '<strong>What does he look like?</strong> hỏi <strong>ngoại hình</strong> (tall, sporty, short beard), không hỏi tính cách hay sở thích.' },
+        { tag: 'Word Form Bẫy', q: 'My friend is very ______; she gets upset easily, so please choose a ______ way to tell her the news.', opts: ['sensible / sensitive', 'sensitive / sensible', 'sensitive / sensitive', 'sensible / sensible'], ans: 1, exp: '<strong>sensitive</strong> = nhạy cảm (dễ buồn); <strong>sensible</strong> = hợp lý, khéo léo.' },
+        { tag: 'OSASCOMP & Mạo từ', q: 'Chọn câu viết lại ĐÚNG từ câu: "His eyes are big and blue, his hair is short and curly, and his body is strong."', opts: ['He has blue big eyes, a short curly hair, and strong body.', 'He has big blue eyes, short curly hair, and a strong body.', 'He has big blue eyes, a short curly hair, and a strong body.', 'He has blue big eyes, short curly hair, and a strong body.'], ans: 1, exp: 'Size trước Color (<strong>big blue eyes</strong>), <strong>hair</strong> không dùng <em>a</em>, và <strong>body</strong> số ít bắt buộc có <strong>a</strong> (<em>a strong body</em>).' }
+      ],
+      onLabInit: initLab,
+      onLabShow: renderLab
+    });
+  })();
+  </script>
+</body>
+</html>

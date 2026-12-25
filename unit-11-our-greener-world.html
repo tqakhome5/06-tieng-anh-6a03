@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 11: Our Greener World · Tiếng Anh 6 (Lớp 6A03)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-2" class="khtn-page antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="khtn-legacy-header-left flex items-center gap-2 min-w-0">
+        <a href="index.html" class="khtn-cta-subtle min-h-[40px]">← Bản đồ Tiếng Anh 6</a>
+      </div>
+      <div class="flex items-center gap-2 ml-auto shrink-0">
+        <span id="chStarStatus" class="khtn-star-pill" aria-live="polite">⭐ 0 / 5 sao</span>
+        <button id="shareBtn" type="button" onclick="copyShareLink('shareBtn')" class="khtn-cta-subtle min-h-[40px] text-sm">🔗 Chia sẻ</button>
+        <button id="themeToggle" type="button" class="khtn-cta-subtle min-h-[40px] text-sm" aria-pressed="false">
+          <span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <!-- CHẶNG 1: LÝ THUYẾT & ÔN NHANH 5 PHÚT -->
+    <section id="panel-ly-thuyet" class="space-y-6">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <!-- CHẶNG 2: LAB TƯƠNG TÁC SVG (SPLIT-WORKBENCH) -->
+    <section id="panel-lab" class="hidden space-y-5">
+      <div class="khtn-masthead space-y-2">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 Phòng Lab Tương Tác SVG · Unit 11 · Our Greener World</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Cỗ Máy Nhân–Quả Sống Xanh (First Conditional &amp; Articles Lab)</h2>
+        <p class="text-base khtn-muted">Chọn 1 trong 4 hành động xanh vế <strong>If</strong> và lật công tắc <strong>If ... don't ↔ Unless</strong> để thấy Trái Đất SVG biến đổi ngay giữa khói bụi và xanh tươi, rồi lọc 4 mạo từ <strong>a / an / the / Ø</strong> nắm chắc <strong>Nguyên lý</strong> gốc!</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-lab-stage">
+          <svg id="greenLabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 364" role="img" aria-label="Sân khấu Trái Đất xanh câu điều kiện loại 1 và bộ lọc mạo từ a an the zero" class="w-full h-auto">
+            <rect x="6" y="6" width="548" height="352" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <rect x="20" y="18" width="520" height="186" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="36" y="40" font-size="13" font-weight="800" fill="var(--muted)">PHẦN 1 · CỖ MÁY NHÂN–QUẢ TRÁI ĐẤT XANH (IF ↔ UNLESS)</text>
+            <rect id="labSkyBg" x="34" y="50" width="128" height="138" rx="12" fill="var(--ok)" opacity="0.16" stroke="var(--border)" stroke-width="1.4"/>
+            <circle id="labSun" cx="62" cy="76" r="14" fill="var(--ok)" opacity="0.9"/>
+            <g id="labSmogGroup" opacity="0">
+              <ellipse cx="94" cy="76" rx="26" ry="11" fill="var(--active-beacon)" opacity="0.65"/>
+              <ellipse cx="122" cy="84" rx="22" ry="10" fill="var(--muted)" opacity="0.72"/>
+              <ellipse cx="70" cy="90" rx="18" ry="8" fill="var(--muted)" opacity="0.6"/>
+            </g>
+            <path d="M 34 162 Q 98 136 162 162 L 162 188 L 34 188 Z" id="labEarthArc" fill="var(--ok)" opacity="0.32"/>
+            <rect x="93" y="122" width="10" height="36" rx="3" fill="var(--ink)" opacity="0.78"/>
+            <circle id="labTreeMain" cx="98" cy="112" r="22" fill="var(--ok)"/>
+            <circle id="labTreeLeft" cx="80" cy="122" r="14" fill="var(--ok)" opacity="0.9"/>
+            <circle id="labTreeRight" cx="116" cy="122" r="14" fill="var(--ok)" opacity="0.9"/>
+            <text id="labEarthStatus" x="98" y="179" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">TRÁI ĐẤT XANH TƯƠI</text>
+            <rect id="labCondBadge" x="176" y="52" width="184" height="28" rx="14" fill="var(--ok)"/>
+            <text id="labCondBadgeTxt" x="268" y="71" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">IF + HTĐ → WILL + V-inf</text>
+            <text id="labCondModeTxt" x="372" y="71" font-size="13" font-weight="700" fill="var(--muted)">Hành động sống xanh</text>
+            <rect x="176" y="88" width="350" height="100" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <text id="labCondLine1" x="190" y="114" font-size="14.5" font-weight="800" fill="var(--page-accent)">If we cycle to school,</text>
+            <text id="labCondLine2" x="190" y="138" font-size="14.5" font-weight="800" fill="var(--ink)">the air will be much cleaner.</text>
+            <text id="labCondVi" x="190" y="164" font-size="13" font-weight="600" fill="var(--muted)">Nếu chúng mình đạp xe đi học, không khí sẽ sạch hơn.</text>
+            <rect x="20" y="214" width="520" height="132" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="36" y="237" font-size="13" font-weight="800" fill="var(--muted)">PHẦN 2 · BỘ LỌC 4 MẠO TỪ (A / AN / THE / Ø)</text>
+            <rect id="labArtPill" x="36" y="250" width="90" height="48" rx="12" fill="var(--page-accent)"/>
+            <text id="labArtWord" x="81" y="282" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF">A</text>
+            <rect x="140" y="250" width="386" height="82" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <text id="labArtTag" x="156" y="273" font-size="13" font-weight="800" fill="var(--page-accent)">Danh từ đếm được số ít · Âm phụ âm</text>
+            <text id="labArtEn" x="156" y="297" font-size="15" font-weight="800" fill="var(--ink)">Nick uses a reusable shopping bag.</text>
+            <text id="labArtVi" x="156" y="319" font-size="13" font-weight="600" fill="var(--muted)">Nick dùng một chiếc túi mua sắm tái sử dụng.</text>
+          </svg>
+          <div class="flex flex-wrap justify-center gap-2.5 w-full pt-1">
+            <button id="labSpeakCond" type="button" class="khtn-cta min-h-[44px] text-sm">🔊 Nghe câu Điều kiện (en-US)</button>
+            <button id="labSpeakArt" type="button" class="khtn-cta-subtle min-h-[44px] text-sm">🔊 Nghe câu Mạo từ (en-US)</button>
+          </div>
+        </div>
+
+        <div class="khtn-lab-controls">
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🌍 Bước 1 · Chọn 4 hành động xanh (Vế If)</div>
+            <div id="labActionBtns" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button type="button" data-act-key="cycle" class="khtn-cta min-h-[44px] text-sm">🚲 cycle to school</button>
+              <button type="button" data-act-key="taps" class="khtn-cta-subtle min-h-[44px] text-sm">🚰 turn off taps</button>
+              <button type="button" data-act-key="trees" class="khtn-cta-subtle min-h-[44px] text-sm">🌳 plant more trees</button>
+              <button type="button" data-act-key="bags" class="khtn-cta-subtle min-h-[44px] text-sm">🛍️ reuse shopping bags</button>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-1">
+              <button type="button" data-mode-key="if" class="khtn-cta min-h-[44px] text-sm">✅ Vế If xanh</button>
+              <button type="button" data-mode-key="unless" class="khtn-cta-subtle min-h-[44px] text-sm">🔄 Lật If don't ↔ Unless</button>
+            </div>
+          </div>
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🎛️ Bước 2 · Lọc 4 mạo từ (a / an / the / Ø)</div>
+            <div id="labArtBtns" class="grid grid-cols-2 gap-2">
+              <button type="button" data-art-key="a" class="khtn-cta min-h-[44px] text-sm">a (âm phụ âm)</button>
+              <button type="button" data-art-key="an" class="khtn-cta-subtle min-h-[44px] text-sm">an (âm nguyên âm)</button>
+              <button type="button" data-art-key="the" class="khtn-cta-subtle min-h-[44px] text-sm">the (duy nhất / đã rõ)</button>
+              <button type="button" data-art-key="zero" class="khtn-cta-subtle min-h-[44px] text-sm">Ø (nói chung / bữa ăn)</button>
+            </div>
+          </div>
+          <div id="greenLabReadout" class="khtn-lab-readout text-base" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 3: BẪY, TỰ LUẬN & NÂNG CAO NSHM -->
+    <section id="panel-tu-luan" class="hidden space-y-6"><div id="chEssayMount" class="space-y-6"></div></section>
+    <!-- CHẶNG 4: THỬ THÁCH 5 SAO -->
+    <section id="panel-quiz" class="hidden space-y-6"><div id="chQuizMount" class="space-y-6"></div></section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u11-data.js"></script>
+  <script src="assets/data/adv/u11-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var COND_DATA = {
+        cycle: {
+          ifL1: 'If we cycle to school,', ifL2: 'the air will be much cleaner.', ifVi: 'Nếu chúng mình đạp xe đi học, không khí sẽ sạch hơn.',
+          unL1: 'Unless we cycle to school,', unL2: 'the air will be more polluted.', unVi: 'Trừ phi chúng mình đạp xe (= If we don\'t cycle), không khí sẽ ô nhiễm hơn.',
+          equiv: 'If we don\'t cycle to school, ... ↔ Unless we cycle to school, ...'
+        },
+        taps: {
+          ifL1: 'If we turn off the taps,', ifL2: 'more people will have fresh water.', ifVi: 'Nếu chúng mình khóa vòi nước, nhiều người sẽ có nước sạch.',
+          unL1: 'Unless we turn off the taps,', unL2: 'we won\'t have enough fresh water.', unVi: 'Nếu không khóa vòi nước (= If we don\'t turn off), ta sẽ thiếu nước sạch.',
+          equiv: 'If we don\'t turn off the taps, ... ↔ Unless we turn off the taps, ...'
+        },
+        trees: {
+          ifL1: 'If we plant more trees,', ifL2: 'our school will become greener.', ifVi: 'Nếu chúng mình trồng thêm cây, trường học sẽ xanh hơn.',
+          unL1: 'Unless we plant more trees,', unL2: 'there will be more floods.', unVi: 'Nếu không trồng thêm cây (= If we don\'t plant), sẽ có thêm lũ lụt.',
+          equiv: 'If we don\'t plant more trees, ... ↔ Unless we plant more trees, ...'
+        },
+        bags: {
+          ifL1: 'If we reuse shopping bags,', ifL2: 'we will reduce plastic waste.', ifVi: 'Nếu dùng lại túi mua sắm, chúng mình sẽ giảm rác thải nhựa.',
+          unL1: 'Unless we reuse shopping bags,', unL2: 'plastic waste will harm nature.', unVi: 'Nếu không dùng lại túi (= If we don\'t reuse), rác nhựa sẽ hại thiên nhiên.',
+          equiv: 'If we don\'t reuse shopping bags, ... ↔ Unless we reuse shopping bags, ...'
+        }
+      };
+      var ART_DATA = {
+        a:    { word: 'A', color: 'var(--page-accent)', tag: 'Đếm được số ít · Âm phụ âm (/r/, /j/...)', en: 'Nick uses a reusable shopping bag.', vi: 'Nick dùng một chiếc túi mua sắm tái sử dụng.', note: '<strong>Nguyên lý a:</strong> đứng trước danh từ đếm được số ít nhắc lần đầu, mở đầu bằng <strong>âm phụ âm</strong> (nhớ bẫy <em>a university</em> đọc /juː/).' },
+        an:   { word: 'AN', color: 'var(--page-accent)', tag: 'Đếm được số ít · Âm nguyên âm (/ɪ/, /æ/...)', en: 'Planting a tree is an easy way to go green.', vi: 'Trồng cây là một cách dễ dàng để sống xanh.', note: '<strong>Nguyên lý an:</strong> nhìn <strong>âm đọc</strong> nguyên âm đầu từ (<em>an easy way, an egg, an umbrella, an hour</em>).' },
+        the:  { word: 'THE', color: 'var(--ok)', tag: 'Vật duy nhất · Đã xác định · the US / UK', en: 'The Sun keeps the Earth warm.', vi: 'Mặt Trời giữ cho Trái Đất ấm áp.', note: '<strong>Nguyên lý the:</strong> vật duy nhất (<em>the Sun, the Earth</em>), cụm đã xác định (<em>The air in big cities</em>), nhạc cụ (<em>the piano</em>) &amp; nước liên bang (<em>the US, the UK</em>).' },
+        zero: { word: 'Ø', color: 'var(--active-beacon)', tag: 'Nói chung · Bữa ăn · Quốc gia đơn', en: 'She lives in Ø Viet Nam and has milk for Ø breakfast.', vi: 'Bạn ấy sống ở Việt Nam và uống sữa cho bữa sáng.', note: '<strong>Nguyên lý Ø (Zero Article):</strong> không dùng mạo từ trước danh từ không đếm được/số nhiều nói chung (<em>Ø smoke, Ø life</em>), bữa ăn (<em>Ø breakfast</em>) và tên nước đơn (<em>Ø Viet Nam</em>).' }
+      };
+      var curAct = 'cycle', curMode = 'if', curArt = 'a';
+
+      function updateGreenLab() {
+        var c = COND_DATA[curAct], a = ART_DATA[curArt], isGreen = curMode === 'if';
+        var tone = isGreen ? 'var(--ok)' : 'var(--active-beacon)';
+        var treeCol = isGreen ? 'var(--ok)' : 'var(--muted)';
+        document.getElementById('labSkyBg').setAttribute('fill', tone);
+        document.getElementById('labSkyBg').setAttribute('opacity', isGreen ? '0.16' : '0.20');
+        document.getElementById('labSun').setAttribute('fill', isGreen ? 'var(--ok)' : 'var(--muted)');
+        document.getElementById('labSun').setAttribute('opacity', isGreen ? '0.92' : '0.35');
+        document.getElementById('labSmogGroup').setAttribute('opacity', isGreen ? '0' : '1');
+        document.getElementById('labEarthArc').setAttribute('fill', tone);
+        document.getElementById('labTreeMain').setAttribute('fill', treeCol);
+        document.getElementById('labTreeLeft').setAttribute('fill', treeCol);
+        document.getElementById('labTreeRight').setAttribute('fill', treeCol);
+        document.getElementById('labEarthStatus').textContent = isGreen ? 'TRÁI ĐẤT XANH TƯƠI' : 'CẢNH BÁO Ô NHIỄM!';
+        document.getElementById('labCondBadge').setAttribute('fill', tone);
+        document.getElementById('labCondBadgeTxt').textContent = isGreen ? 'IF + HTĐ → WILL + V-inf' : 'UNLESS + HTĐ (0 NOT!) → WILL';
+        document.getElementById('labCondModeTxt').textContent = isGreen ? 'Hành động sống xanh' : 'Lật If...don\'t ↔ Unless';
+        document.getElementById('labCondLine1').textContent = isGreen ? c.ifL1 : c.unL1;
+        document.getElementById('labCondLine1').setAttribute('fill', isGreen ? 'var(--page-accent)' : 'var(--active-beacon)');
+        document.getElementById('labCondLine2').textContent = isGreen ? c.ifL2 : c.unL2;
+        document.getElementById('labCondVi').textContent = isGreen ? c.ifVi : c.unVi;
+        document.getElementById('labArtPill').setAttribute('fill', a.color);
+        document.getElementById('labArtWord').textContent = a.word;
+        document.getElementById('labArtTag').setAttribute('fill', a.color);
+        document.getElementById('labArtTag').textContent = a.tag;
+        document.getElementById('labArtEn').textContent = a.en;
+        document.getElementById('labArtVi').textContent = a.vi;
+        document.querySelectorAll('[data-act-key]').forEach(function (b) { var on = b.getAttribute('data-act-key') === curAct; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.querySelectorAll('[data-mode-key]').forEach(function (b) { var on = b.getAttribute('data-mode-key') === curMode; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.querySelectorAll('[data-art-key]').forEach(function (b) { var on = b.getAttribute('data-art-key') === curArt; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        var condNote = isGreen
+          ? '<strong>Nguyên lý Điều kiện loại 1:</strong> Mệnh đề <em>If</em> chia <strong>Hiện tại đơn</strong> (cấm <em>will</em>!), mệnh đề chính mới dùng <strong>will + V-inf</strong>.'
+          : '<strong>Phép lật Unless (NSHM 9–10đ):</strong> <em>' + c.equiv + '</em> — bỏ <strong>don\'t</strong> vì <strong>Unless</strong> đã mang nghĩa “nếu không”!';
+        document.getElementById('greenLabReadout').innerHTML = '<p class="text-base"><strong>🌍 Nhân–Quả:</strong> ' + condNote + '</p><p class="text-base mt-2"><strong>🎛️ Mạo từ:</strong> ' + a.note + '</p>';
+      }
+
+      function initGreenLab() {
+        document.querySelectorAll('[data-act-key]').forEach(function (b) { b.addEventListener('click', function () { curAct = b.getAttribute('data-act-key'); updateGreenLab(); }); });
+        document.querySelectorAll('[data-mode-key]').forEach(function (b) { b.addEventListener('click', function () { curMode = b.getAttribute('data-mode-key'); updateGreenLab(); }); });
+        document.querySelectorAll('[data-art-key]').forEach(function (b) { b.addEventListener('click', function () { curArt = b.getAttribute('data-art-key'); updateGreenLab(); }); });
+        document.getElementById('labSpeakCond').addEventListener('click', function () {
+          var c = COND_DATA[curAct], txt = curMode === 'if' ? (c.ifL1 + ' ' + c.ifL2) : (c.unL1 + ' ' + c.unL2);
+          if (window.startTTS) window.startTTS('u11-lab-cond-' + curAct + '-' + curMode, 'First Conditional', txt, 'en-US');
+        });
+        document.getElementById('labSpeakArt').addEventListener('click', function () {
+          var txt = ART_DATA[curArt].en.replace(/Ø\s*/g, '');
+          if (window.startTTS) window.startTTS('u11-lab-art-' + curArt, 'Articles', txt, 'en-US');
+        });
+        updateGreenLab();
+        if (window.SubjectProgress && window.SubjectProgress.markNodeVisited) window.SubjectProgress.markNodeVisited('u11-lt');
+      }
+
+      ChapterEngine.init({
+        id: 'u11',
+        code: 'Unit 11',
+        title: 'Our Greener World',
+        principleTitle: 'Bộ lọc Mạo từ (a / an / the / Ø) & Cỗ máy Nhân–Quả Điều kiện loại 1',
+        principle: '<strong>Nguyên lý gốc:</strong> Mạo từ nhìn vào tính xác định (<strong>a/an</strong> lần đầu đếm được số ít, <strong>the</strong> đã rõ/duy nhất/<em>the US</em>, <strong>Ø</strong> nói chung/bữa ăn/<em>Viet Nam</em>); còn <strong>Câu điều kiện loại 1</strong> chia đôi 2 vế rõ ràng: mệnh đề <strong>If</strong> LUÔN ở Hiện tại đơn (cấm <em>will</em>), mệnh đề chính mới dùng <strong>will + V-inf</strong>.',
+        ttsSummary: 'Unit 11: Our Greener World. Nguyên lý gốc: mạo từ a và an dùng cho danh từ đếm được số ít nhắc lần đầu theo âm đọc, the dùng cho vật duy nhất hoặc đã xác định và các nước liên bang như the US, còn không dùng mạo từ trước danh từ nói chung, bữa ăn và tên nước đơn như Viet Nam. Câu điều kiện loại 1 luôn chia Hiện tại đơn trong mệnh đề If và tuyệt đối cấm will, mệnh đề chính mới dùng will cộng động từ nguyên thể.',
+        bridge: {
+          prev: { label: 'Unit 10 · Our Houses in the Future', href: 'unit-10-our-houses-in-the-future.html' },
+          next: { label: 'Unit 12 · Robots', href: 'unit-12-robots.html' },
+          why: 'Ghép Hiện tại đơn (Unit 1), Danh từ C/U (Unit 5) và Tương lai đơn will (Unit 10) thành Mạo từ & Câu điều kiện loại 1, chuẩn bị bước sang So sánh nhất & will be able to ở Unit 12.'
+        },
+        lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u11) || [],
+        formulaHeading: '🙈 Bảng Quy Tắc Vàng Unit 11 — Chế độ Che ô tự kiểm tra',
+        formulaCols: ['Hạng mục', 'Công thức / Quy tắc chuẩn', 'Bẫy & Ngoại lệ cần nhớ'],
+        formulaTable: [
+          ['Mạo từ a / an', 'Danh từ đếm được số ít · lần đầu · nghề nghiệp', 'Nhìn ÂM ĐỌC: an hour, an umbrella ≠ a university'],
+          ['Mạo từ the', 'Đã rõ / lần 2 · vật duy nhất · nhạc cụ · so sánh nhất', 'Nước liên bang/số nhiều: the US, the UK, the Philippines'],
+          ['Zero Article (Ø)', 'Nói chung (số nhiều/U) · bữa ăn · nước đơn · next/last', 'Ø Viet Nam, for Ø breakfast, Ø smoke ≠ The air in big cities'],
+          ['First Conditional', 'If + S + V(s/es) / am-is-are, S + will/won\'t + V-inf', 'Cấm WILL sau If! Câu hỏi đảo modal: what should you bring?'],
+          ['Đổi If ↔ Unless & 3Rs', 'If ... don\'t/doesn\'t ↔ Unless + khẳng định ↔ V, or...', 'recycling bin ≠ recyclable materials ≠ recycled paper']
+        ],
+        traps: [
+          { title: 'Chia will trong mệnh đề If & thêm not vào mệnh đề Unless', wrong: 'Viết <em>If people will cycle, the air is cleaner</em> hoặc <em>Unless you don\'t hurry, you will be late.</em>', right: 'Vế If luôn ở HTĐ (<strong>If people cycle, ... will be</strong>); sau <strong>Unless</strong> để khẳng định (<strong>Unless you hurry</strong>).' },
+          { title: 'Nhầm bộ 3 recycling / recyclable / recycled & environmental friendly', wrong: 'Viết <em>recycled bins</em>, <em>recycling materials</em> hoặc <em>environmental friendly products</em>.', right: 'Khóa chuẩn: <strong>recycling bins</strong> (mục đích), <strong>recyclable materials</strong> (có thể tái chế), <strong>recycled paper</strong> (đã tái chế), <strong>environmentally friendly</strong> (adv + adj).' },
+          { title: 'Dùng sai mạo từ Ø vs the & nhầm nghĩa 3 Idioms NSHM', wrong: 'Viết <em>in the Viet Nam</em>, <em>for the breakfast</em>, hoặc dịch <em>under the weather</em> là “dưới thời tiết”.', right: 'Dùng <strong>in Ø Viet Nam, for Ø breakfast, The air in big cities</strong>; nhớ <strong>be under the weather</strong> = mệt mỏi/không khỏe, <strong>a drop in the ocean</strong> = như muối bỏ biển.' }
+        ],
+        essays: [
+          {
+            id: 'u11-es-club', badge: 'Chuẩn SGK · Writing 3Rs Club (Skills 2)',
+            title: 'Viết đoạn văn (50–60 từ) kể 2 ý tưởng bạn em sẽ làm nếu trở thành Chủ tịch CLB 3Rs (áp dụng Study Skill).',
+            hint: 'Dùng khung: My classmate is..., If he/she becomes..., Firstly + giải thích, Secondly + ví dụ.',
+            steps: [
+              '<strong>Bước 1 (Mở đoạn):</strong> <em>My classmate is Nam. If he <strong>becomes</strong> the president of the 3Rs Club, he will do two things to make our school greener.</em>',
+              '<strong>Bước 2 (Firstly + giải thích):</strong> <em><strong>Firstly,</strong> he will put a recycling bin in every classroom. Then students can classify plastic bottles and waste paper easily.</em>',
+              '<strong>Bước 3 (Secondly + ví dụ):</strong> <em><strong>Secondly,</strong> he will organise book fairs every term. At these events, students can exchange their used books instead of buying new ones.</em>'
+            ]
+          },
+          {
+            id: 'u11-es-adv', level: 'adv', badge: 'Nâng cao NSHM · Viết lại câu 3–4 từ',
+            title: 'Hoàn thành 3 câu viết lại (3–4 từ): (1) Because we don\'t recycle paper, we don\'t save lots of trees. (WILL) · (2) It\'s forbidden to throw garbage here. (MUSTN\'T) · (3) I couldn\'t join because I was feeling tired. (WEATHER)',
+            hint: 'Câu 1 đổi sang If + khẳng định, we will; câu 2 đổi forbidden sang mustn\'t + V; câu 3 dùng thành ngữ 3 từ chứa WEATHER.',
+            steps: [
+              '<strong>Bước 1 (Câu 1 — WILL):</strong> <em>If we <strong>recycle paper, we will</strong> save lots of trees.</em> (4 từ)',
+              '<strong>Bước 2 (Câu 2 — MUSTN\'T):</strong> <em>You <strong>mustn\'t throw garbage</strong> here.</em> (3 từ)',
+              '<strong>Bước 3 (Câu 3 — WEATHER):</strong> <em>I couldn\'t join because I was <strong>under the weather</strong>.</em> (3 từ)'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Mạo từ a/an/the/Ø', q: 'Chọn đáp án đúng nhất: “______ air in big cities is often polluted by ______ smoke from factories, especially in ______ US.”', opts: ['Ø / the / Ø', 'The / Ø / the', 'The / the / Ø', 'An / Ø / the'], ans: 1, exp: '<strong>The air in big cities</strong> đã xác định → <em>The</em>; <strong>smoke</strong> nói chung không đếm được → <em>Ø</em>; nước liên bang → <em>the US</em>.' },
+          { tag: 'Điều kiện loại 1', q: 'Chọn câu ĐÚNG ngữ pháp hoàn toàn (chú ý vị trí <em>If</em> và đảo ngữ câu hỏi):', opts: ['If people will use buses, the air is cleaner.', 'If you go on a picnic, what bottles you will bring?', 'If we don\'t waste paper, we will save more trees.', 'Unless you don\'t turn off the tap, you will waste water.'], ans: 2, exp: 'Mệnh đề <em>If</em> chia Hiện tại đơn (<strong>don\'t waste</strong>), vế chính chia Tương lai đơn (<strong>will save</strong>).' },
+          { tag: 'Biến đổi Unless', q: 'Câu nào ĐỒNG NGHĨA với: “Turn off the lights when going out, or we will waste a lot of electricity.”', opts: ['Unless we turn off the lights when going out, we will waste a lot of electricity.', 'Unless we don\'t turn off the lights when going out, we will waste a lot of electricity.', 'If we turn off the lights when going out, we will waste a lot of electricity.', 'Unless we turn off the lights when going out, we won\'t waste electricity.'], ans: 0, exp: '<em>V-inf, or S + will...</em> ↔ <strong>Unless + S + V (khẳng định), S + will...</strong> (cấm thêm <em>don\'t</em> sau <em>Unless</em>).' },
+          { tag: 'Word Form 3Rs', q: '“Please collect all ______ bottles and put them into the ______ bins.”', opts: ['recycling / recyclable', 'recyclable / recycling', 'recycled / recycle', 'recycle / recycled'], ans: 1, exp: 'Chai có thể tái chế = <strong>recyclable</strong> bottles; thùng dùng để tái chế = <strong>recycling</strong> bins.' },
+          { tag: 'Idiom & Phrasal Verb', q: '“These three Rs ______ Reduce, Reuse, and Recycle. Sadly, Mai couldn\'t join our Green Day because she was ______.”', opts: ['stand up / weather the storm', 'turn into / a drop in the ocean', 'stand for / under the weather', 'break down / under the weather'], ans: 2, exp: '<strong>stand for</strong> = viết tắt của; <strong>be under the weather</strong> = cảm thấy mệt mỏi, không khỏe.' }
+        ],
+        onLabInit: initGreenLab,
+        onLabShow: updateGreenLab
+      });
+    })();
+  </script>
+</body>
+</html>

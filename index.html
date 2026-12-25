@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Tiếng Anh 6 · Lớp 6A03 — Bản đồ Cây Tri Thức (Global Success + NSHM)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-1" class="antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="flex items-center gap-2 font-extrabold text-base">
+        <span>🇬🇧</span><span>Tiếng Anh 6 · Lớp 6A03</span>
+      </div>
+      <div class="khtn-header-actions">
+        <button type="button" id="themeToggle" class="khtn-icon-btn" aria-pressed="false" title="Đổi giao diện Sáng / Tối">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span id="themeLabel" class="khtn-btn-text">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl w-full min-w-0 mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- Mở đầu trực diện: Tiêu đề + Nút Chọn nhanh Bài học + Tiến độ sống & Học tiếp -->
+    <section class="khtn-masthead space-y-4 min-w-0">
+      <div class="flex flex-wrap items-start justify-between gap-4 min-w-0">
+        <div class="space-y-1.5 khtn-prose min-w-0">
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Bản đồ Cây Tri Thức Tiếng Anh 6</h1>
+          <p class="text-base khtn-muted">Trọn bộ 12 Units Global Success (Tập 1 &amp; Tập 2) tích hợp song song Nâng cao NSHM 9–10đ, phát âm chuẩn <strong>en-US</strong> và 12 Phòng Lab SVG tương tác cho Khải &amp; lớp 6A03.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5 min-w-0 max-w-full">
+          <button type="button" id="homeQuickPickerBtn" class="khtn-cta min-h-[44px] max-w-full">⚡ Chọn nhanh Bài học</button>
+          <a href="tieng-anh-tong-quan-on-thi.html" class="khtn-cta-subtle min-h-[44px] max-w-full inline-flex items-center" style="border-color: var(--sub-onthi); color: var(--sub-onthi);">🏆 Đấu trường Tổng ôn</a>
+        </div>
+      </div>
+
+      <!-- Thanh tiến độ sống + Thẻ Học tiếp -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-3 pt-1 min-w-0">
+        <div class="md:col-span-7 min-w-0 khtn-surface-soft rounded-xl p-3.5 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-sm font-bold">
+            <span id="homeRankLabel" class="min-w-0">🧭 Khởi hành chinh phục 60 sao Tiếng Anh 6</span>
+            <span id="homeStarNums" class="khtn-nums shrink-0" style="color: var(--page-accent);">0 / 60 ⭐</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full overflow-hidden" style="background: var(--border);">
+            <div id="homeStarBar" class="h-full rounded-full" style="width: 0%; background: var(--page-accent); transition: width 0.35s var(--ease-out);"></div>
+          </div>
+          <div id="homeMetaRow" class="text-sm khtn-muted khtn-nums">Đã ôn 0/36 bài 5 phút · 0/36 chiêu NSHM · Thi thử: Chưa thi</div>
+        </div>
+        <div id="homeContinueBox" class="md:col-span-5 min-w-0 khtn-surface-soft rounded-xl p-3.5 flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
+          <div class="min-w-0 flex-1">
+            <div class="text-sm font-extrabold" style="color: var(--active-beacon);">▶️ Học tiếp ngay</div>
+            <div id="homeContinueTitle" class="text-base font-bold truncate">Unit 1 · My New School</div>
+            <div id="homeContinuePath" class="text-sm khtn-muted truncate">📘 Tập 1 · Khởi đầu năm học</div>
+          </div>
+          <a id="homeContinueHref" href="unit-01-my-new-school.html#ly-thuyet" class="khtn-cta min-h-[44px] shrink-0 inline-flex items-center">Vào học →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mindmap SVG 12 Units Tập 1 ↔ Tập 2 trong .khtn-mindmap-stage -->
+    <section class="space-y-2.5" aria-label="Bản đồ tư duy 12 Units Tiếng Anh 6">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 class="text-xl font-extrabold">🗺️ Bản đồ kết nối 12 Units (Tập 1 ↔ Tập 2)</h2>
+        <span class="text-sm khtn-muted">Chạm trực tiếp vào bất kỳ Unit nào để mở bài học</span>
+      </div>
+      <div class="khtn-mindmap-stage p-3 sm:p-4">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" class="w-full h-auto" role="img" aria-label="Sơ đồ 12 Units Tiếng Anh 6 Tập 1 và Tập 2">
+          <!-- Đường nối Tập 1 (trái) và Tập 2 (phải) về lõi giữa -->
+          <g fill="none" stroke-width="2" stroke-linecap="round">
+            <path d="M 380 180 C 330 180, 325 36, 285 36" stroke="var(--sub-tap1)" opacity="0.65"/>
+            <path d="M 380 180 C 330 180, 325 93, 285 93" stroke="var(--sub-tap1)" opacity="0.65"/>
+            <path d="M 380 180 C 330 180, 325 150, 285 150" stroke="var(--sub-tap1)" opacity="0.65"/>
+            <path d="M 380 180 C 330 180, 325 207, 285 207" stroke="var(--sub-tap1)" opacity="0.65"/>
+            <path d="M 380 180 C 330 180, 325 264, 285 264" stroke="var(--sub-tap1)" opacity="0.65"/>
+            <path d="M 380 180 C 330 180, 325 321, 285 321" stroke="var(--sub-tap1)" opacity="0.65"/>
+
+            <path d="M 580 180 C 630 180, 635 36, 675 36" stroke="var(--sub-tap2)" opacity="0.65"/>
+            <path d="M 580 180 C 630 180, 635 93, 675 93" stroke="var(--sub-tap2)" opacity="0.65"/>
+            <path d="M 580 180 C 630 180, 635 150, 675 150" stroke="var(--sub-tap2)" opacity="0.65"/>
+            <path d="M 580 180 C 630 180, 635 207, 675 207" stroke="var(--sub-tap2)" opacity="0.65"/>
+            <path d="M 580 180 C 630 180, 635 264, 675 264" stroke="var(--sub-tap2)" opacity="0.65"/>
+            <path d="M 580 180 C 630 180, 635 321, 675 321" stroke="var(--sub-tap2)" opacity="0.65"/>
+            <line x1="480" y1="226" x2="480" y2="278" stroke="var(--sub-onthi)" stroke-dasharray="5 4"/>
+          </g>
+
+          <!-- Nút lõi giữa -->
+          <g>
+            <rect x="380" y="132" width="200" height="94" rx="18" fill="var(--mm-core-bg)" stroke="var(--mm-core-stroke)" stroke-width="2.5"/>
+            <text x="480" y="166" text-anchor="middle" fill="var(--mm-core-ink)" font-size="18" font-weight="800">TIẾNG ANH 6</text>
+            <text x="480" y="189" text-anchor="middle" fill="var(--mm-core-sub)" font-size="13" font-weight="600">Global Success + NSHM</text>
+            <text x="480" y="210" text-anchor="middle" fill="var(--mm-core-sub)" font-size="12" font-weight="600">12 Units · 36 Bài 5 phút</text>
+          </g>
+
+          <!-- Nút Đấu trường Tổng ôn bên dưới lõi -->
+          <a href="tieng-anh-tong-quan-on-thi.html">
+            <rect x="372" y="278" width="216" height="58" rx="14" fill="var(--surface)" stroke="var(--sub-onthi)" stroke-width="2.2"/>
+            <text x="480" y="303" text-anchor="middle" fill="var(--sub-onthi)" font-size="14" font-weight="800">🏆 Đấu trường Tổng ôn 10đ</text>
+            <text x="480" y="323" text-anchor="middle" fill="var(--muted)" font-size="12" font-weight="600">4 Reviews · Phản xạ 60s · Thi thử</text>
+          </a>
+
+          <!-- Cột trái: 6 Unit Tập 1 (Royal Indigo) -->
+          <a href="unit-01-my-new-school.html"><rect x="16" y="14" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap1)" stroke-width="1.8"/><text x="30" y="33" fill="var(--sub-tap1)" font-size="13" font-weight="800">U1 · My New School</text><text x="30" y="49" fill="var(--muted)" font-size="11.5" font-weight="600">Present Simple · Adverbs · /ɑː/ /ʌ/</text></a>
+          <a href="unit-02-my-house.html"><rect x="16" y="71" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap1)" stroke-width="1.8"/><text x="30" y="90" fill="var(--sub-tap1)" font-size="13" font-weight="800">U2 · My House</text><text x="30" y="106" fill="var(--muted)" font-size="11.5" font-weight="600">Possessive 's · Prepositions · /s/ /z/</text></a>
+          <a href="unit-03-my-friends.html"><rect x="16" y="128" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap1)" stroke-width="1.8"/><text x="30" y="147" fill="var(--sub-tap1)" font-size="13" font-weight="800">U3 · My Friends</text><text x="30" y="163" fill="var(--muted)" font-size="11.5" font-weight="600">Present Continuous · Stative · /b/ /p/</text></a>
+          <a href="unit-04-my-neighbourhood.html"><rect x="16" y="185" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap1)" stroke-width="1.8"/><text x="30" y="204" fill="var(--sub-tap1)" font-size="13" font-weight="800">U4 · My Neighbourhood</text><text x="30" y="220" fill="var(--muted)" font-size="11.5" font-weight="600">Comparative · Directions · /ɪ/ /iː/</text></a>
+          <a href="unit-05-natural-wonders-of-viet-nam.html"><rect x="16" y="242" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap1)" stroke-width="1.8"/><text x="30" y="261" fill="var(--sub-tap1)" font-size="13" font-weight="800">U5 · Natural Wonders</text><text x="30" y="277" fill="var(--muted)" font-size="11.5" font-weight="600">Countable/Uncountable · Must · /t/ /d/</text></a>
+          <a href="unit-06-our-tet-holiday.html"><rect x="16" y="299" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap1)" stroke-width="1.8"/><text x="30" y="318" fill="var(--sub-tap1)" font-size="13" font-weight="800">U6 · Our Tet Holiday</text><text x="30" y="334" fill="var(--muted)" font-size="11.5" font-weight="600">Should · Some/Any · Idioms · /s/ /ʃ/</text></a>
+
+          <!-- Cột phải: 6 Unit Tập 2 (Emerald Teal) -->
+          <a href="unit-07-television.html"><rect x="675" y="14" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap2)" stroke-width="1.8"/><text x="689" y="33" fill="var(--sub-tap2)" font-size="13" font-weight="800">U7 · Television</text><text x="689" y="49" fill="var(--muted)" font-size="11.5" font-weight="600">Wh-questions · and/but/so · /θ/ /ð/</text></a>
+          <a href="unit-08-sports-and-games.html"><rect x="675" y="71" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap2)" stroke-width="1.8"/><text x="689" y="90" fill="var(--sub-tap2)" font-size="13" font-weight="800">U8 · Sports &amp; Games</text><text x="689" y="106" fill="var(--muted)" font-size="11.5" font-weight="600">Past Simple · Imperatives · /e/ /æ/</text></a>
+          <a href="unit-09-cities-of-the-world.html"><rect x="675" y="128" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap2)" stroke-width="1.8"/><text x="689" y="147" fill="var(--sub-tap2)" font-size="13" font-weight="800">U9 · Cities of the World</text><text x="689" y="163" fill="var(--muted)" font-size="11.5" font-weight="600">Possessive Pronouns · What! · /əʊ/ /aʊ/</text></a>
+          <a href="unit-10-our-houses-in-the-future.html"><rect x="675" y="185" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap2)" stroke-width="1.8"/><text x="689" y="204" fill="var(--sub-tap2)" font-size="13" font-weight="800">U10 · Future Houses</text><text x="689" y="220" fill="var(--muted)" font-size="11.5" font-weight="600">Future will · Might · 2-syllable Stress</text></a>
+          <a href="unit-11-our-greener-world.html"><rect x="675" y="242" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap2)" stroke-width="1.8"/><text x="689" y="261" fill="var(--sub-tap2)" font-size="13" font-weight="800">U11 · Our Greener World</text><text x="689" y="277" fill="var(--muted)" font-size="11.5" font-weight="600">Articles a/an/the · If/Unless · Rhythm</text></a>
+          <a href="unit-12-robots.html"><rect x="675" y="299" width="269" height="44" rx="11" fill="var(--surface)" stroke="var(--sub-tap2)" stroke-width="1.8"/><text x="689" y="318" fill="var(--sub-tap2)" font-size="13" font-weight="800">U12 · Robots</text><text x="689" y="334" fill="var(--muted)" font-size="11.5" font-weight="600">Superlatives · will be able to · Tone</text></a>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Lưới 12 Units có badge sao sống (Tập 1 & Tập 2) -->
+    <section class="space-y-5" aria-label="Danh sách 12 Units Tiếng Anh 6">
+      <div class="space-y-3">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 class="text-xl font-extrabold" style="color: var(--sub-tap1);">📘 Tập 1 (Units 1–6) · Global Success + NSHM Q1</h2>
+          <span id="tap1StarsMeta" class="text-sm font-bold khtn-muted khtn-nums">0 / 30 ⭐</span>
+        </div>
+        <div id="gridTap1" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+      </div>
+
+      <div class="space-y-3">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 class="text-xl font-extrabold" style="color: var(--sub-tap2);">📗 Tập 2 (Units 7–12) · Global Success + NSHM Q2</h2>
+          <span id="tap2StarsMeta" class="text-sm font-bold khtn-muted khtn-nums">0 / 30 ⭐</span>
+        </div>
+        <div id="gridTap2" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+      </div>
+    </section>
+
+    <!-- Cửa vào Đấu trường Tổng ôn năm học -->
+    <section class="khtn-surface p-5 flex flex-wrap items-center justify-between gap-4 min-w-0" style="border-left: 4px solid var(--sub-onthi);">
+      <div class="space-y-1 khtn-prose min-w-0">
+        <h2 class="text-xl font-extrabold" style="color: var(--sub-onthi);">🏆 Đấu trường Tổng ôn 4 Reviews &amp; Thi thử 10 điểm</h2>
+        <p class="text-base khtn-muted">Phản xạ 60 giây Combo Streak (28 câu) · Bảng Thì Che ô · 14 Flashcard Viết lại câu có giọng đọc <strong>en-US</strong> · Đề thi thử 20 câu chấm thang 10.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 min-w-0 max-w-full">
+        <span id="homeArenaScore" class="text-base font-extrabold khtn-nums" style="color: var(--sub-onthi);">Chưa thi thử</span>
+        <a href="tieng-anh-tong-quan-on-thi.html" class="khtn-cta min-h-[44px] inline-flex items-center" style="background: var(--sub-onthi);">Vào Đấu trường →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="max-w-5xl mx-auto px-4 sm:px-6 py-6 text-sm khtn-muted border-t khtn-divider">
+    Học liệu tương tác Tiếng Anh 6 · Lớp 6A03 (Trường Ngôi Sao Hoàng Mai) · Chuẩn sgk-to-web v4.3.
+  </footer>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script>
+    (function () {
+      var UNITS_T1 = [
+        { id: 'u01', code: 'Unit 1', title: 'My New School', sub: 'Present Simple · Adverbs · /ɑː/ – /ʌ/', href: 'unit-01-my-new-school.html' },
+        { id: 'u02', code: 'Unit 2', title: 'My House', sub: 'Possessive Case · Prepositions · /s/ – /z/', href: 'unit-02-my-house.html' },
+        { id: 'u03', code: 'Unit 3', title: 'My Friends', sub: 'Present Continuous · Stative · /b/ – /p/', href: 'unit-03-my-friends.html' },
+        { id: 'u04', code: 'Unit 4', title: 'My Neighbourhood', sub: 'Comparative · Directions · /ɪ/ – /iː/', href: 'unit-04-my-neighbourhood.html' },
+        { id: 'u05', code: 'Unit 5', title: 'Natural Wonders', sub: 'Countable/Uncountable · Must · /t/ – /d/', href: 'unit-05-natural-wonders-of-viet-nam.html' },
+        { id: 'u06', code: 'Unit 6', title: 'Our Tet Holiday', sub: 'Should · Some/Any · 6 Idioms · /s/ – /ʃ/', href: 'unit-06-our-tet-holiday.html' }
+      ];
+      var UNITS_T2 = [
+        { id: 'u07', code: 'Unit 7', title: 'Television', sub: 'Wh-questions · and/but/so · /θ/ – /ð/', href: 'unit-07-television.html' },
+        { id: 'u08', code: 'Unit 8', title: 'Sports and Games', sub: 'Past Simple · Imperatives · /e/ – /æ/', href: 'unit-08-sports-and-games.html' },
+        { id: 'u09', code: 'Unit 9', title: 'Cities of the World', sub: 'Possessive Pronouns · What! · /əʊ/ – /aʊ/', href: 'unit-09-cities-of-the-world.html' },
+        { id: 'u10', code: 'Unit 10', title: 'Future Houses', sub: 'Future will · Might · 2-syllable Stress', href: 'unit-10-our-houses-in-the-future.html' },
+        { id: 'u11', code: 'Unit 11', title: 'Our Greener World', sub: 'Articles a/an/the · If/Unless · Rhythm', href: 'unit-11-our-greener-world.html' },
+        { id: 'u12', code: 'Unit 12', title: 'Robots', sub: 'Superlatives · will be able to · Tone', href: 'unit-12-robots.html' }
+      ];
+
+      function renderCards(list, mountId, accentVar) {
+        var box = document.getElementById(mountId);
+        if (!box) return 0;
+        var api = window.SubjectProgress;
+        var allProg = api ? api.getAll() : { lessons: {}, hk1Tasks: {} };
+        var tasks = allProg.hk1Tasks || {};
+        var starsSum = 0;
+
+        box.innerHTML = list.map(function (u) {
+          var rec = api ? api.getLessonStars(u.id) : null;
+          var stars = rec ? Number(rec.stars || 0) : 0;
+          starsSum += stars;
+          var lDone = 0;
+          for (var i = 0; i < 3; i++) { if (tasks['lesson-' + u.id + '-' + i]) lDone++; }
+          var starText = stars > 0 ? ('⭐ ' + stars + '/5') : '0/5 ⭐';
+          return (
+            '<article class="khtn-surface p-4 flex flex-col justify-between gap-3" style="border-top: 2.5px solid ' + accentVar + ';">' +
+              '<div class="space-y-1">' +
+                '<div class="flex items-center justify-between gap-2 text-sm font-extrabold">' +
+                  '<span style="color: ' + accentVar + ';">' + u.code + '</span>' +
+                  '<span class="khtn-nums" style="color: ' + (stars >= 5 ? 'var(--ok)' : 'var(--muted)') + ';">' + starText + '</span>' +
+                '</div>' +
+                '<h3 class="text-lg font-extrabold leading-snug">' + u.title + '</h3>' +
+                '<p class="text-base khtn-muted leading-snug">' + u.sub + '</p>' +
+              '</div>' +
+              '<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t khtn-divider">' +
+                '<a href="' + u.href + '#ly-thuyet" class="text-sm font-extrabold hover:underline" style="color: ' + accentVar + ';">⚡ Ôn 5p (' + lDone + '/3) →</a>' +
+                '<a href="' + u.href + '#nang-cao" class="text-sm font-bold hover:underline" style="color: var(--sub-nangcao);">🚀 NSHM 9–10đ</a>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+        return starsSum;
+      }
+
+      function initHome() {
+        var s1 = renderCards(UNITS_T1, 'gridTap1', 'var(--sub-tap1)');
+        var s2 = renderCards(UNITS_T2, 'gridTap2', 'var(--sub-tap2)');
+        var totalStars = s1 + s2;
+
+        var t1El = document.getElementById('tap1StarsMeta');
+        var t2El = document.getElementById('tap2StarsMeta');
+        if (t1El) t1El.textContent = s1 + ' / 30 ⭐';
+        if (t2El) t2El.textContent = s2 + ' / 30 ⭐';
+
+        var api = window.SubjectProgress;
+        var allProg = api ? api.getAll() : { hk1Tasks: {}, exams: {}, lastVisited: null };
+        var tasks = allProg.hk1Tasks || {};
+        var lessonsDone = 0;
+        var advDone = 0;
+        Object.keys(tasks).forEach(function (k) {
+          if (!tasks[k]) return;
+          if (k.indexOf('lesson-u') === 0) lessonsDone++;
+          else if (k.indexOf('adv-u') === 0) advDone++;
+        });
+        var bestExam = allProg.exams && allProg.exams.ta6 ? allProg.exams.ta6.best : null;
+
+        var pct = Math.min(100, Math.round((totalStars / 60) * 100));
+        var rank = pct >= 85 ? '👑 Huyền thoại 10 Điểm' : pct >= 55 ? '🛡️ Chuyên gia 9+' : pct >= 25 ? '⚔️ Thám hiểm Tiếng Anh' : '🧭 Tân binh 6A03';
+        var rEl = document.getElementById('homeRankLabel');
+        var nEl = document.getElementById('homeStarNums');
+        var bEl = document.getElementById('homeStarBar');
+        var mEl = document.getElementById('homeMetaRow');
+        var aEl = document.getElementById('homeArenaScore');
+        if (rEl) rEl.textContent = rank + ' (' + pct + '%)';
+        if (nEl) nEl.textContent = totalStars + ' / 60 ⭐';
+        if (bEl) bEl.style.width = pct + '%';
+        if (mEl) mEl.textContent = 'Đã ôn ' + lessonsDone + '/36 bài 5 phút · ' + advDone + '/36 chiêu NSHM · Thi thử: ' + (bestExam !== null ? (bestExam + '/10đ') : 'Chưa thi');
+        if (aEl) aEl.textContent = bestExam !== null ? ('🏅 Kỉ lục: ' + bestExam + ' / 10đ') : 'Chưa thi thử';
+
+        var last = api && api.getLastVisited ? api.getLastVisited() : null;
+        if (last && last.href) {
+          var ct = document.getElementById('homeContinueTitle');
+          var cp = document.getElementById('homeContinuePath');
+          var ch = document.getElementById('homeContinueHref');
+          if (ct && last.title) ct.textContent = last.title;
+          if (cp && last.path) cp.textContent = last.path;
+          if (ch) ch.setAttribute('href', last.href);
+        }
+
+        var pickBtn = document.getElementById('homeQuickPickerBtn');
+        if (pickBtn) {
+          pickBtn.addEventListener('click', function () {
+            if (window.SubjectAtlas && typeof window.SubjectAtlas.openLessonPicker === 'function') {
+              window.SubjectAtlas.openLessonPicker();
+            }
+          });
+        }
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initHome);
+      else initHome();
+    })();
+  </script>
+</body>
+</html>

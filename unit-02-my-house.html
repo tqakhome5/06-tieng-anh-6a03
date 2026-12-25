@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 2 · My House — Tiếng Anh 6 (Lớp 6A03)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <style>
+    .en-tts-chip { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.25rem 0.65rem; min-height: 36px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--page-accent); font-size: 0.9375rem; font-weight: 700; cursor: pointer; vertical-align: middle; margin: 0.15rem 0.1rem; transition: border-color 140ms ease, background-color 140ms ease; }
+    .en-tts-chip:hover { border-color: var(--page-accent); background: var(--page-accent-soft); }
+    .u2-pill-active { background: var(--page-accent) !important; color: #FFFFFF !important; border-color: var(--page-accent) !important; }
+  </style>
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-1" class="antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="flex items-center gap-2 font-extrabold text-base"><span>📘</span><span>Unit 2 · My House</span></div>
+      <div class="khtn-header-actions">
+        <button type="button" id="themeToggle" class="khtn-icon-btn" aria-pressed="false" title="Đổi giao diện Sáng / Tối"><span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel" class="khtn-btn-text">Tối</span></button>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-5 pb-14 space-y-6">
+    <header class="khtn-surface p-5 flex flex-wrap items-center justify-between gap-3" style="border-top: 3px solid var(--page-accent);">
+      <div class="space-y-1">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">📘 TẬP 1 · UNIT 2 · SGK TR. 16–25 + NÂNG CAO NSHM</div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Unit 2 · My House</h1>
+        <p class="text-base khtn-muted">Nắm chắc <strong>Nguyên lý</strong> Sở hữu cách (<em>'s / ' / of</em>), 7 Giới từ vị trí không gian và phát âm đuôi <em>-s/-es</em>.</p>
+      </div>
+      <div id="chStarStatus" class="px-3.5 py-2 rounded-xl border khtn-divider text-sm font-extrabold khtn-nums" style="background: var(--surface-soft); color: var(--page-accent);">Chưa làm Quiz (0/5 ⭐)</div>
+    </header>
+
+    <section id="panel-ly-thuyet" class="space-y-5"><div id="chTheoryMount"></div></section>
+
+    <section id="panel-lab" class="hidden space-y-4" aria-label="Phòng Lab Phòng khách 2D và Giới từ vị trí">
+      <div class="khtn-masthead space-y-1.5">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 PHÒNG LAB TƯƠNG TÁC SVG · ROOM &amp; PREPOSITIONS LAB</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Phòng Khách 2D: Di chuyển Vật theo 7 Giới Từ &amp; Soi Đuôi -s/-es</h2>
+        <p class="text-base khtn-muted">Chọn nhân vật rồi bấm từng giới từ để xem vị trí đổi ngay trên sơ đồ phòng khách và nghe câu mẫu chuẩn Mỹ (<em>en-US</em>).</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-surface p-4 space-y-3">
+          <div class="khtn-svg-canvas">
+            <svg id="u2RoomSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-label="Phòng khách 2D mô phỏng 7 giới từ vị trí">
+              <rect x="0" y="0" width="560" height="228" fill="var(--surface-soft)" />
+              <rect x="0" y="228" width="560" height="92" fill="var(--surface)" />
+              <line x1="0" y1="228" x2="560" y2="228" stroke="var(--border)" stroke-width="2" />
+              <rect x="28" y="26" width="96" height="72" rx="6" fill="var(--surface)" stroke="var(--page-accent)" stroke-width="2" />
+              <line x1="76" y1="26" x2="76" y2="98" stroke="var(--border)" stroke-width="1.5" />
+              <line x1="28" y1="62" x2="124" y2="62" stroke="var(--border)" stroke-width="1.5" />
+              <rect x="195" y="28" width="76" height="50" rx="5" fill="var(--surface)" stroke="var(--border)" stroke-width="2" />
+              <circle cx="222" cy="48" r="7" fill="var(--sub-nangcao)" />
+              <path d="M204 72 L226 52 L244 66 L256 56 L264 72 Z" fill="var(--ok)" opacity="0.65" />
+              <g id="u2BoxBack"><rect x="24" y="198" width="70" height="52" rx="5" fill="var(--sub-nangcao-soft)" stroke="var(--sub-nangcao)" stroke-width="2" /><text x="59" y="266" text-anchor="middle" font-size="11" font-weight="700" fill="var(--muted)">box</text></g>
+              <g id="u2Table"><rect x="116" y="182" width="96" height="12" rx="4" fill="var(--page-accent)" /><rect x="124" y="194" width="8" height="58" fill="var(--page-accent)" opacity="0.8" /><rect x="196" y="194" width="8" height="58" fill="var(--page-accent)" opacity="0.8" /><text x="164" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="var(--muted)">table</text></g>
+              <g id="u2BehindSlot"></g>
+              <g id="u2Sofa"><rect x="234" y="160" width="112" height="52" rx="10" fill="var(--page-accent-soft)" stroke="var(--page-accent)" stroke-width="2" /><rect x="230" y="184" width="120" height="36" rx="8" fill="var(--page-accent)" opacity="0.85" /><rect x="238" y="220" width="8" height="14" fill="var(--ink)" /><rect x="334" y="220" width="8" height="14" fill="var(--ink)" /><text x="290" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="var(--muted)">sofa</text></g>
+              <g id="u2Tv"><rect x="378" y="128" width="72" height="48" rx="6" fill="var(--ink)" stroke="var(--border)" stroke-width="2" /><rect x="386" y="136" width="56" height="32" rx="3" fill="var(--page-accent-soft)" opacity="0.35" /><rect x="408" y="176" width="12" height="14" fill="var(--muted)" /><rect x="392" y="190" width="44" height="6" rx="3" fill="var(--muted)" /><text x="414" y="212" text-anchor="middle" font-size="11" font-weight="700" fill="var(--muted)">TV</text></g>
+              <g id="u2StandLamp"><line x1="468" y1="154" x2="468" y2="238" stroke="var(--muted)" stroke-width="3" /><polygon points="452,154 484,154 476,128 460,128" fill="var(--sub-nangcao)" /><ellipse cx="468" cy="240" rx="14" ry="4" fill="var(--muted)" /><text x="468" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--muted)">lamp</text></g>
+              <g id="u2Shelf"><rect x="514" y="138" width="34" height="102" rx="4" fill="var(--surface)" stroke="var(--ok)" stroke-width="2" /><line x1="514" y1="172" x2="548" y2="172" stroke="var(--ok)" stroke-width="1.5" /><line x1="514" y1="206" x2="548" y2="206" stroke="var(--ok)" stroke-width="1.5" /><text x="531" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--muted)">shelf</text></g>
+              <g id="u2FrontSlot">
+                <g id="u2Mover" transform="translate(164, 162)">
+                  <circle cx="0" cy="0" r="19" fill="var(--active-beacon)" stroke="#FFFFFF" stroke-width="2.5" />
+                  <text id="u2MoverIcon" x="0" y="6" text-anchor="middle" font-size="18">🐱</text>
+                </g>
+              </g>
+              <g id="u2BoxFront" opacity="0.92"><rect x="24" y="220" width="70" height="30" rx="3" fill="var(--sub-nangcao)" opacity="0.28" stroke="var(--sub-nangcao)" stroke-width="1.5" /></g>
+              <rect x="16" y="278" width="528" height="32" rx="8" fill="var(--page-accent-soft)" stroke="var(--page-accent)" stroke-width="1.2" />
+              <text id="u2SvgSentence" x="280" y="299" text-anchor="middle" font-size="14" font-weight="800" fill="var(--page-accent)">The cat is on the table.</text>
+            </svg>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="text-base font-extrabold" id="u2LiveSentence">The cat is <span style="color: var(--active-beacon);">on</span> the table.</div>
+            <button id="u2SpeakBtn" type="button" class="khtn-cta min-h-[44px]">🔊 Nghe câu mẫu (en-US)</button>
+          </div>
+        </div>
+
+        <div class="khtn-surface p-4 space-y-4">
+          <div class="space-y-2">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">1. Chọn nhân vật / đồ vật di chuyển</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-u2-item="cat" class="khtn-cta-subtle min-h-[44px] u2-pill-active">🐱 The cat</button>
+              <button type="button" data-u2-item="lamp" class="khtn-cta-subtle min-h-[44px]">💡 The lamp</button>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">2. Bấm 1 trong 7 giới từ vị trí (SGK)</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-u2-prep="in" class="khtn-cta-subtle min-h-[44px]">in (trong)</button>
+              <button type="button" data-u2-prep="on" class="khtn-cta-subtle min-h-[44px] u2-pill-active">on (trên mặt)</button>
+              <button type="button" data-u2-prep="under" class="khtn-cta-subtle min-h-[44px]">under (dưới)</button>
+              <button type="button" data-u2-prep="behind" class="khtn-cta-subtle min-h-[44px]">behind (sau)</button>
+              <button type="button" data-u2-prep="in_front_of" class="khtn-cta-subtle min-h-[44px]">in front of (trước)</button>
+              <button type="button" data-u2-prep="next_to" class="khtn-cta-subtle min-h-[44px]">next to (cạnh)</button>
+              <button type="button" data-u2-prep="between" class="khtn-cta-subtle min-h-[44px] col-span-2">between ... and ... (ở giữa 2 vật)</button>
+            </div>
+          </div>
+
+          <div id="u2PrepReadout" class="khtn-lab-readout">
+            <strong>🔑 Nguyên lý không gian:</strong> <strong>on</strong> dùng khi vật nằm trên bề mặt và có tiếp xúc trực tiếp (<em>on the table, on the wall</em>).
+          </div>
+
+          <div class="pt-3 border-t khtn-divider space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--sub-nangcao);">3. Soi nhanh phát âm đuôi -s/-es (Bấm để nghe en-US)</div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-u2-sfx="s" class="khtn-cta-subtle min-h-[44px]">🔊 lamps /s/</button>
+              <button type="button" data-u2-sfx="z" class="khtn-cta-subtle min-h-[44px]">🔊 tables /z/</button>
+              <button type="button" data-u2-sfx="iz" class="khtn-cta-subtle min-h-[44px]">🔊 houses /ɪz/</button>
+            </div>
+            <div id="u2SfxReadout" class="khtn-surface-soft p-3 rounded-xl text-base">Bấm từng nút trên để nghe phát âm thật và soi ngay bẫy <strong>houses /ˈhaʊzɪz/</strong>!</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-tu-luan" class="hidden space-y-5"><div id="chEssayMount"></div></section>
+    <section id="panel-quiz" class="hidden space-y-5"><div id="chQuizMount"></div></section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u02-data.js"></script>
+  <script src="assets/data/adv/u02-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+  (function () {
+    'use strict';
+    var labState = { item: 'cat', prep: 'on' };
+    var ITEMS = {
+      cat: { icon: '🐱', subj: 'The cat' },
+      lamp: { icon: '💡', subj: 'The small lamp' }
+    };
+    var PREPS = {
+      in: { x: 59, y: 214, behind: false, phrase: 'in the box', label: 'in', tip: '<strong>in</strong> chỉ vị trí nằm gọn bên trong vật chứa có không gian bao quanh (<em>in the box, in the wardrobe</em>).' },
+      on: { x: 164, y: 162, behind: false, phrase: 'on the table', label: 'on', tip: '<strong>on</strong> dùng khi vật nằm trên bề mặt và có tiếp xúc trực tiếp (<em>on the table, on the wall</em>).' },
+      under: { x: 164, y: 224, behind: false, phrase: 'under the table', label: 'under', tip: '<strong>under</strong> (= <em>beneath</em>) chỉ vị trí ở ngay phía bên dưới gầm bàn hoặc gầm giường (<em>under the bed</em>).' },
+      behind: { x: 290, y: 152, behind: true, phrase: 'behind the sofa', label: 'behind', tip: '<strong>behind</strong> là ở phía sau lưng một vật khác (bị che khuất một phần như trong hình SVG!).' },
+      in_front_of: { x: 414, y: 218, behind: false, phrase: 'in front of the TV', label: 'in front of', tip: '<strong>in front of</strong> là ở ngay đằng trước (nhớ luôn có đủ 3 từ, tuyệt đối không quên chữ <strong>of</strong>!).' },
+      next_to: { x: 360, y: 204, behind: false, phrase: 'next to the sofa', label: 'next to', tip: '<strong>next to</strong> (= <em>beside</em>) là đứng sát ngay bên cạnh (nhớ luôn có chữ <strong>to</strong> đi kèm!).' },
+      between: { x: 492, y: 212, behind: false, phrase: 'between the standing lamp and the shelf', label: 'between', tip: '<strong>between A and B</strong> luôn dùng khi vật nằm ở chính giữa hai đối tượng nối bằng <strong>and</strong>.' }
+    };
+    var SFX = {
+      s: { speak: 'lamps, sinks, flats, toilets', html: '<strong>Nhóm /s/ (Vô thanh):</strong> Tận cùng âm /p, k, t, f, θ/ (<em>lamps, sinks, flats, toilets</em>) → dây thanh không rung!' },
+      z: { speak: 'tables, cupboards, sofas, rooms', html: '<strong>Nhóm /z/ (Hữu thanh):</strong> Tận cùng nguyên âm &amp; phụ âm hữu thanh còn lại (<em>tables, cupboards, sofas, rooms</em>) → cổ họng rung!' },
+      iz: { speak: 'houses, washes, watches', html: '<strong>Nhóm /ɪz/ &amp; Bẫy kinh điển:</strong> <strong>houses /ˈhaʊzɪz/</strong> đổi /s/ → /z/ rồi thêm /ɪz/, khác hoàn toàn nhóm /z/!' }
+    };
+
+    function renderLab() {
+      var it = ITEMS[labState.item], pr = PREPS[labState.prep];
+      var mover = document.getElementById('u2Mover');
+      var iconEl = document.getElementById('u2MoverIcon');
+      var slot = document.getElementById(pr.behind ? 'u2BehindSlot' : 'u2FrontSlot');
+      if (mover && slot && mover.parentNode !== slot) slot.appendChild(mover);
+      if (mover) mover.setAttribute('transform', 'translate(' + pr.x + ', ' + pr.y + ')');
+      if (iconEl) iconEl.textContent = it.icon;
+      var plain = it.subj + ' is ' + pr.phrase + '.';
+      var svgTxt = document.getElementById('u2SvgSentence');
+      if (svgTxt) svgTxt.textContent = plain;
+      var liveEl = document.getElementById('u2LiveSentence');
+      if (liveEl) liveEl.innerHTML = it.subj + ' is <span style="color: var(--active-beacon);">' + pr.label + '</span>' + pr.phrase.slice(pr.label.length) + '.';
+      var rd = document.getElementById('u2PrepReadout');
+      if (rd) rd.innerHTML = '<strong>🔑 Nguyên lý không gian:</strong> ' + pr.tip;
+      document.querySelectorAll('[data-u2-item]').forEach(function (b) { b.classList.toggle('u2-pill-active', b.getAttribute('data-u2-item') === labState.item); });
+      document.querySelectorAll('[data-u2-prep]').forEach(function (b) { b.classList.toggle('u2-pill-active', b.getAttribute('data-u2-prep') === labState.prep); });
+    }
+
+    function initLab() {
+      document.querySelectorAll('[data-u2-item]').forEach(function (btn) {
+        btn.addEventListener('click', function () { labState.item = btn.getAttribute('data-u2-item'); renderLab(); });
+      });
+      document.querySelectorAll('[data-u2-prep]').forEach(function (btn) {
+        btn.addEventListener('click', function () { labState.prep = btn.getAttribute('data-u2-prep'); renderLab(); });
+      });
+      var spk = document.getElementById('u2SpeakBtn');
+      if (spk) spk.addEventListener('click', function () {
+        var sent = ITEMS[labState.item].subj + ' is ' + PREPS[labState.prep].phrase + '.';
+        if (window.startTTS) window.startTTS('u2-lab-tts', '🇬🇧 ' + sent, sent, 'en-US');
+      });
+      document.querySelectorAll('[data-u2-sfx]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var k = btn.getAttribute('data-u2-sfx'), info = SFX[k];
+          document.querySelectorAll('[data-u2-sfx]').forEach(function (x) { x.classList.toggle('u2-pill-active', x === btn); });
+          var box = document.getElementById('u2SfxReadout');
+          if (box && info) box.innerHTML = info.html;
+          if (info && window.startTTS) window.startTTS('u2-sfx-' + k, '🇬🇧 Phát âm /' + k + '/', info.speak, 'en-US');
+        });
+      });
+      renderLab();
+    }
+
+    if (window.SubjectProgress && window.SubjectProgress.getLessonStars) {
+      var saved = window.SubjectProgress.getLessonStars('u02');
+      var stEl = document.getElementById('chStarStatus');
+      if (stEl && saved && saved.stars > 0) stEl.textContent = '⭐ ' + saved.stars + ' / 5 sao';
+    }
+
+    ChapterEngine.init({
+      id: 'u02',
+      code: 'Unit 2',
+      title: 'My House',
+      principleTitle: 'Sở hữu đúng chủ (\'s / \' / of) & Khóa vị trí bằng 7 giới từ không gian',
+      principle: 'Muốn chỉ quyền sở hữu và vị trí thật chuẩn: người/số ít/số nhiều bất quy tắc dùng <strong>\'s</strong> (số nhiều có -s chỉ thêm <strong>\'</strong>), vật vô tri dùng <strong>of</strong>, còn vị trí luôn khóa chặt bằng giới từ không gian chuẩn xác.',
+      ttsSummary: 'Unit 2 My House. Nguyên lý gốc: Người và số ít dùng phẩy s, số nhiều tận cùng s chỉ thêm dấu phẩy, bất quy tắc như children vẫn thêm phẩy s, vật vô tri dùng of; vị trí đồ vật khóa bằng bảy giới từ in, on, under, behind, in front of, next to, between.',
+      bridge: {
+        prev: { label: 'Unit 1 · My New School', href: 'unit-01-my-new-school.html' },
+        next: { label: 'Unit 3 · My Friends', href: 'unit-03-my-friends.html' },
+        why: 'Kế thừa There is/are & động từ be (Unit 1) để miêu tả không gian ngôi nhà, tạo nền sang miêu tả người (Unit 3).'
+      },
+      lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u02) || [],
+      formulaHeading: '🙈 Bảng Quy tắc Vàng Unit 2 — Chế độ Che ô tự kiểm tra',
+      formulaCols: ['Hạng mục', 'Quy tắc & Công thức chuẩn', 'Ví dụ & Bẫy cần nhớ'],
+      formulaTable: [
+        ['Sở hữu cách \'s', 'Tên riêng / Danh từ số ít / Số nhiều bất quy tắc + <strong>\'s</strong>', '<em>Elena\'s room</em> · <em>children\'s playground</em> · <em>men\'s room</em>'],
+        ['Sở hữu cách \' &amp; of', 'Số nhiều có -s thêm <strong>\'</strong> · Vật vô tri dùng <strong>of</strong>', '<em>my parents\' bedroom</em> · <em>the remote control of the TV</em>'],
+        ['7 Giới từ vị trí', '<strong>in · on · under · behind · in front of · next to · between</strong>', '<em>on the wall</em> · <em>in the wardrobe</em> · <em>between A and B</em>'],
+        ['Đuôi -s / -es', '<strong>/s/</strong> (/p,k,t,f,θ/) · <strong>/z/</strong> (hữu thanh) · <strong>/ɪz/</strong> (âm gió)', '<em>lamps</em> (/s/) · <em>tables</em> (/z/) · bẫy <strong>houses /ˈhaʊzɪz/</strong>'],
+        ['Đề nghị &amp; Hòa hợp', '<strong>How about + V-ing?</strong> = <strong>Let\'s + V-inf</strong>', '<em>There is a vase and two glasses</em> ↔ <em>There are two glasses and a vase</em>']
+      ],
+      trapsHeading: '⚠️ 3 Bẫy Kinh Điển Hay Mất Điểm Ở Unit 2',
+      traps: [
+        { title: 'Bẫy #1: Phát âm houses & Mạo từ a one-storey house', wrong: 'Xếp <em>houses</em> vào nhóm /z/ và viết <em>an one-storey house</em> vì thấy chữ cái o.', right: '<strong>houses /ˈhaʊzɪz/</strong> thuộc nhóm <strong>/ɪz/</strong>; <em>one</em> đọc /wʌn/ (phụ âm /w/) nên viết <strong>a one-storey house</strong>.' },
+        { title: 'Bẫy #2: Sở hữu cách childrens\' / TV\'s & thiếu of/to', wrong: 'Viết <em>childrens\' room</em>, <em>the TV\'s remote control</em>, <em>in front the TV</em>.', right: 'Đúng chuẩn: <strong>children\'s room</strong>, <strong>the remote control of the TV</strong>, <strong>in front of the TV</strong>, <strong>next to the sofa</strong>.' },
+        { title: 'Bẫy #3: Nhầm cook với cooker & dùng sai There is/are', wrong: 'Viết <em>a new cook in the kitchen</em> và <em>There are a vase and two glasses</em>.', right: 'Thiết bị là <strong>cooker</strong> (người là <em>cook</em>); <strong>There is/are</strong> chia theo danh từ đứng <strong>ngay sau nó</strong>.' }
+      ],
+      essaysHeading: '✍️ Tự luận Chuẩn Barem (SGK & Nâng cao NSHM 9–10đ)',
+      essays: [
+        {
+          id: 'u02-es-1',
+          level: 'basic',
+          badge: 'Chuẩn SGK tr. 23 · Email Writing',
+          title: 'Viết Email ngắn (50–60 từ) gửi bạn Mira tả ngôi nhà và căn phòng Khải thích nhất.',
+          hint: 'Dùng đủ 4 phần: Lời chào → Loại nhà & số phòng → Phòng yêu thích + 2 giới từ vị trí → Câu hỏi lại & ký tên.',
+          steps: [
+            '<strong>Bước 1 — Mở thư &amp; Tổng thể nhà:</strong> <em>Hi Mira, Thanks for your email. Now I\'ll tell you about my house. I live in a town house in Ha Noi with my parents and younger sister. There are five rooms: a living room, two bedrooms, a kitchen and a bathroom.</em>',
+            '<strong>Bước 2 — Phòng yêu thích nhất + Giới từ:</strong> <em>My favourite room is my bedroom because it is bright and quiet. There is a big desk next to the window, a bookshelf behind my chair, and two posters on the wall.</em>',
+            '<strong>Bước 3 — Kết thư chuẩn SGK:</strong> <em>What about you? Where do you live? Tell me in your next email. All the best, Khai.</em>'
+          ]
+        },
+        {
+          id: 'u02-es-2',
+          level: 'adv',
+          badge: 'Nâng cao NSHM 9–10đ · Rewrite 3–5 words',
+          title: 'Viết lại 3 câu dùng 3–5 từ gồm từ trong ngoặc: (1) There is a flower vase and two glasses on the table. (ARE) · (2) David wants to borrow a bike from Lana. (LEND) · (3) Although Lara is tired, she still joins the race. (DESPITE)',
+          hint: 'Nhớ 3 chiêu NSHM: hòa hợp gần nhất với There are, want sb to lend sb sth, và Despite + V-ing.',
+          steps: [
+            '<strong>Bước 1 — Câu (1):</strong> Đảo danh từ số nhiều lên ngay sau <em>There are</em> → <strong>There are two glasses and a flower vase on the table.</strong>',
+            '<strong>Bước 2 — Câu (2):</strong> Đổi hướng từ <em>borrow from</em> sang <em>lend sb sth</em> → David wants Lana <strong>to lend him a bike</strong>. (5 từ)',
+            '<strong>Bước 3 — Câu (3):</strong> Đổi mệnh đề <em>Although Lara is tired</em> sang <em>Despite + V-ing</em> → <strong>Despite being tired, Lara</strong> still joins the race. (4 từ)'
+          ]
+        }
+      ],
+      quiz: [
+        { tag: 'Phonetics · Bẫy houses', q: 'Chọn từ có phần gạch chân đuôi <strong>-s/-es</strong> phát âm KHÁC với ba từ còn lại:', opts: ['hou<u>ses</u>', 'picture<u>s</u>', 'wardrobe<u>s</u>', 'bookshelve<u>s</u>'], ans: 0, exp: '<strong>houses /ˈhaʊzɪz/</strong> đọc đuôi <strong>/ɪz/</strong>, còn <em>pictures, wardrobes, bookshelves</em> đều đọc đuôi <strong>/z/</strong>.' },
+        { tag: 'Grammar · Sở hữu cách', q: 'Chọn câu viết ĐÚNG ngữ pháp về sở hữu cách:', opts: ['The childrens\' room is next to the hall.', 'The remote control of the TV is in my parents\' room.', 'The TV\'s remote control is in my parents\'s room.', 'This is my grandparent\'s house; both my grandma and grandpa live here.'], ans: 1, exp: 'Vật vô tri dùng <strong>of the TV</strong>; danh từ số nhiều có -s (<em>parents</em>) chỉ thêm dấu lược <strong>\'</strong> → <strong>my parents\' room</strong>.' },
+        { tag: 'Mạo từ & Giới từ', q: 'They live in ______ one-storey house and park their car ______ the gate.', opts: ['an – in front', 'a – in front of', 'an – in front of', 'a – next'], ans: 1, exp: '<em>one</em> phát âm /wʌn/ (phụ âm /w/) nên dùng <strong>a one-storey house</strong>; giới từ đầy đủ là <strong>in front of</strong>.' },
+        { tag: 'Word Form · Confusing', q: 'Our new kitchen has a big fridge and a modern electric ______, so cooking is very ______.', opts: ['cook – comfort', 'cooker – comfort', 'cook – comfortable', 'cooker – comfortable'], ans: 3, exp: 'Thiết bị nấu là <strong>cooker</strong> (không dùng <em>cook</em> = đầu bếp); sau <em>is very</em> cần tính từ <strong>comfortable</strong>.' },
+        { tag: 'NSHM 9–10đ · Rewrite', q: 'Câu nào viết lại ĐÚNG nghĩa cho: <em>"Nam wants to borrow a compass from Minh."</em>?', opts: ['Nam wants Minh to lend him a compass.', 'Minh wants Nam to lend him a compass.', 'Nam wants Minh lend him a compass.', 'Nam wants Minh to borrow him a compass.'], ans: 0, exp: 'Cấu trúc <strong>borrow sth from sb ↔ lend sb sth</strong> kết hợp <strong>want sb to V</strong> → <strong>Nam wants Minh to lend him a compass.</strong>' }
+      ],
+      onLabInit: initLab,
+      onLabShow: renderLab
+    });
+  })();
+  </script>
+</body>
+</html>

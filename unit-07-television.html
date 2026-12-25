@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 7: Television · Tiếng Anh 6 (Lớp 6A03)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-2" class="khtn-page antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="khtn-legacy-header-left flex items-center gap-2 min-w-0">
+        <a href="index.html" class="khtn-cta-subtle min-h-[40px]">← Bản đồ Tiếng Anh 6</a>
+      </div>
+      <div class="flex items-center gap-2 ml-auto shrink-0">
+        <span id="chStarStatus" class="khtn-star-pill" aria-live="polite">⭐ 0 / 5 sao</span>
+        <button id="shareBtn" type="button" onclick="copyShareLink('shareBtn')" class="khtn-cta-subtle min-h-[40px] text-sm">🔗 Chia sẻ</button>
+        <button id="themeToggle" type="button" class="khtn-cta-subtle min-h-[40px] text-sm" aria-pressed="false">
+          <span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <!-- CHẶNG 1: LÝ THUYẾT & ÔN NHANH 5 PHÚT -->
+    <section id="panel-ly-thuyet" class="space-y-6">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <!-- CHẶNG 2: LAB TƯƠNG TÁC SVG (SPLIT-WORKBENCH) -->
+    <section id="panel-lab" class="hidden space-y-5">
+      <div class="khtn-masthead space-y-2">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 Phòng Lab Tương Tác SVG · Unit 7 · Television</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Bảng Điều Khiển TV &amp; Công Tắc Liên Từ (Wh- &amp; Conjunctions Lab)</h2>
+        <p class="text-base khtn-muted">Bấm chọn 1 trong 5 phần gạch chân trên màn hình TV để bật đúng từ để hỏi <strong>Wh-</strong>, rồi gạt 4 công tắc liên từ <strong>, and / , but / , so / ; however,</strong> để thấy ngay <strong>Nguyên lý</strong> dấu câu và nghe câu mẫu chuẩn Mỹ!</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-lab-stage">
+          <svg id="tvLabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 365" role="img" aria-label="Bảng điều khiển TV chọn từ để hỏi Wh và công tắc liên từ ghép câu" class="w-full h-auto">
+            <rect x="6" y="6" width="548" height="353" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <!-- Phần 1: Màn hình TV Wh-Questions -->
+            <rect x="20" y="18" width="520" height="176" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="36" y="40" font-size="12.5" font-weight="800" fill="var(--muted)">PHẦN 1 · MÀN HÌNH TV BẮT TỪ ĐỂ HỎI (WH-QUESTIONS)</text>
+            <line x1="78" y1="54" x2="62" y2="42" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="92" y1="54" x2="108" y2="42" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round"/>
+            <rect x="36" y="54" width="132" height="96" rx="12" fill="var(--surface)" stroke="var(--ink)" stroke-width="2"/>
+            <rect x="44" y="62" width="116" height="66" rx="8" fill="var(--surface-soft)" stroke="var(--page-accent)" stroke-width="1.5"/>
+            <text x="102" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--muted)">Phần gạch chân:</text>
+            <text id="labTvFocus" x="102" y="106" text-anchor="middle" font-size="14" font-weight="800" fill="var(--active-beacon)" text-decoration="underline">At 7:30 p.m.</text>
+            <circle id="labTvLed" cx="56" cy="139" r="5" fill="var(--page-accent)"/>
+            <text id="labTvChannelTag" x="108" y="143" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--muted)">CH 01 · GIỜ</text>
+            <rect x="74" y="150" width="56" height="8" rx="4" fill="var(--ink)"/>
+            <rect id="labWhPill" x="184" y="54" width="144" height="32" rx="16" fill="var(--page-accent)"/>
+            <text id="labWhWord" x="256" y="75" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">WHAT TIME</text>
+            <text id="labWhKind" x="340" y="75" font-size="13" font-weight="700" fill="var(--muted)">Hỏi mốc giờ cụ thể</text>
+            <rect x="184" y="96" width="340" height="84" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <text id="labWhQuestion" x="198" y="122" font-size="14.5" font-weight="800" fill="var(--ink)">What time does the weather forecast start?</text>
+            <text id="labWhAnswer" x="198" y="146" font-size="13" font-weight="700" fill="var(--page-accent)">→ It starts at 7:30 p.m.</text>
+            <text id="labWhVi" x="198" y="168" font-size="12.5" font-weight="600" fill="var(--muted)">Dự báo thời tiết bắt đầu lúc mấy giờ?</text>
+            <!-- Phần 2: Công tắc Liên từ & Dấu câu -->
+            <rect x="20" y="206" width="520" height="140" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="36" y="228" font-size="12.5" font-weight="800" fill="var(--muted)">PHẦN 2 · CÔNG TẮC LIÊN TỪ &amp; DẤU CÂU (COMPOUND SENTENCES)</text>
+            <rect x="36" y="242" width="188" height="46" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <text id="labConjC1" x="130" y="270" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--ink)">I like animated films</text>
+            <rect id="labConjPill" x="232" y="242" width="96" height="46" rx="12" fill="var(--page-accent)"/>
+            <text id="labConjWord" x="280" y="271" text-anchor="middle" font-size="16" font-weight="800" fill="#FFFFFF">, and</text>
+            <rect x="336" y="242" width="188" height="46" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <text id="labConjC2" x="430" y="270" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--ink)">my sister likes them too.</text>
+            <rect x="36" y="298" width="488" height="36" rx="9" fill="var(--surface)" stroke="var(--border)" stroke-width="1.2"/>
+            <text id="labConjMeta" x="280" y="321" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">Thêm ý cùng chiều · Dùng 1 dấu phẩy trước and</text>
+          </svg>
+          <div class="flex flex-wrap justify-center gap-2.5 w-full pt-1">
+            <button id="labSpeakWh" type="button" class="khtn-cta min-h-[44px] text-sm">🔊 Nghe câu hỏi Wh- (en-US)</button>
+            <button id="labSpeakConj" type="button" class="khtn-cta-subtle min-h-[44px] text-sm">🔊 Nghe câu ghép (en-US)</button>
+          </div>
+        </div>
+
+        <div class="khtn-lab-controls">
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">📺 Bước 1 · Bấm phần gạch chân trên màn hình TV</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button type="button" data-wh-key="time" class="khtn-cta min-h-[44px] text-sm">⏰ At 7:30 p.m.</button>
+              <button type="button" data-wh-key="freq" class="khtn-cta-subtle min-h-[44px] text-sm">🔁 Twice a week</button>
+              <button type="button" data-wh-key="reason" class="khtn-cta-subtle min-h-[44px] text-sm">💡 Because it's funny</button>
+              <button type="button" data-wh-key="owner" class="khtn-cta-subtle min-h-[44px] text-sm">🏷️ My brother's</button>
+              <button type="button" data-wh-key="channel" class="khtn-cta-subtle min-h-[44px] text-sm sm:col-span-2">📡 VTV7 (kênh TV)</button>
+            </div>
+          </div>
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🔌 Bước 2 · Gạt công tắc Liên từ &amp; Dấu câu</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-conj-key="and" class="khtn-cta min-h-[44px] text-sm">, and (thêm ý)</button>
+              <button type="button" data-conj-key="but" class="khtn-cta-subtle min-h-[44px] text-sm">, but (ngược ý)</button>
+              <button type="button" data-conj-key="so" class="khtn-cta-subtle min-h-[44px] text-sm">, so (kết quả)</button>
+              <button type="button" data-conj-key="however" class="khtn-cta-subtle min-h-[44px] text-sm">; however, (bẫy dấu!)</button>
+            </div>
+          </div>
+          <div id="tvLabReadout" class="khtn-lab-readout text-base" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 3: BẪY, TỰ LUẬN & NÂNG CAO NSHM -->
+    <section id="panel-tu-luan" class="hidden space-y-6"><div id="chEssayMount" class="space-y-6"></div></section>
+    <!-- CHẶNG 4: THỬ THÁCH 5 SAO -->
+    <section id="panel-quiz" class="hidden space-y-6"><div id="chQuizMount" class="space-y-6"></div></section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u07-data.js"></script>
+  <script src="assets/data/adv/u07-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var WH_DATA = {
+        time:    { focus: 'At 7:30 p.m.', ch: 'CH 01 · GIỜ', word: 'WHAT TIME', kind: 'Hỏi mốc giờ cụ thể', q: 'What time does the weather forecast start?', ans: '→ It starts at 7:30 p.m.', vi: 'Dự báo thời tiết bắt đầu lúc mấy giờ?', color: 'var(--page-accent)', note: '<strong>Mốc giờ cụ thể</strong> (<em>At 7:30 p.m.</em>) bật ngay <strong>What time</strong> (khác với <em>When</em> hỏi ngày/buổi chung) và nhớ đảo trợ động từ <strong>does</strong>!' },
+        freq:    { focus: 'Twice a week', ch: 'CH 02 · TẦN SUẤT', word: 'HOW OFTEN', kind: 'Hỏi mức độ thường xuyên', q: 'How often do you watch game shows?', ans: '→ I watch them twice a week.', vi: 'Cậu xem trò chơi truyền hình bao lâu một lần?', color: 'var(--ok)', note: 'Thấy <strong>twice a week / every day / three times a week</strong> (số lần lặp lại) → bật <strong>How often</strong>.' },
+        reason:  { focus: 'Because it\'s funny', ch: 'CH 03 · LÝ DO', word: 'WHY', kind: 'Hỏi nguyên nhân / lý do', q: 'Why do you like Hello Fatty?', ans: '→ Because it\'s funny and clever.', vi: 'Tại sao cậu thích phim hoạt hình Hello Fatty?', color: 'var(--active-beacon)', note: 'Câu trả lời mở đầu bằng <strong>Because...</strong> luôn khóa cặp với từ để hỏi <strong>Why</strong>.' },
+        owner:   { focus: 'My brother\'s', ch: 'CH 04 · SỞ HỮU', word: 'WHOSE', kind: 'Hỏi chủ sở hữu (+ Danh từ)', q: 'Whose remote control is this?', ans: '→ It is my brother\'s.', vi: 'Chiếc điều khiển TV này là của ai?', color: 'var(--active-beacon)', note: 'Bẫy NSHM: thấy sở hữu cách <strong>my brother\'s</strong> phải dùng <strong>Whose + N</strong> (<em>Whose remote control...</em>), không dùng <em>Who</em>!' },
+        channel: { focus: 'VTV7', ch: 'CH 05 · LỰA CHỌN', word: 'WHICH CHANNEL', kind: 'Hỏi chọn kênh trong nhóm', q: 'Which channel is English in a Minute on?', ans: '→ It is on VTV7.', vi: 'Chương trình English in a Minute chiếu trên kênh nào?', color: 'var(--page-accent)', note: 'Chọn 1 kênh cụ thể giữa các kênh TV → dùng <strong>Which channel</strong>, và nhớ giữ giới từ <strong>on</strong> ở cuối câu hỏi!' }
+      };
+      var CONJ_DATA = {
+        and:     { pill: ', and', c1: 'I like animated films', c2: 'my sister likes them too.', full: 'I like animated films, and my sister likes them too.', meta: 'Thêm ý cùng chiều · Dùng 1 dấu phẩy trước and', color: 'var(--ok)', note: '<strong>, and</strong> nối 2 mệnh đề bổ sung thông tin cùng chiều (cả hai chị em đều thích phim hoạt hình).' },
+        but:     { pill: ', but', c1: 'The film is interesting', c2: 'it is too long for kids.', full: 'The film is interesting, but it is too long for kids.', meta: 'Trái ngược ý · Chỉ 1 dấu phẩy trước but (0 phẩy sau!)', color: 'var(--page-accent)', note: '<strong>, but</strong> chỉ có <strong>1 dấu phẩy phía trước</strong> và tuyệt đối KHÔNG có dấu phẩy ngay sau <em>but</em>.' },
+        so:      { pill: ', so', c1: 'I have lots of homework', c2: 'I cannot watch TV tonight.', full: 'I have lots of homework, so I cannot watch TV tonight.', meta: 'Nguyên nhân → Kết quả · Không dùng chung với because!', color: 'var(--ok)', note: '<strong>, so</strong> dẫn ra kết quả từ mệnh đề trước. Cấm viết đồng thời <em>Because..., so...</em> trong cùng 1 câu!' },
+        however: { pill: '; however,', c1: 'I feel quite sleepy', c2: 'I must finish my report.', full: 'I feel quite sleepy; however, I must finish my report.', meta: '★ Bẫy NSHM: however kẹp 2 dấu (; however, hoặc . However,)', color: 'var(--active-beacon)', note: '<strong>; however,</strong> là trạng từ nối trái ngược — BẮT BUỘC kẹp dấu câu 2 phía (<strong>; however,</strong> hoặc <strong>. However,</strong>)!' }
+      };
+      var curWh = 'time', curConj = 'and';
+
+      function updateTvLab() {
+        var w = WH_DATA[curWh], c = CONJ_DATA[curConj];
+        document.getElementById('labTvFocus').textContent = w.focus;
+        document.getElementById('labTvLed').setAttribute('fill', w.color);
+        document.getElementById('labTvChannelTag').textContent = w.ch;
+        document.getElementById('labWhPill').setAttribute('fill', w.color);
+        document.getElementById('labWhWord').textContent = w.word;
+        document.getElementById('labWhKind').textContent = w.kind;
+        document.getElementById('labWhQuestion').textContent = w.q;
+        document.getElementById('labWhAnswer').textContent = w.ans;
+        document.getElementById('labWhVi').textContent = w.vi;
+        document.getElementById('labConjC1').textContent = c.c1;
+        document.getElementById('labConjPill').setAttribute('fill', c.color);
+        document.getElementById('labConjWord').textContent = c.pill;
+        document.getElementById('labConjC2').textContent = c.c2;
+        document.getElementById('labConjMeta').textContent = c.meta;
+        document.querySelectorAll('[data-wh-key]').forEach(function (b) { var on = b.getAttribute('data-wh-key') === curWh; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.querySelectorAll('[data-conj-key]').forEach(function (b) { var on = b.getAttribute('data-conj-key') === curConj; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.getElementById('tvLabReadout').innerHTML = '<p class="text-base"><strong>📺 Từ để hỏi:</strong> ' + w.note + '</p><p class="text-base mt-2"><strong>🔌 Liên từ &amp; Dấu câu:</strong> ' + c.note + '</p>';
+      }
+
+      function initTvLab() {
+        document.querySelectorAll('[data-wh-key]').forEach(function (b) { b.addEventListener('click', function () { curWh = b.getAttribute('data-wh-key'); updateTvLab(); }); });
+        document.querySelectorAll('[data-conj-key]').forEach(function (b) { b.addEventListener('click', function () { curConj = b.getAttribute('data-conj-key'); updateTvLab(); }); });
+        document.getElementById('labSpeakWh').addEventListener('click', function () { if (window.startTTS) window.startTTS('u07-lab-wh-' + curWh, 'Wh-Question', WH_DATA[curWh].q, 'en-US'); });
+        document.getElementById('labSpeakConj').addEventListener('click', function () { if (window.startTTS) window.startTTS('u07-lab-conj-' + curConj, 'Conjunction', CONJ_DATA[curConj].full, 'en-US'); });
+        updateTvLab();
+        if (window.SubjectProgress && window.SubjectProgress.markNodeVisited) window.SubjectProgress.markNodeVisited('u07-lt');
+      }
+
+      ChapterEngine.init({
+        id: 'u07',
+        code: 'Unit 7',
+        title: 'Television',
+        principleTitle: 'Chìa khóa 15 Từ để hỏi Wh- & Công tắc Liên từ (and, but, so, however)',
+        principle: '<strong>Nguyên lý gốc:</strong> Đặt câu hỏi <strong>Wh-</strong> phải chọn đúng chìa khóa khớp loại thông tin cần hỏi rồi đảo trợ động từ; nối hai mệnh đề dùng <strong>and</strong> (thêm ý), <strong>but</strong> (ngược ý), <strong>so</strong> (kết quả) — và khóa chặt dấu câu <strong>, but</strong> (1 phẩy trước) khác hoàn toàn <strong>; however,</strong> (kẹp 2 dấu)!',
+        ttsSummary: 'Unit 7: Television. Nguyên lý gốc: đặt câu hỏi Wh phải chọn đúng từ khóa khớp thông tin cần hỏi rồi đảo trợ động từ, chú ý phân biệt What time hỏi giờ cụ thể, How often hỏi tần suất và Whose cộng danh từ hỏi sở hữu. Khi nối hai mệnh đề dùng and thêm ý, but ngược ý, so chỉ kết quả và nhớ kẹp hai dấu câu cho however.',
+        bridge: {
+          prev: { label: 'Unit 6 · Our Tet Holiday', href: 'unit-06-our-tet-holiday.html' },
+          next: { label: 'Unit 8 · Sports and Games', href: 'unit-08-sports-and-games.html' },
+          why: 'Mở đầu Tập 2 (Our World): tổng hợp toàn bộ Từ để hỏi Wh- và Liên từ ghép câu để nối mạch kể chuyện Quá khứ đơn ở Unit 8!'
+        },
+        lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u07) || [],
+        formulaHeading: '🙈 Bảng Quy Tắc Vàng Unit 7 — Chế độ Che ô tự kiểm tra',
+        formulaCols: ['Hạng mục', 'Công thức / Quy tắc chuẩn', 'Bẫy & Ngoại lệ cần nhớ'],
+        formulaTable: [
+          ['Cặp âm /θ/ – /ð/ & Bẫy', '/θ/ không rung (theatre, both) · /ð/ rung (they, weather)', 'machine /ʃ/; \'television (âm 1); \'record (n: 1) ≠ re\'cord (v: 2)'],
+          ['Nhóm Wh- dễ nhầm', 'What time (giờ) · When (khi nào) · Whose + N (của ai)', 'How many + N(s) ≠ How much + N(U); How often (tần suất)'],
+          ['Liên từ SGK (and/but/so)', 'Mệnh đề 1, and / but / so + Mệnh đề 2', 'Cấm viết chung Because..., so... trong cùng 1 câu!'],
+          ['Bẫy dấu câu but vs however', ', but S + V  ≠  ; however, S + V / . However, S + V', 'however luôn kẹp dấu câu 2 bên; but không có phẩy sau'],
+          ['Word Form & Cấu trúc B1', 'repetition / repetitive · be used to + V-ing · may have + V3', 'Bỏ chữ a ở repetition; may have + V3 dùng cho quá khứ']
+        ],
+        traps: [
+          { title: 'Nhầm , but với ; however, khi nối 2 mệnh đề trái ngược', wrong: 'Điền <em>I want to watch TV, however I have homework.</em>', right: 'Chỉ có 1 dấu phẩy trước chỗ trống dùng <strong>, but</strong>; muốn dùng <strong>however</strong> phải kẹp 2 dấu (<strong>; however,</strong> hoặc <strong>. However,</strong>).' },
+          { title: 'Bẫy phát âm & trọng âm: machine, television, record (n/v)', wrong: 'Đọc <em>machine</em> thành /tʃ/ và nhấn âm 3 ở <em>television</em>.', right: '<strong>machine → /ʃ/</strong>; <strong>\'television</strong> nhấn <strong>âm 1</strong>; <strong>\'record (n)</strong> âm 1 khác <strong>re\'cord (v)</strong> âm 2.' },
+          { title: 'Nhầm be used to + V-ing với used to + V-inf & bỏ quá khứ sau may', wrong: 'Viết <em>I\'m not used to drive</em> và <em>They may forget yesterday.</em>', right: '<strong>be used to + V-ing</strong> (quen với: <em>used to driving</em>); phỏng đoán quá khứ bắt buộc <strong>may have + V3</strong> (<em>may have forgotten</em>).' }
+        ],
+        essays: [
+          {
+            id: 'u07-es-habits', badge: 'Chuẩn SGK · Writing TV-Viewing Habits (Skills 2)',
+            title: 'Viết đoạn văn (50–60 từ) về thói quen xem TV của em (mức độ thích, số giờ, thời điểm, có xem khi ăn không, chương trình yêu thích).',
+            hint: 'Trả lời liền mạch 5 ý SGK, dùng chuẩn giới từ on VTV7 / at 7:30 p.m. / in the evening và kết nối bằng and, but, so, because.',
+            steps: [
+              '<strong>Bước 1 (Mức độ &amp; Thời lượng):</strong> <em>I like watching TV, <strong>but</strong> I only watch it for about one hour a day because I have to do my homework.</em>',
+              '<strong>Bước 2 (Thời điểm &amp; Khi ăn):</strong> <em>I usually watch TV in the evening after dinner. I never watch TV when I am eating <strong>because</strong> it is not good for my eyes and health.</em>',
+              '<strong>Bước 3 (Chương trình yêu thích):</strong> <em>My favourite TV programme is English in a Minute <strong>on</strong> VTV7. It is both funny <strong>and</strong> educational, <strong>so</strong> I can learn many useful words every week.</em>'
+            ]
+          },
+          {
+            id: 'u07-es-adv', level: 'adv', badge: 'Nâng cao NSHM · Key Word Transformation (3–5 từ)',
+            title: 'Viết lại 3 câu giữ nguyên nghĩa (3–5 từ): (1) It is possible that they forgot about the meeting. (MAY) · (2) After a short break, she felt better. (PICKED) · (3) I feel more energetic after a good night\'s sleep. (ENERGY)',
+            hint: 'Câu 1 có forgot (quá khứ) → may have + V3; câu 2 nhớ cụm pick oneself up; câu 3 tránh viết “more energy” vì chỉ có 2 từ!',
+            steps: [
+              '<strong>Bước 1 (Câu 1 — MAY):</strong> Phỏng đoán việc đã xảy ra ở quá khứ → <strong>They may have forgotten about the meeting.</strong> (3 từ)',
+              '<strong>Bước 2 (Câu 2 — PICKED):</strong> Cụm động từ <em>pick oneself up</em> (chia quá khứ với <em>She</em>) → <strong>She picked herself up after a short break.</strong> (3 từ)',
+              '<strong>Bước 3 (Câu 3 — ENERGY):</strong> Thêm trạng từ nhấn mạnh <em>much / a lot</em> để đủ 3–4 từ → <strong>I have much more energy after a good night\'s sleep.</strong> (3 từ)'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Phát âm & Trọng âm', q: 'Chọn từ có trọng âm chính rơi vào âm tiết KHÁC với 3 từ còn lại:', opts: ['broadcast', 'camera', 'record (n)', 'remote'], ans: 3, exp: '<strong>re\'mote</strong> nhấn âm 2; còn <em>\'broadcast, \'camera, \'record (n)</em> đều nhấn <strong>âm 1</strong> (nhớ: danh từ <em>record</em> nhấn âm 1, động từ mới nhấn âm 2).' },
+          { tag: 'Bẫy dấu câu NSHM', q: 'Chọn từ điền đúng chuẩn dấu câu: “I want to watch the live football match, ______ I have to finish my maths homework first.”', opts: ['however', 'so', 'but', 'because'], ans: 2, exp: 'Hai mệnh đề trái ngược và chỉ có <strong>1 dấu phẩy phía trước</strong> (không có phẩy sau) → bắt buộc chọn <strong>but</strong> (loại <em>however</em>).' },
+          { tag: 'Cặp Wh- dễ nhầm', q: 'Hoàn thành 2 câu hỏi ngắn: “(1) ______ does the game show start? — At 8:00 p.m.” · “(2) ______ tablet is on the table? — It\'s Nam\'s.”', opts: ['When / Who', 'What time / Whose', 'How often / Whose', 'What time / Who'], ans: 1, exp: 'Mốc giờ cụ thể (<em>At 8:00 p.m.</em>) dùng <strong>What time</strong>; hỏi sở hữu trước danh từ <em>tablet</em> (<em>It\'s Nam\'s</em>) dùng <strong>Whose</strong>.' },
+          { tag: 'Word Form bẫy chính tả', q: 'Chọn cặp từ viết ĐÚNG chính tả và đúng loại từ: “Good children\'s shows avoid boring ______ and help kids become more ______.”', opts: ['repeatition / independant', 'repetition / independent', 'repetitive / dependence', 'repeatition / independent'], ans: 1, exp: '<strong>repetition</strong> (bỏ chữ <em>a</em> sau <em>rep-</em>) là danh từ sau <em>boring</em>; <strong>independent</strong> (đuôi <em>-ent</em>) là tính từ sau <em>become more</em>.' },
+          { tag: 'Cấu trúc B1 NSHM', q: 'Chọn câu viết ĐÚNG ngữ pháp nhất theo chuẩn đề thi nâng cao NSHM:', opts: ['My brother isn\'t used to watch documentaries.', 'They may forget about the meeting yesterday evening.', 'They may have forgotten about the meeting yesterday evening.', 'Many kids prefer watching cartoons than reading books.'], ans: 2, exp: 'Phỏng đoán sự việc đã xảy ra tối qua dùng <strong>may have + V3/ed (may have forgotten)</strong>. Các câu khác sai ở <em>be used to + V-ing</em> và <em>prefer V-ing to V-ing</em>.' }
+        ],
+        onLabInit: initTvLab,
+        onLabShow: updateTvLab
+      });
+    })();
+  </script>
+</body>
+</html>

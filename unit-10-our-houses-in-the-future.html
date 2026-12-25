@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 10: Our Houses in the Future · Tiếng Anh 6 (Lớp 6A03)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-2" class="khtn-page antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="khtn-legacy-header-left flex items-center gap-2 min-w-0">
+        <a href="index.html" class="khtn-cta-subtle min-h-[40px]">← Bản đồ Tiếng Anh 6</a>
+      </div>
+      <div class="flex items-center gap-2 ml-auto shrink-0">
+        <span id="chStarStatus" class="khtn-star-pill" aria-live="polite">⭐ 0 / 5 sao</span>
+        <button id="shareBtn" type="button" onclick="copyShareLink('shareBtn')" class="khtn-cta-subtle min-h-[40px] text-sm">🔗 Chia sẻ</button>
+        <button id="themeToggle" type="button" class="khtn-cta-subtle min-h-[40px] text-sm" aria-pressed="false">
+          <span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <!-- CHẶNG 1: LÝ THUYẾT & ÔN NHANH 5 PHÚT -->
+    <section id="panel-ly-thuyet" class="space-y-6">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <!-- CHẶNG 2: LAB TƯƠNG TÁC SVG (SPLIT-WORKBENCH) -->
+    <section id="panel-lab" class="hidden space-y-5">
+      <div class="khtn-masthead space-y-2">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 Phòng Lab Tương Tác SVG · Unit 10 · Our Houses in the Future</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Nhà Thông Minh Tương Lai (Future Will / Might Lab)</h2>
+        <p class="text-base khtn-muted">Bấm vào 1 trong 5 thiết bị ngay trong ngôi nhà SVG rồi chọn mức chắc chắn để thấy <strong>Nguyên lý</strong> chuyển đổi giữa <strong>will</strong>, <strong>might</strong>, <strong>won't</strong> và bị động <strong>will be + V3</strong> kèm phát âm chuẩn Mỹ!</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-lab-stage">
+          <svg id="houseLabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 355" role="img" aria-label="Sân khấu ngôi nhà thông minh tương lai với 5 thiết bị tương tác" class="w-full h-auto">
+            <rect x="6" y="6" width="548" height="343" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <text x="24" y="30" font-size="13" font-weight="800" fill="var(--muted)">SMART HOUSE 2050 · BẤM TRỰC TIẾP VÀO THIẾT BỊ TRONG NHÀ</text>
+            <!-- Mái nhà & Khung nhà -->
+            <polygon points="44,104 280,38 516,104" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="2"/>
+            <rect x="60" y="104" width="440" height="128" rx="10" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="2"/>
+            <line x1="280" y1="104" x2="280" y2="232" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <text x="170" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--muted)">LIVING ROOM</text>
+            <text x="390" y="122" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--muted)">SMART KITCHEN</text>
+            <!-- 1. Solar Panel (trên mái) -->
+            <g id="dev-solar" data-dev="solar" style="cursor:pointer;">
+              <rect id="box-solar" x="206" y="54" width="148" height="38" rx="8" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+              <line x1="243" y1="54" x2="243" y2="92" stroke="var(--border)" stroke-width="1.2"/>
+              <line x1="280" y1="54" x2="280" y2="92" stroke="var(--border)" stroke-width="1.2"/>
+              <line x1="317" y1="54" x2="317" y2="92" stroke="var(--border)" stroke-width="1.2"/>
+              <text id="lbl-solar" x="280" y="78" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">☀️ Solar Panel</text>
+            </g>
+            <!-- 2. Smart TV -->
+            <g id="dev-tv" data-dev="tv" style="cursor:pointer;">
+              <rect id="box-tv" x="76" y="134" width="96" height="62" rx="9" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+              <rect x="114" y="196" width="20" height="8" rx="2" fill="var(--muted)"/>
+              <text id="lbl-tv" x="124" y="162" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">📺 Smart TV</text>
+              <text x="124" y="180" text-anchor="middle" font-size="10.5" fill="var(--muted)">voice &amp; email</text>
+            </g>
+            <!-- 3. Home Robot -->
+            <g id="dev-robot" data-dev="robot" style="cursor:pointer;">
+              <rect id="box-robot" x="184" y="134" width="84" height="84" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+              <circle cx="212" cy="156" r="5" fill="var(--page-accent)"/>
+              <circle cx="240" cy="156" r="5" fill="var(--page-accent)"/>
+              <text id="lbl-robot" x="226" y="182" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--ink)">🤖 Robot</text>
+              <text x="226" y="200" text-anchor="middle" font-size="10.5" fill="var(--muted)">housework</text>
+            </g>
+            <!-- 4. Dishwasher -->
+            <g id="dev-dishwasher" data-dev="dishwasher" style="cursor:pointer;">
+              <rect id="box-dishwasher" x="294" y="134" width="94" height="84" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+              <line x1="304" y1="152" x2="378" y2="152" stroke="var(--border)" stroke-width="1.5"/>
+              <text id="lbl-dishwasher" x="341" y="176" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">🍽️ Dishwasher</text>
+              <text x="341" y="196" text-anchor="middle" font-size="10.5" fill="var(--muted)">wash dishes</text>
+            </g>
+            <!-- 5. Wireless Fridge -->
+            <g id="dev-fridge" data-dev="fridge" style="cursor:pointer;">
+              <rect id="box-fridge" x="400" y="134" width="88" height="84" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+              <line x1="400" y1="170" x2="488" y2="170" stroke="var(--border)" stroke-width="1.5"/>
+              <text id="lbl-fridge" x="444" y="157" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">🧊 Fridge</text>
+              <text x="444" y="194" text-anchor="middle" font-size="10.5" fill="var(--muted)">fresh food</text>
+            </g>
+            <!-- Bảng hiển thị cấu trúc câu sống -->
+            <rect x="20" y="244" width="520" height="94" rx="13" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.4"/>
+            <rect id="labModePill" x="34" y="256" width="164" height="28" rx="14" fill="var(--page-accent)"/>
+            <text id="labModeTxt" x="116" y="275" text-anchor="middle" font-size="13" font-weight="800" fill="#FFFFFF">WILL + V-inf (100%)</text>
+            <text id="labStressBadge" x="212" y="275" font-size="12.5" font-weight="700" fill="var(--muted)">Trọng âm: 'ro-bot (âm 1)</text>
+            <text id="labSentenceEn" x="34" y="305" font-size="15.5" font-weight="800" fill="var(--ink)">A home robot will help us clean the floors.</text>
+            <text id="labSentenceVi" x="34" y="327" font-size="13" font-weight="600" fill="var(--muted)">Một chú robot gia đình sẽ giúp chúng mình lau sàn nhà.</text>
+          </svg>
+          <div class="flex flex-wrap justify-center gap-2.5 w-full pt-1">
+            <button id="labSpeakSentence" type="button" class="khtn-cta min-h-[44px] text-sm">🔊 Nghe câu mẫu (en-US)</button>
+            <button id="labSpeakWord" type="button" class="khtn-cta-subtle min-h-[44px] text-sm">🎙️ Nghe trọng âm thiết bị</button>
+          </div>
+        </div>
+
+        <div class="khtn-lab-controls">
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🏠 Bước 1 · Chọn 1 trong 5 thiết bị tương lai</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button type="button" data-dev-btn="tv" class="khtn-cta-subtle min-h-[44px] text-sm">📺 Smart TV</button>
+              <button type="button" data-dev-btn="dishwasher" class="khtn-cta-subtle min-h-[44px] text-sm">🍽️ Dishwasher</button>
+              <button type="button" data-dev-btn="solar" class="khtn-cta-subtle min-h-[44px] text-sm">☀️ Solar Panel</button>
+              <button type="button" data-dev-btn="robot" class="khtn-cta min-h-[44px] text-sm">🤖 Home Robot</button>
+              <button type="button" data-dev-btn="fridge" class="khtn-cta-subtle min-h-[44px] text-sm sm:col-span-2">🧊 Wireless Fridge</button>
+            </div>
+          </div>
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🎛️ Bước 2 · Chọn mức chắc chắn &amp; cấu trúc</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-mode-btn="will" class="khtn-cta min-h-[44px] text-sm">✅ Chắc chắn will</button>
+              <button type="button" data-mode-btn="might" class="khtn-cta-subtle min-h-[44px] text-sm">🤔 50/50 might</button>
+              <button type="button" data-mode-btn="wont" class="khtn-cta-subtle min-h-[44px] text-sm">⛔ Phủ định won't</button>
+              <button type="button" data-mode-btn="passive" class="khtn-cta-subtle min-h-[44px] text-sm">🚀 Bị động will be + V3</button>
+            </div>
+          </div>
+          <div id="houseLabReadout" class="khtn-lab-readout text-base" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 3: BẪY, TỰ LUẬN & NÂNG CAO NSHM -->
+    <section id="panel-tu-luan" class="hidden space-y-6"><div id="chEssayMount" class="space-y-6"></div></section>
+    <!-- CHẶNG 4: THỬ THÁCH 5 SAO -->
+    <section id="panel-quiz" class="hidden space-y-6"><div id="chQuizMount" class="space-y-6"></div></section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u10-data.js"></script>
+  <script src="assets/data/adv/u10-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var DEVICES = {
+        tv: {
+          word: 'wireless TV', stress: "Trọng âm: 'wire-less (âm 1) · ma-'chine /iː/",
+          will:    { en: 'A super smart TV will help us send emails.', vi: 'Một chiếc TV siêu thông minh sẽ giúp chúng mình gửi email.' },
+          might:   { en: 'Our smart TV might contact friends on Mars.', vi: 'TV thông minh của chúng mình có thể sẽ liên lạc với bạn trên sao Hỏa.' },
+          wont:    { en: 'A smart TV won\'t cook meals for our family.', vi: 'Một chiếc TV thông minh sẽ không nấu ăn cho gia đình mình.' },
+          passive: { en: 'Our smart TV will be controlled by voice.', vi: 'TV thông minh sẽ được điều khiển bằng giọng nói.' }
+        },
+        dishwasher: {
+          word: 'dishwasher', stress: "Trọng âm: 'dish-wash-er (danh từ ghép, âm 1)",
+          will:    { en: 'The automatic dishwasher will wash and dry dishes.', vi: 'Máy rửa bát tự động sẽ rửa và sấy khô bát đĩa.' },
+          might:   { en: 'A smart dishwasher might save half of our water.', vi: 'Máy rửa bát thông minh có thể sẽ tiết kiệm một nửa lượng nước.' },
+          wont:    { en: 'The dishwasher won\'t iron our school uniforms.', vi: 'Máy rửa bát sẽ không là quần áo đồng phục.' },
+          passive: { en: 'Dirty dishes will be cleaned by the dishwasher.', vi: 'Bát đĩa bẩn sẽ được làm sạch bởi máy rửa bát.' }
+        },
+        solar: {
+          word: 'solar energy', stress: "Trọng âm: 'so-lar (Tính từ 2 âm tiết, âm 1)",
+          will:    { en: 'Solar panels will produce clean electricity for us.', vi: 'Pin mặt trời sẽ tạo ra nguồn điện sạch cho nhà mình.' },
+          might:   { en: 'Future houses might run on solar energy only.', vi: 'Nhà tương lai có thể sẽ chỉ chạy bằng năng lượng mặt trời.' },
+          wont:    { en: 'We won\'t pay much for electricity with solar panels.', vi: 'Chúng mình sẽ không phải trả nhiều tiền điện nhờ pin mặt trời.' },
+          passive: { en: 'Electricity will be generated by solar panels.', vi: 'Điện năng sẽ được tạo ra bởi các tấm pin mặt trời.' }
+        },
+        robot: {
+          word: 'robot', stress: "Trọng âm: 'ro-bot (Danh từ 2 âm tiết, âm 1)",
+          will:    { en: 'A home robot will help us clean the floors.', vi: 'Một chú robot gia đình sẽ giúp chúng mình lau sàn nhà.' },
+          might:   { en: 'Home robots might cook delicious meals for us.', vi: 'Robot gia đình có thể sẽ nấu những bữa ăn ngon cho chúng mình.' },
+          wont:    { en: 'Robots won\'t replace the love of our family.', vi: 'Robot sẽ không thay thế được tình yêu thương gia đình.' },
+          passive: { en: 'Many household tasks will be done by robots.', vi: 'Nhiều việc nhà sẽ được làm bởi robot.' }
+        },
+        fridge: {
+          word: 'wireless fridge', stress: "Bẫy từ: 'wire-less (1) · food stays fresh",
+          will:    { en: 'The wireless fridge will keep all our food fresh.', vi: 'Tủ lạnh không dây sẽ giữ tất cả thực phẩm luôn tươi ngon.' },
+          might:   { en: 'Our smart fridge might order milk from the shop.', vi: 'Tủ lạnh thông minh có thể sẽ tự đặt sữa từ cửa hàng.' },
+          wont:    { en: 'This fridge won\'t waste energy when nobody is home.', vi: 'Chiếc tủ lạnh này sẽ không lãng phí điện khi vắng nhà.' },
+          passive: { en: 'Fresh food will be ordered by the wireless fridge.', vi: 'Thực phẩm tươi sẽ được đặt hàng bởi tủ lạnh không dây.' }
+        }
+      };
+      var MODES = {
+        will:    { pill: 'WILL + V-inf (Chắc chắn)', color: 'var(--page-accent)', note: '<strong>Nguyên lý Will:</strong> dự đoán chắc chắn trong tương lai dùng <strong>S + will + V nguyên thể</strong> (không thêm -s, không thêm to).' },
+        might:   { pill: 'MIGHT + V-inf (50/50)', color: 'var(--ok)', note: '<strong>Nguyên lý Might:</strong> khả năng chưa chắc chắn (<em>Perhaps / Maybe</em>) dùng <strong>S + might + V nguyên thể</strong>. Nhớ bẫy NSHM: quá khứ có <em>yesterday</em> phải dùng <strong>might have + V3</strong>!' },
+        wont:    { pill: 'WON\'T + V-inf (Phủ định)', color: 'var(--active-beacon)', note: '<strong>Nguyên lý Won\'t:</strong> phủ định tương lai viết tắt là <strong>won\'t = will not</strong> + V nguyên thể (cấm viết <em>willn\'t</em>).' },
+        passive: { pill: 'WILL BE + V3/ed (Bị động)', color: 'var(--page-accent)', note: '<strong>Chiêu NSHM 9–10đ:</strong> khi đưa đồ vật/việc nhà lên làm chủ ngữ, nhớ giữ đủ bộ <strong>will + be + V3/ed + by O</strong> (không bao giờ quên chữ <em>be</em>!).' }
+      };
+      var curDev = 'robot', curMode = 'will';
+
+      function updateHouseLab() {
+        var d = DEVICES[curDev], m = MODES[curMode], item = d[curMode];
+        Object.keys(DEVICES).forEach(function (k) {
+          var box = document.getElementById('box-' + k), on = k === curDev;
+          if (box) {
+            box.setAttribute('stroke', on ? m.color : 'var(--border)');
+            box.setAttribute('stroke-width', on ? '3.2' : '1.8');
+            box.setAttribute('fill', on ? 'var(--surface)' : 'var(--surface-soft)');
+          }
+        });
+        document.getElementById('labModePill').setAttribute('fill', m.color);
+        document.getElementById('labModeTxt').textContent = m.pill;
+        document.getElementById('labStressBadge').textContent = d.stress;
+        document.getElementById('labSentenceEn').textContent = item.en;
+        document.getElementById('labSentenceVi').textContent = item.vi;
+        document.querySelectorAll('[data-dev-btn]').forEach(function (b) { var on = b.getAttribute('data-dev-btn') === curDev; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.querySelectorAll('[data-mode-btn]').forEach(function (b) { var on = b.getAttribute('data-mode-btn') === curMode; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.getElementById('houseLabReadout').innerHTML = '<p class="text-base">' + m.note + '</p>';
+      }
+
+      function initHouseLab() {
+        document.querySelectorAll('[data-dev]').forEach(function (g) { g.addEventListener('click', function () { curDev = g.getAttribute('data-dev'); updateHouseLab(); }); });
+        document.querySelectorAll('[data-dev-btn]').forEach(function (b) { b.addEventListener('click', function () { curDev = b.getAttribute('data-dev-btn'); updateHouseLab(); }); });
+        document.querySelectorAll('[data-mode-btn]').forEach(function (b) { b.addEventListener('click', function () { curMode = b.getAttribute('data-mode-btn'); updateHouseLab(); }); });
+        document.getElementById('labSpeakSentence').addEventListener('click', function () { if (window.startTTS) window.startTTS('u10-lab-' + curDev + '-' + curMode, 'Future Smart House', DEVICES[curDev][curMode].en, 'en-US'); });
+        document.getElementById('labSpeakWord').addEventListener('click', function () { if (window.startTTS) window.startTTS('u10-word-' + curDev, 'Pronunciation', DEVICES[curDev].word, 'en-US'); });
+        updateHouseLab();
+        if (window.SubjectProgress && window.SubjectProgress.markNodeVisited) window.SubjectProgress.markNodeVisited('u10-lt');
+      }
+
+      ChapterEngine.init({
+        id: 'u10',
+        code: 'Unit 10',
+        title: 'Our Houses in the Future',
+        principleTitle: 'Tương lai đơn Will / Won\'t & Khả năng 50/50 Might / Might not',
+        principle: '<strong>Nguyên lý gốc:</strong> <strong>Will / won\'t + V nguyên thể</strong> dự đoán tương lai hoặc quyết định ngay lúc nói; <strong>might / might not + V nguyên thể</strong> là dự đoán 50/50 (“có thể sẽ”), còn phỏng đoán việc đã xảy ra trong quá khứ (<em>yesterday</em>) phải nâng lên <strong>might have + V3/ed</strong>.',
+        ttsSummary: 'Unit 10: Our Houses in the Future. Nguyên lý gốc: dùng will hoặc won\'t cộng động từ nguyên thể cho dự đoán tương lai hoặc quyết định lúc nói; dùng might hoặc might not cộng động từ nguyên thể cho khả năng 50 phần trăm chưa chắc chắn; riêng phỏng đoán quá khứ có yesterday dùng might have cộng V3 ed.',
+        bridge: {
+          prev: { label: 'Unit 9 · Cities of the World', href: 'unit-09-cities-of-the-world.html' },
+          next: { label: 'Unit 11 · Our Greener World', href: 'unit-11-our-greener-world.html' },
+          why: 'Mở đầu chủ điểm tương lai bằng will & might — tạo nền trực tiếp cho mệnh đề chính Câu điều kiện loại 1 (Unit 11) và will be able to (Unit 12)!'
+        },
+        lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u10) || [],
+        formulaHeading: '🙈 Bảng Quy Tắc Vàng Unit 10 — Chế độ Che ô tự kiểm tra',
+        formulaCols: ['Hạng mục', 'Công thức / Quy tắc chuẩn', 'Bẫy & Ngoại lệ NSHM'],
+        formulaTable: [
+          ['Tương lai đơn (Will)', 'S + will (\'ll) / won\'t + V-inf', 'Cấm willn\'t; sau when/until/if dùng Hiện tại đơn'],
+          ['Khả năng 50/50 (Might)', 'S + might (not) + V-inf', 'Quá khứ (yesterday) → S + might have + V3/ed'],
+          ['Trọng âm 2 âm tiết', 'Danh/Tính âm 1 · Động từ âm 2', 'Ngoại lệ âm 2: a\'live, up\'stairs, mu\'seum · machine /iː/'],
+          ['Word Formation bẫy', 'cook ≠ cooker · do the cooking', 'receipt (p câm) ≠ reception · environmentally friendly'],
+          ['Bị động & Cụm cố định', 'S + will / should + be + V3/ed', 'run on + nhiên liệu · look after = take care of']
+        ],
+        traps: [
+          { title: 'Bẫy trọng âm alive / museum / upstairs & phát âm machine / secure', wrong: 'Nhấn âm 1 cho <em>alive, museum, upstairs</em> hoặc đọc <em>machine</em> thành /ɪ/, <em>secure</em> thành /tʃə/.', right: '<strong>a\'live, up\'stairs, in\'side, mu\'seum</strong> nhấn âm 2; <strong>mach<u>i</u>ne → /iː/</strong>; <strong>sec<u>ure</u> → /jʊə/</strong>.' },
+          { title: 'Dùng might + V-inf cho câu quá khứ có yesterday', wrong: 'Viết <em>She might leave her phone at home yesterday.</em>', right: 'Có <em>yesterday / last night</em> bắt buộc dùng phỏng đoán quá khứ: <strong>She might have left her phone at home yesterday.</strong>' },
+          { title: 'Quên “be” ở bị động tương lai & sai cụm Word Form', wrong: 'Viết <em>Tasks will done by robots</em>, <em>environmental friendly</em>, hoặc <em>run by water</em>.', right: 'Bị động đủ 3 mảnh <strong>will be done by</strong>; trạng + tính <strong>environmentally friendly</strong>; chạy bằng nhiên liệu là <strong>run on</strong>.' }
+        ],
+        essays: [
+          {
+            id: 'u10-es-dream', badge: 'Chuẩn SGK · Writing Dream House (Skills 2)',
+            title: 'Viết đoạn văn (50–60 từ) tả ngôi nhà mơ ước trong tương lai của em (loại nhà, vị trí, số phòng & thiết bị thông minh).',
+            hint: 'Ghép đúng 4 mảnh: Type & Location → Surrounded by & Rooms → Smart appliances + help me (to) V → Solar energy & Feeling.',
+            steps: [
+              '<strong>Bước 1 (Loại nhà &amp; Vị trí):</strong> <em>My dream house will be a modern hi-tech villa by the sea. It will be surrounded by tall green trees and colourful flowers.</em>',
+              '<strong>Bước 2 (Phòng &amp; Thiết bị thông minh):</strong> <em>It will have six large rooms and a swimming pool in front of the house. There will be a smart robot to help me clean the floors and cook meals.</em>',
+              '<strong>Bước 3 (Khả năng might &amp; Câu kết):</strong> <em>My house might also have a super smart TV to contact my friends. It will run on solar energy, and I will love living there!</em>'
+            ]
+          },
+          {
+            id: 'u10-es-adv', level: 'adv', badge: 'Nâng cao NSHM · Transformation & Passive',
+            title: 'Viết lại 3 câu giữ nguyên nghĩa: (1) Maybe she left her phone at home yesterday. (MIGHT) · (2) Robots will do many household tasks in the future. (DONE) · (3) Astronauts will look after plants in space houses. (TAKE)',
+            hint: 'Câu 1 có yesterday → might have + V3; câu 2 đổi sang bị động tương lai; câu 3 dùng cụm đồng nghĩa 3 từ của look after.',
+            steps: [
+              '<strong>Bước 1 (Câu 1 — MIGHT):</strong> Phỏng đoán quá khứ với <em>yesterday</em> → <strong>She might have left her phone at home yesterday.</strong>',
+              '<strong>Bước 2 (Câu 2 — DONE):</strong> Bị động Tương lai đơn <em>will be + V3 + by</em> → <strong>Many household tasks will be done by robots in the future.</strong>',
+              '<strong>Bước 3 (Câu 3 — TAKE):</strong> Thay <em>look after</em> bằng <em>take care of</em> → <strong>Astronauts will take care of plants in space houses.</strong>'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Trọng âm & Phát âm', q: 'Chọn từ có trọng âm chính rơi vào âm tiết KHÁC với 3 từ còn lại:', opts: ['A. cinema', 'B. microwave', 'C. museum', 'D. furniture'], ans: 2, exp: '<strong>mu\'seum</strong> /mjuˈziːəm/ nhấn âm 2; còn <em>\'cinema, \'microwave, \'furniture</em> đều nhấn âm 1.' },
+          { tag: 'Will vs Might', q: '“Where will Nam live in 2050?” — “He isn\'t sure yet. He ______ live in a cottage by the sea.”', opts: ['A. will to', 'B. might', 'C. mights', 'D. won\'t to'], ans: 1, exp: 'Dấu hiệu <em>isn\'t sure yet</em> (chưa chắc chắn) → dùng <strong>might + V-inf</strong> (không thêm -s, không thêm to).' },
+          { tag: 'Bẫy NSHM Quá khứ', q: '“Maybe Kevin forgot to lock the smart door yesterday.” Câu nào viết lại ĐÚNG ngữ pháp nhất?', opts: ['A. Kevin might forget to lock the smart door yesterday.', 'B. Kevin might have forgotten to lock the smart door yesterday.', 'C. Kevin might forgot to lock the smart door yesterday.', 'D. Kevin won\'t forget to lock the smart door yesterday.'], ans: 1, exp: 'Có trạng từ quá khứ <strong>yesterday</strong> → phải dùng <strong>might have + V3</strong> (<strong>might have forgotten</strong>).' },
+          { tag: 'Word Formation NSHM', q: 'Smart eco-houses will use clean ______ from the sun and be ______ friendly.', opts: ['A. electric / environmental', 'B. electricity / environmentally', 'C. electrical / environment', 'D. electrician / environmentally'], ans: 1, exp: 'Sau tính từ <em>clean</em> cần danh từ <strong>electricity</strong> (điện năng); trước tính từ <em>friendly</em> cần trạng từ <strong>environmentally</strong>.' },
+          { tag: 'Bị động Tương lai', q: 'In 2050, most heavy housework ______ by smart robots, and supercars will ______ solar energy.', opts: ['A. will do / run by', 'B. will done / run on', 'C. will be done / run on', 'D. will be doing / run at'], ans: 2, exp: 'Bị động tương lai là <strong>will be done</strong> (đủ chữ <em>be</em>); cụm cố định “chạy bằng nhiên liệu” là <strong>run on</strong>.' }
+        ],
+        onLabInit: initHouseLab,
+        onLabShow: updateHouseLab
+      });
+    })();
+  </script>
+</body>
+</html>

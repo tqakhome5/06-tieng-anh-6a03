@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Đấu trường Tổng ôn Tiếng Anh 6 (4 Reviews + NSHM 10đ) · Lớp 6A03</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="on-thi" class="antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="flex items-center gap-2 font-extrabold text-base">
+        <span>🏆</span><span>Đấu trường Tổng ôn Tiếng Anh 6</span>
+      </div>
+      <div class="khtn-header-actions">
+        <button type="button" id="themeToggle" class="khtn-icon-btn" aria-pressed="false" title="Đổi giao diện Sáng / Tối">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span id="themeLabel" class="khtn-btn-text">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- Đầu trang + Thanh Cấp bậc 4 hạng sống (0-100%) -->
+    <section class="khtn-masthead space-y-4">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div class="space-y-1">
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Đấu trường Tổng ôn 4 Reviews &amp; NSHM 10 Điểm</h1>
+          <p class="text-base khtn-muted">Phủ trọn 12 Units Tập 1 &amp; Tập 2: Phản xạ 60 giây Combo Streak · Bảng Thì Che ô · Flashcard Viết lại câu có giọng đọc <strong>en-US</strong> · Thi thử 20 câu.</p>
+        </div>
+        <button type="button" id="arenaQuickPickerBtn" class="khtn-cta-subtle min-h-[44px] shrink-0">⚡ Chọn nhanh 36 Bài</button>
+      </div>
+
+      <!-- Lớp 1: Thanh Cấp bậc 4 hạng sống -->
+      <div class="khtn-surface-soft rounded-xl p-4 space-y-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-sm font-extrabold">
+          <span id="rankBadgeText" style="color: var(--page-accent);">🧭 Tân binh 6A03 · 0%</span>
+          <span id="rankStatsText" class="khtn-nums khtn-muted">⭐ 0/60 sao · 🔥 Kỉ lục 60s: 0đ · 📝 Thi thử: —</span>
+        </div>
+        <div class="w-full h-3 rounded-full overflow-hidden" style="background: var(--border);">
+          <div id="rankProgressFill" class="h-full rounded-full" style="width: 0%; background: var(--page-accent); transition: width 0.35s var(--ease-out);"></div>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm font-semibold khtn-muted">
+          <div id="tier0">🧭 Tân binh (0%)</div>
+          <div id="tier1">⚔️ Thám hiểm (30%)</div>
+          <div id="tier2">🛡️ Chuyên gia 9+ (65%)</div>
+          <div id="tier3">👑 Huyền thoại 10đ (88%)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 1: NGUYÊN LÝ GỐC + ĐẤU PHẢN XẠ 60 GIÂY COMBO STREAK -->
+    <section id="panel-chien-luoc" class="space-y-6">
+      <!-- 4 Nguyên lý gốc cả năm -->
+      <div class="space-y-3">
+        <h2 class="text-xl font-extrabold">🔑 4 Nguyên lý gốc cả năm Tiếng Anh 6 (Gập sách vẫn tự suy ra được)</h2>
+        <div id="principlesMount" class="grid md:grid-cols-2 gap-3.5"></div>
+      </div>
+
+      <!-- Lớp 2: Đấu Phản xạ 60s Combo Streak -->
+      <div class="khtn-surface p-5 space-y-4" style="border-top: 3px solid var(--page-accent);">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div class="space-y-1">
+            <h2 class="text-xl font-extrabold">⚡ Đấu Phản xạ 60 Giây · Combo Streak 🔥</h2>
+            <p class="text-base khtn-muted">28 câu siêu tốc phủ Phát âm, Từ vựng &amp; Ngữ pháp 12 Units. Trả lời đúng liên tiếp để nhân điểm Combo!</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="reflexSoundBtn" class="khtn-cta-subtle min-h-[44px]">🔊 Âm thanh: Bật</button>
+            <button type="button" id="reflexStartBtn" class="khtn-cta min-h-[44px]">🚀 Bắt đầu 60s</button>
+          </div>
+        </div>
+
+        <div id="reflexHud" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+          <div class="khtn-surface-soft rounded-xl p-3">
+            <div class="text-sm khtn-muted font-semibold">Thời gian</div>
+            <div id="reflexTimer" class="text-2xl font-extrabold khtn-nums" style="color: var(--page-accent);">60s</div>
+          </div>
+          <div class="khtn-surface-soft rounded-xl p-3">
+            <div class="text-sm khtn-muted font-semibold">Điểm hiện tại</div>
+            <div id="reflexScore" class="text-2xl font-extrabold khtn-nums">0</div>
+          </div>
+          <div class="khtn-surface-soft rounded-xl p-3">
+            <div class="text-sm khtn-muted font-semibold">Chuỗi Combo</div>
+            <div id="reflexStreak" class="text-2xl font-extrabold khtn-nums" style="color: var(--sub-nangcao);">🔥 0</div>
+          </div>
+          <div class="khtn-surface-soft rounded-xl p-3">
+            <div class="text-sm khtn-muted font-semibold">Kỉ lục cá nhân</div>
+            <div id="reflexBest" class="text-2xl font-extrabold khtn-nums" style="color: var(--ok);">0</div>
+          </div>
+        </div>
+
+        <div id="reflexStage" class="khtn-surface-soft rounded-xl p-5 space-y-4">
+          <p class="text-base">Bấm <strong>🚀 Bắt đầu 60s</strong> để kiểm tra phản xạ cả 12 Units! Hết 60 giây, máy sẽ in riêng danh sách đúng những câu vừa sai để Khải vá lỗ hổng ngay lập tức.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 2: BẢNG TỔNG HỢP THÌ & QUY TẮC CHE Ô + 4 REVIEWS SGK -->
+    <section id="panel-flashcard" class="hidden space-y-6">
+      <div class="khtn-surface p-5 space-y-4">
+        <div class="khtn-mask-bar">
+          <div>
+            <h2 class="text-xl font-extrabold">🙈 Bảng Tổng hợp 10 Thì &amp; Quy tắc Ngữ pháp Tiếng Anh 6</h2>
+            <p class="text-base khtn-muted">Bật chế độ Che ô, tự nhẩm công thức rồi chạm từng ô mở đáp án. Bấm nút 🔊 để nghe chuẩn giọng <strong>en-US</strong>.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="arenaMaskToggle" class="khtn-cta min-h-[44px]">🙈 Bật Che ô</button>
+            <button type="button" id="arenaMaskReveal" class="hidden khtn-cta-subtle min-h-[44px]">👁️ Mở hết</button>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table id="arenaGrammarTable" class="toan-table">
+            <thead>
+              <tr>
+                <th>Chủ điểm (Unit)</th>
+                <th>Công thức &amp; Dấu hiệu chuẩn</th>
+                <th>Ví dụ mẫu (Nghe en-US) &amp; Bẫy cần tránh</th>
+              </tr>
+            </thead>
+            <tbody id="arenaGrammarBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Bản đồ 4 bài Review SGK -->
+      <div class="space-y-3">
+        <h2 class="text-xl font-extrabold">📚 Bản đồ 4 bài Review SGK (Hổng đâu quay về Unit gốc đó)</h2>
+        <div class="grid md:grid-cols-2 gap-4">
+          <article class="khtn-surface p-4 space-y-2" style="border-top: 3px solid var(--sub-tap1);">
+            <div class="text-sm font-extrabold" style="color: var(--sub-tap1);">📘 Review 1 (SGK Tập 1 · tr. 36–37)</div>
+            <h3 class="text-lg font-extrabold">Theme: Our Communities (Units 1 – 2 – 3)</h3>
+            <p class="text-base khtn-muted">Trọng tâm: Hiện tại đơn vs. Hiện tại tiếp diễn, Trạng từ tần suất, Sở hữu cách, Giới từ vị trí, âm <strong>/ɑː/ /ʌ/ /s/ /z/ /b/ /p/</strong>.</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="unit-01-my-new-school.html#ly-thuyet" class="en-tts-chip">Unit 1 →</a>
+              <a href="unit-02-my-house.html#ly-thuyet" class="en-tts-chip">Unit 2 →</a>
+              <a href="unit-03-my-friends.html#ly-thuyet" class="en-tts-chip">Unit 3 →</a>
+            </div>
+          </article>
+          <article class="khtn-surface p-4 space-y-2" style="border-top: 3px solid var(--sub-tap1);">
+            <div class="text-sm font-extrabold" style="color: var(--sub-tap1);">📘 Review 2 (SGK Tập 1 · tr. 68–69)</div>
+            <h3 class="text-lg font-extrabold">Theme: Our Heritage (Units 4 – 5 – 6)</h3>
+            <p class="text-base khtn-muted">Trọng tâm: So sánh hơn, Danh từ C/U, <strong>must/mustn't</strong>, <strong>should/shouldn't</strong>, <strong>some/any</strong>, âm <strong>/ɪ/ /iː/ /t/ /d/ /s/ /ʃ/</strong>.</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="unit-04-my-neighbourhood.html#ly-thuyet" class="en-tts-chip">Unit 4 →</a>
+              <a href="unit-05-natural-wonders-of-viet-nam.html#ly-thuyet" class="en-tts-chip">Unit 5 →</a>
+              <a href="unit-06-our-tet-holiday.html#ly-thuyet" class="en-tts-chip">Unit 6 →</a>
+            </div>
+          </article>
+          <article class="khtn-surface p-4 space-y-2" style="border-top: 3px solid var(--sub-tap2);">
+            <div class="text-sm font-extrabold" style="color: var(--sub-tap2);">📗 Review 3 (SGK Tập 2 · tr. 36–37)</div>
+            <h3 class="text-lg font-extrabold">Theme: Our World (Units 7 – 8 – 9)</h3>
+            <p class="text-base khtn-muted">Trọng tâm: Wh-questions, Liên từ <strong>and/but/so</strong>, Quá khứ đơn, Mệnh lệnh, Đại từ sở hữu, <strong>What...!</strong>, âm <strong>/θ/ /ð/ /e/ /æ/ /əʊ/ /aʊ/</strong>.</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="unit-07-television.html#ly-thuyet" class="en-tts-chip">Unit 7 →</a>
+              <a href="unit-08-sports-and-games.html#ly-thuyet" class="en-tts-chip">Unit 8 →</a>
+              <a href="unit-09-cities-of-the-world.html#ly-thuyet" class="en-tts-chip">Unit 9 →</a>
+            </div>
+          </article>
+          <article class="khtn-surface p-4 space-y-2" style="border-top: 3px solid var(--sub-tap2);">
+            <div class="text-sm font-extrabold" style="color: var(--sub-tap2);">📗 Review 4 (SGK Tập 2 · tr. 68–69)</div>
+            <h3 class="text-lg font-extrabold">Theme: Visions of the Future (Units 10 – 11 – 12)</h3>
+            <p class="text-base khtn-muted">Trọng tâm: Tương lai đơn <strong>will</strong>, <strong>might</strong>, Mạo từ <strong>a/an/the/Ø</strong>, Điều kiện loại 1, So sánh nhất, <strong>will be able to</strong>, Trọng âm &amp; Ngữ điệu.</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <a href="unit-10-our-houses-in-the-future.html#ly-thuyet" class="en-tts-chip">Unit 10 →</a>
+              <a href="unit-11-our-greener-world.html#ly-thuyet" class="en-tts-chip">Unit 11 →</a>
+              <a href="unit-12-robots.html#ly-thuyet" class="en-tts-chip">Unit 12 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 3: FLASHCARD VIẾT LẠI CÂU SONG SONG DANH SÁCH ĐẦY ĐỦ -->
+    <section id="panel-tu-luan" class="hidden space-y-5">
+      <div class="khtn-surface p-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold">🃏 14 Công thức Viết lại câu (Sentence Transformation 9–10đ)</h2>
+          <p class="text-base khtn-muted">Tự nhẩm 5 giây trước khi lật thẻ, bấm 🔊 nghe phát âm <strong>en-US</strong> hoặc chuyển sang Danh sách để xem trọn 100% chi tiết barem.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" id="fcModeCard" class="khtn-cta min-h-[44px]">🃏 Lật thẻ Flashcard</button>
+          <button type="button" id="fcModeList" class="khtn-cta-subtle min-h-[44px]">📋 Danh sách đủ 14 câu</button>
+        </div>
+      </div>
+      <div id="flashcardMount" class="space-y-4"></div>
+    </section>
+
+    <!-- CHẶNG 4: PHÒNG THI THỬ 20 CÂU THANG 10 -->
+    <section id="panel-thi-thu" class="hidden space-y-5">
+      <div class="khtn-surface p-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold">🏆 Phòng Thi Thử Tổng hợp 20 Câu (Thang 10 điểm)</h2>
+          <p class="text-base khtn-muted">Phủ đủ 4 Reviews &amp; định dạng Sở GD&amp;ĐT Hà Nội (0.5đ/câu). Hỗ trợ 1 câu/màn hình và làm lại đúng câu sai.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" id="examModeOne" class="khtn-cta min-h-[44px]">🎯 1 câu / màn hình</button>
+          <button type="button" id="examModeAll" class="khtn-cta-subtle min-h-[44px]">📄 Xem cả 20 câu</button>
+        </div>
+      </div>
+      <div id="examMount" class="space-y-4"></div>
+    </section>
+  </main>
+
+  <footer class="max-w-4xl mx-auto px-4 sm:px-6 py-6 text-sm khtn-muted border-t khtn-divider">
+    Đấu trường Tổng ôn Tiếng Anh 6 · Lớp 6A03 · Dữ liệu lưu bền vững qua SubjectProgress.
+  </footer>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      /* Hỗ trợ nút [data-en-tts] phát âm tiếng Anh en-US */
+      document.addEventListener('click', function (ev) {
+        var btn = ev.target && ev.target.closest ? ev.target.closest('[data-en-tts]') : null;
+        if (!btn || !window.startTTS) return;
+        var text = String(btn.getAttribute('data-en-tts') || '').trim();
+        if (!text) return;
+        window.startTTS('arena-en-' + text.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 40), '🇬🇧 ' + text, text, 'en-US');
+      });
+
+      /* 1. DỮ LIỆU 4 NGUYÊN LÝ GỐC */
+      var PRINCIPLES = [
+        { id: 'ta6-p1', title: 'Nguyên lý 1 · Trục Thời gian 4 Thì', body: 'Thói quen dùng Hiện tại đơn (V/Vs); đang diễn ra dùng Hiện tại tiếp diễn (am/is/are + V-ing); đã xong dùng Quá khứ đơn (V-ed/V2, mượn did trả V-inf); dự đoán dùng Tương lai đơn (will/might + V-inf).' },
+        { id: 'ta6-p2', title: 'Nguyên lý 2 · Danh từ & Lượng từ', body: 'Trước khi điền a/an/the/Ø, many/much hay a few/a little, luôn hỏi 1 câu: Danh từ này đếm được hay không đếm được? Nhớ 6 từ 2 mặt (experience, time, paper, light, hair, iron) và nhóm không có -s (information, luggage, equipment).' },
+        { id: 'ta6-p3', title: 'Nguyên lý 3 · So sánh & Sở hữu', body: '2 đối tượng dùng So sánh hơn (-er/more + than); từ 3 đối tượng dùng So sánh nhất (the + -est/most) — cấm so sánh kép. Tính từ sở hữu (my, her) bắt buộc kèm danh từ; Đại từ sở hữu (mine, hers) luôn đứng một mình.' },
+        { id: 'ta6-p4', title: 'Nguyên lý 4 · Soi Âm IPA & Trọng âm', body: 'Đừng nhìn mặt chữ đoán âm: soi âm cuối -s/-es (houses /ɪz/), -ed (/ɪd/ sau t,d; /t/ vô thanh; /d/ hữu thanh), âm câm (cupboard, climbing, comb, hour, listen) và quy tắc trọng âm Danh/Tính âm 1 vs Động từ âm 2.' }
+      ];
+
+      /* 2. DỮ LIỆU 28 CÂU ĐẤU PHẢN XẠ 60S COMBO STREAK (12 UNITS + 4 REVIEWS) */
+      var REFLEX_BANK = [
+        { u: 'U1 · Pron', q: 'Từ nào có phần gạch chân phát âm KHÁC: m<u>ar</u>ch / sm<u>ar</u>t / w<u>ar</u>m / st<u>ar</u>t?', opts: ['march', 'smart', 'warm', 'start'], ans: 2, exp: 'warm đọc /ɔː/ (w + ar), 3 từ còn lại đọc /ɑː/.' },
+        { u: 'U1 · Gram', q: 'Chọn câu đúng vị trí trạng từ tần suất:', opts: ['I always don\'t get up late.', 'I don\'t always get up late.', 'I don\'t get always up late.', 'Always I don\'t get up late.'], ans: 1, exp: 'Trong câu phủ định, trạng từ tần suất đứng GIỮA don\'t và động từ thường.' },
+        { u: 'U1 · NSHM', q: 'The coffee ______ delicious! (động từ tri giác)', opts: ['is tasting', 'tastes', 'taste', 'tasting'], ans: 1, exp: 'taste (có vị) là stative verb, KHÔNG chia tiếp diễn.' },
+        { u: 'U2 · Pron', q: 'Đuôi -s/-es của từ nào đọc là /ɪz/?', opts: ['lamps', 'tables', 'houses', 'pictures'], ans: 2, exp: 'houses /ˈhaʊzɪz/ đổi /s/ thành /z/ rồi thêm /ɪz/.' },
+        { u: 'U2 · Gram', q: 'Chọn sở hữu cách ĐÚNG của danh từ số nhiều bất quy tắc:', opts: ['childrens\' toys', 'children\'s toys', 'childrens toys', 'children\' toys'], ans: 1, exp: 'children không tận cùng bằng -s nên bắt buộc thêm \'s.' },
+        { u: 'U2 · NSHM', q: 'Điền mạo từ đúng: My uncle lives in ______ one-storey house.', opts: ['an', 'a', 'the', 'Ø'], ans: 1, exp: 'one đọc /wʌn/ bắt đầu bằng phụ âm /w/ nên dùng a.' },
+        { u: 'U3 · Pron', q: 'Từ nào có âm câm /p/?', opts: ['pencil', 'cupboard', 'paper', 'picture'], ans: 1, exp: 'cupboard đọc /ˈkʌbəd/, chữ p bị câm.' },
+        { u: 'U3 · Gram', q: 'Look! Peter ______ a bad cold, so he is staying in bed.', opts: ['is having', 'has', 'have', 'having'], ans: 1, exp: 'have chỉ bệnh tật/sở hữu là stative verb → chia Hiện tại đơn has.' },
+        { u: 'U3 · Comm', q: '"What is your best friend like?" dùng để hỏi về:', opts: ['Sở thích', 'Ngoại hình', 'Tính cách', 'Nghề nghiệp'], ans: 2, exp: 'be like = hỏi tính cách; look like mới hỏi ngoại hình.' },
+        { u: 'U4 · Gram', q: 'Chọn dạng so sánh hơn ĐÚNG:', opts: ['more quieter', 'much more expensive', 'more better', 'newwer'], ans: 1, exp: 'much đứng trước so sánh hơn để nhấn mạnh; cấm so sánh kép.' },
+        { u: 'U4 · Pron', q: 'Từ nào có chữ "ea" đọc KHÁC với 3 từ còn lại?', opts: ['peaceful', 'cheap', 'pleasure', 'beach'], ans: 2, exp: 'pleasure đọc /e/, 3 từ kia đọc /iː/.' },
+        { u: 'U4 · Vocab', q: 'Giới từ chỉ đường chuẩn: Turn right ______ the traffic lights.', opts: ['in', 'on', 'at', 'to'], ans: 2, exp: 'Luôn dùng at the traffic lights / at the corner.' },
+        { u: 'U5 · Gram', q: 'Chọn câu ĐÚNG với danh từ không đếm được:', opts: ['many informations', 'much information', 'a few information', 'an information'], ans: 1, exp: 'information không đếm được, không có -s → dùng much.' },
+        { u: 'U5 · Pron', q: 'Từ nào có chữ "s" đọc là /ʃ/?', opts: ['suncream', 'desert', 'sugar', 'island'], ans: 2, exp: 'sugar /ˈʃʊɡə/ và sure đọc âm /ʃ/.' },
+        { u: 'U5 · Gram', q: 'You ______ litter in the national park. (cấm đoán)', opts: ['must', 'mustn\'t', 'should', 'don\'t have'], ans: 1, exp: 'mustn\'t + V-inf diễn tả lệnh cấm tuyệt đối.' },
+        { u: 'U6 · Gram', q: 'Would you like ______ green tea? (lời mời lịch sự)', opts: ['any', 'some', 'a', 'many'], ans: 1, exp: 'Lời mời lịch sự Would you like...? dùng some thay vì any.' },
+        { u: 'U6 · NSHM', q: 'Giới từ dịp Tết chuẩn: We watch fireworks ______ New Year\'s Eve.', opts: ['at', 'in', 'on', 'for'], ans: 2, exp: 'at Tet nhưng có Day/Eve thì bắt buộc dùng on.' },
+        { u: 'U6 · Idiom', q: 'Thành ngữ "hit the books" trong NSHM nghĩa là gì?', opts: ['Đánh rơi sách', 'Học bài chăm chỉ', 'Mua sách mới', 'Xé vở'], ans: 1, exp: 'hit the books = study hard / study seriously.' },
+        { u: 'U7 · Gram', q: 'The film is interesting, ______ it is too long. (chú ý dấu câu!)', opts: ['however', 'but', 'so', 'because'], ans: 1, exp: 'Sau dấu phẩy và không có phẩy phía sau → dùng but (however phải có ; however,).' },
+        { u: 'U7 · Pron', q: 'Từ nào có "th" đọc là /ð/ (hữu thanh)?', opts: ['think', 'theatre', 'they', 'both'], ans: 2, exp: 'they /ðeɪ/ đọc /ð/; think, theatre, both đọc /θ/.' },
+        { u: 'U8 · Gram', q: 'Did your team ______ the football match yesterday?', opts: ['won', 'win', 'wins', 'winning'], ans: 1, exp: 'Đã mượn trợ động từ Did thì động từ chính quay về nguyên thể win.' },
+        { u: 'U8 · NSHM', q: 'Chọn câu ĐÚNG với danh từ equipment:', opts: ['new equipments', 'an equipment', 'sports equipment', 'many equipments'], ans: 2, exp: 'equipment là danh từ không đếm được, không thêm -s hay an.' },
+        { u: 'U9 · Gram', q: 'This postcard is ______. My name is on the back.', opts: ['my', 'me', 'mine', 'I'], ans: 2, exp: 'Đứng một mình cuối câu (không có danh từ sau) dùng đại từ sở hữu mine.' },
+        { u: 'U9 · Pron', q: 'Từ nào có "ea" đọc là /eɪ/?', opts: ['sea', 'great', 'cheap', 'clean'], ans: 1, exp: 'Bộ 3 ngoại lệ break – great – steak đọc /eɪ/.' },
+        { u: 'U10 · Stress', q: 'Từ 2 âm tiết nào nhấn trọng âm rơi vào ÂM 2?', opts: ['robot', 'doorbell', 'alive', 'cottage'], ans: 2, exp: 'alive /əˈlaɪv/ có tiền tố a- nên nhấn âm 2.' },
+        { u: 'U10 · NSHM', q: 'Maybe she left her keys at home yesterday. → She ______ her keys yesterday.', opts: ['might leave', 'might have left', 'will leave', 'must leaves'], ans: 1, exp: 'Phỏng đoán việc ĐÃ xảy ra trong quá khứ (yesterday) dùng might have + V3.' },
+        { u: 'U11 · Gram', q: 'If we ______ more trees, the air will be fresher.', opts: ['will plant', 'plant', 'planted', 'planting'], ans: 1, exp: 'Mệnh đề If trong Câu điều kiện loại 1 LUÔN chia Hiện tại đơn (cấm will).' },
+        { u: 'U12 · Gram', q: 'In 2040, home robots ______ do all the housework.', opts: ['will can', 'will able to', 'will be able to', 'could'], ans: 2, exp: 'Khả năng tương lai dùng will be able to + V-inf (đừng quên be!).' }
+      ];
+
+      /* 3. DỮ LIỆU BẢNG 10 THÌ & QUY TẮC NGỮ PHÁP CHE Ô */
+      var GRAMMAR_TABLE = [
+        ['1. Present Simple (U1)', '(+) S + V / V(s/es) · (−) don\'t/doesn\'t + V · (?) Do/Does + S + V?<br>Dấu hiệu: always, usually, every day, lịch trình cố định.', '<button type="button" data-en-tts="The train leaves at 7 a.m. every morning." class="en-tts-chip">🔊 The train leaves at 7 a.m.</button><br>Bẫy: Trạng từ kẹp giữa <strong>don\'t always do</strong>.'],
+        ['2. Possessive &amp; Prepositions (U2)', 'Người: <strong>\'s</strong> (số nhiều có -s: <strong>\'</strong>; bất quy tắc: <strong>children\'s</strong>) · Vật: <strong>of</strong>.<br>Giới từ: in, on, under, behind, in front of, next to, between.', '<button type="button" data-en-tts="The remote control of the TV is next to the sofa." class="en-tts-chip">🔊 The remote control of the TV...</button><br>Bẫy: <strong>a one-storey house</strong> (không dùng an).'],
+        ['3. Present Continuous (U3)', 'S + am/is/are + V-ing.<br>Dùng cho việc đang xảy ra (now, Look!), kế hoạch gần, phàn nàn với always.', '<button type="button" data-en-tts="She is lying on the grass right now." class="en-tts-chip">🔊 She is lying on the grass.</button><br>Bẫy: Cấm chia tiếp diễn với Stative Verbs (has a cold, tastes).'],
+        ['4. Comparative Adjectives (U4)', 'Ngắn: adj-er + than · Dài: more + adj + than.<br>Bất quy tắc: good→better, bad→worse, little→less, far→farther.', '<button type="button" data-en-tts="Living in the city is much noisier than in the suburbs." class="en-tts-chip">🔊 much noisier than...</button><br>Bẫy: Cấm so sánh kép (more quieter ❌).'],
+        ['5. Countable / Uncountable &amp; Must (U5)', 'C: many, a few · U: much, a little.<br><strong>must + V</strong> (bắt buộc) · <strong>mustn\'t + V</strong> (cấm đoán).', '<button type="button" data-en-tts="You mustn\'t pick flowers in the national park." class="en-tts-chip">🔊 You mustn\'t pick flowers.</button><br>Bẫy: information, luggage, mathematics không có -s.'],
+        ['6. Should &amp; Some / Any (U6)', 'should/shouldn\'t + V-inf (lời khuyên).<br>some (+, lời mời Would you like...) · any (−, ?, nghĩa "bất kỳ").', '<button type="button" data-en-tts="Would you like some lucky money and sweets?" class="en-tts-chip">🔊 Would you like some...?</button><br>Bẫy: <strong>at Tet</strong> ≠ <strong>on New Year\'s Eve</strong>.'],
+        ['7. Wh-questions &amp; Conjunctions (U7)', 'Wh- + trợ động từ + S + V?<br>Nối mệnh đề: , and / , but / , so / ; however,', '<button type="button" data-en-tts="I like cartoons, but my brother prefers sports." class="en-tts-chip">🔊 ..., but my brother prefers sports.</button><br>Bẫy: <strong>When</strong> ≠ <strong>What time</strong>; <strong>Who</strong> ≠ <strong>Whose + N</strong>.'],
+        ['8. Past Simple &amp; Imperatives (U8)', 'Be: was/were · Thường: (+) V-ed/V2 · (−/?) did + V-inf.<br>Mệnh lệnh: V-inf / Don\'t + V-inf.', '<button type="button" data-en-tts="Did you play table tennis yesterday? Don\'t miss it!" class="en-tts-chip">🔊 Did you play... Don\'t miss it!</button><br>Bẫy: Đuôi -ed (/ɪd/ sau t,d; /t/ vô thanh; /d/ hữu thanh).'],
+        ['9. Possessive Pronouns &amp; What! (U9)', 'Tính từ SH + N = Đại từ SH (my+N = mine, her+N = hers).<br>Cảm thán: What + (a/an) + adj + N!', '<button type="button" data-en-tts="What an amazing city! This camera is hers." class="en-tts-chip">🔊 What an amazing city! ... hers.</button><br>Bẫy: <strong>belong to her</strong> (cấm belong to hers); <strong>its</strong> ≠ <strong>it\'s</strong>.'],
+        ['10. Will/Might · Articles · If · Superlative (U10–12)', 'will/might + V · If + HTĐ, S + will + V (Unless = If...not).<br>So sánh nhất: the + adj-est / the most + adj · will be able to.', '<button type="button" data-en-tts="If we recycle more, our planet will be the cleanest home." class="en-tts-chip">🔊 If we recycle more, ... the cleanest.</button><br>Bẫy: Cấm will sau If; cấm thiếu be trong will be able to.']
+      ];
+
+      /* 4. DỮ LIỆU 14 FLASHCARD VIẾT LẠI CÂU (SENTENCE TRANSFORMATION 9-10Đ) */
+      var FLASHCARDS = [
+        { id: 'fc01', unit: 'Unit 1', prompt: 'These school bags are my sister\'s. (BELONG)', formula: 'S + be + O\'s ↔ S + belong(s) to + O (bỏ \'s)', answer: 'These school bags belong to my sister.', note: 'Chủ ngữ số nhiều bags → belong không thêm -s.' },
+        { id: 'fc02', unit: 'Unit 1', prompt: 'My father drives to work every morning. (CAR)', formula: 'drive to + place ↔ go to + place + by car', answer: 'My father goes to work by car every morning.', note: 'Tương tự: walk to ↔ go to ... on foot.' },
+        { id: 'fc03', unit: 'Unit 2', prompt: 'Nam wants to borrow a ruler from Minh. (LEND)', formula: 'A borrow sth from B ↔ B lend A sth', answer: 'Nam wants Minh to lend him a ruler.', note: 'borrow = mượn về · lend = cho mượn ra.' },
+        { id: 'fc04', unit: 'Unit 2', prompt: 'Although Lara is tired, she helps her mum clean the kitchen. (DESPITE)', formula: 'Although + S + be + adj ↔ Despite + being + adj / NP', answer: 'Despite being tired, Lara helps her mum clean the kitchen.', note: 'Cấm dùng Despite of hay Despite + mệnh đề.' },
+        { id: 'fc05', unit: 'Unit 3', prompt: 'Her hair is long and black, and her nose is straight. (HAS)', formula: 'OSASCOMP: Size trước Color · hair (0 mạo từ) · nose (có a)', answer: 'She has long black hair and a straight nose.', note: 'hair không đếm được, nose đếm được số ít bắt buộc có a.' },
+        { id: 'fc06', unit: 'Unit 4', prompt: 'The English test was easier than the Maths test. (DIFFICULT)', formula: 'Đổi ngược chủ ngữ + tính từ trái nghĩa, GIỮ NGUYÊN thì quá khứ', answer: 'The Maths test was more difficult than the English test.', note: 'Cẩn thận bẫy đổi nhầm was thành is!' },
+        { id: 'fc07', unit: 'Unit 5', prompt: 'Not many tourists visit this remote island in winter. (FEW)', formula: 'Not many + N(số nhiều) ↔ Only a few + N(số nhiều)', answer: 'Only a few tourists visit this remote island in winter.', note: 'tourists đếm được nên dùng a few (không dùng a little).' },
+        { id: 'fc08', unit: 'Unit 6', prompt: 'It is a good idea for children to wish their grandparents a happy new year. (SHOULD)', formula: 'It\'s a good idea (for sb) to V ↔ S + should + V-inf', answer: 'Children should wish their grandparents a happy new year.', note: 'Sau should động từ nguyên thể không to.' },
+        { id: 'fc09', unit: 'Unit 7', prompt: 'The documentary is educational, but it is a bit slow. (HOWEVER)', formula: ', but S + V ↔ ; however, S + V (hoặc . However, S + V)', answer: 'The documentary is educational; however, it is a bit slow.', note: 'however bắt buộc kẹp dấu câu 2 phía.' },
+        { id: 'fc10', unit: 'Unit 8', prompt: 'He started playing badminton when he was ten. Now he is sixteen. (FOR)', formula: 'started V-ing ... ↔ have/has + V3 + for + khoảng thời gian', answer: 'He has played badminton for six years.', note: 'Tự tính 16 − 10 = 6 năm (six years).' },
+        { id: 'fc11', unit: 'Unit 9', prompt: 'She is staying at her hotel in Stockholm. (HERS)', formula: 'Sở hữu kép: her + N ↔ a/the + N + of hers', answer: 'She is staying at the hotel of hers in Stockholm.', note: 'Dùng đại từ sở hữu hers sau giới từ of.' },
+        { id: 'fc12', unit: 'Unit 10', prompt: 'Maybe Tom left his umbrella on the bus yesterday. (MIGHT)', formula: 'Maybe + S + V2 (quá khứ) ↔ S + might have + V3/ed', answer: 'Tom might have left his umbrella on the bus yesterday.', note: 'Có yesterday tuyệt đối không viết might leave!' },
+        { id: 'fc13', unit: 'Unit 11', prompt: 'If you don\'t turn off the tap, you will waste a lot of water. (UNLESS)', formula: 'If + S + don\'t/doesn\'t + V ↔ Unless + S + V(s/es) (bỏ not!)', answer: 'Unless you turn off the tap, you will waste a lot of water.', note: 'Unless đã mang nghĩa phủ định nên cấm thêm not.' },
+        { id: 'fc14', unit: 'Unit 12', prompt: 'The Nile is the longest river in the world. (LONGER)', formula: 'So sánh nhất ↔ No + N(số ít) + be + adj-er + than...', answer: 'No river in the world is longer than the Nile.', note: 'Chú ý động từ is chia số ít theo No river.' }
+      ];
+
+      /* 5. DỮ LIỆU PHÒNG THI THỬ 20 CÂU (4 REVIEWS + SỞ GD&ĐT HÀ NỘI) */
+      var EXAM_BANK = [
+        { tag: 'Phonetics · U1/U6', q: 'Choose the word whose underlined part is pronounced differently:', opts: ['<u>s</u>ugar', '<u>s</u>ure', '<u>s</u>pecial', '<u>s</u>uncream'], ans: 3, exp: 'suncream đọc /s/; sugar, sure, special đọc /ʃ/.' },
+        { tag: 'Phonetics · U2/U8', q: 'Choose the word whose underlined part is pronounced differently:', opts: ['want<u>ed</u>', 'need<u>ed</u>', 'visit<u>ed</u>', 'watch<u>ed</u>'], ans: 3, exp: 'watched đọc /t/ (sau /tʃ/); 3 từ kia đọc /ɪd/ (sau t, d).' },
+        { tag: 'Stress · U4/U10', q: 'Choose the word whose main stress is placed differently:', opts: ['robot', 'cottage', 'museum', 'doorbell'], ans: 2, exp: 'mu\'seum nhấn âm 2; \'robot, \'cottage, \'doorbell nhấn âm 1.' },
+        { tag: 'Grammar · U1', q: 'My sister ______ judo with her friends on Tuesdays and Fridays.', opts: ['plays', 'does', 'goes', 'has'], ans: 1, exp: 'Môn võ/tập luyện trong nhà đi với động từ do: do judo.' },
+        { tag: 'Grammar · U2', q: 'These are my ______ bicycles. They bought them last year.', opts: ['parent\'s', 'parents\'', 'parents\'s', 'parent'], ans: 1, exp: 'Danh từ số nhiều tận cùng -s (parents) chỉ thêm dấu lược \'.' },
+        { tag: 'Grammar · U3', q: 'Be quiet! The baby ______ in the bedroom right now.', opts: ['sleeps', 'slept', 'is sleeping', 'will sleep'], ans: 2, exp: 'Câu mệnh lệnh Be quiet! + right now → Hiện tại tiếp diễn.' },
+        { tag: 'Grammar · U4', q: 'Life in the countryside is ______ than life in a big city.', opts: ['more peaceful', 'peacefuler', 'most peaceful', 'more peacefuler'], ans: 0, exp: 'peaceful là tính từ dài → more peaceful than (cấm so sánh kép).' },
+        { tag: 'Grammar · U5', q: 'Could you give me ______ information about Ha Long Bay?', opts: ['many', 'a few', 'some', 'an'], ans: 2, exp: 'information không đếm được; trong lời đề nghị lịch sự dùng some.' },
+        { tag: 'Grammar · U6', q: 'In Viet Nam, families gather together ______ New Year\'s Eve.', opts: ['at', 'in', 'on', 'by'], ans: 2, exp: 'Có chữ Eve/Day bắt buộc dùng giới từ on.' },
+        { tag: 'Grammar · U7', q: '______ do you watch English programmes on TV? — Twice a week.', opts: ['How long', 'How far', 'How often', 'What time'], ans: 2, exp: 'Trả lời tần suất (Twice a week) → hỏi bằng How often.' },
+        { tag: 'Grammar · U7', q: 'The cartoon was very funny; ______, my little brother fell asleep.', opts: ['but', 'and', 'so', 'however'], ans: 3, exp: 'Kẹp giữa dấu chấm phẩy và dấu phẩy (; ______, ) → bắt buộc chọn however.' },
+        { tag: 'Grammar · U8', q: 'Where ______ your family go on holiday last summer?', opts: ['do', 'did', 'was', 'were'], ans: 1, exp: 'Có động từ thường go + last summer → mượn trợ động từ did.' },
+        { tag: 'Grammar · U9', q: 'Our city has a famous floating market. Does ______ have one too?', opts: ['your', 'you', 'yours', 'yourself'], ans: 2, exp: 'Chủ ngữ đứng độc lập không có danh từ sau → đại từ sở hữu yours (= your city).' },
+        { tag: 'Grammar · U10', q: 'Look at those dark clouds! It ______ rain soon, or it might just be windy.', opts: ['might', 'is', 'has', 'was'], ans: 0, exp: 'Dự đoán chưa chắc chắn 50/50 dùng might + V-inf.' },
+        { tag: 'Grammar · U11', q: 'My cousin wants to study in ______ US after high school.', opts: ['a', 'an', 'the', 'Ø'], ans: 2, exp: 'Quốc gia liên bang/viết tắt (the US, the UK) bắt buộc dùng the.' },
+        { tag: 'Grammar · U11', q: 'If people ______ public transport more, there will be less air pollution.', opts: ['will use', 'use', 'used', 'using'], ans: 1, exp: 'Câu điều kiện loại 1: mệnh đề If chia Hiện tại đơn (use), cấm will.' },
+        { tag: 'Grammar · U12', q: 'Among the three smart robots, Giga is ______ at solving Maths problems.', opts: ['better', 'the better', 'best', 'the best'], ans: 3, exp: 'Từ 3 đối tượng trở lên → So sánh nhất, luôn có mạo từ the (the best).' },
+        { tag: 'Word Form · U11', q: 'We should put plastic bottles into the ______ bin over there.', opts: ['recycle', 'recycled', 'recycling', 'recyclable'], ans: 2, exp: 'recycling bin = thùng dùng cho mục đích tái chế.' },
+        { tag: 'Notice · U6/U9', q: 'Sign: "SALE UP TO 50% OFF ON SELECTED ITEMS". What does it mean?', opts: ['Every item in the shop is 50% cheaper.', 'Some items are discounted by up to 50%.', 'The shop closes at 5:00 p.m.', 'Customers cannot return items.'], ans: 1, exp: '"up to 50% on selected items" = chỉ một số mặt hàng giảm tối đa 50%.' },
+        { tag: 'Transform · U12', q: 'Choose the sentence CLOSEST in meaning: "Robots today are smarter than robots in the past."', opts: ['Robots today are smartest than those in the past.', 'Robots today are smarter than those in the past.', 'Robots in the past are smarter than today.', 'No robot today is smarter than in the past.'], ans: 1, exp: 'Dùng đại từ those thay cho danh từ số nhiều robots để tránh lặp từ.' }
+      ];
+
+      /* =====================================================================
+       * ĐIỀU HƯỚNG 4 PANEL ĐỒNG BỘ ATLAS SINGLE-TREE
+       * ===================================================================== */
+      var PANELS = ['chien-luoc', 'flashcard', 'tu-luan', 'thi-thu'];
+      function showPanel(rawHash) {
+        var clean = String(rawHash || '').replace(/^#/, '').trim();
+        var target = PANELS.indexOf(clean) !== -1 ? clean : 'chien-luoc';
+        PANELS.forEach(function (p) {
+          var el = document.getElementById('panel-' + p);
+          if (el) el.classList.toggle('hidden', p !== target);
+        });
+      }
+      window.onAtlasRoute = function (hash) { showPanel(hash); };
+
+      /* =====================================================================
+       * LỚP 1: THANH CẤP BẬC 4 HẠNG & 4 NGUYÊN LÝ GỐC
+       * ===================================================================== */
+      function getReflexBest() {
+        try { return Number(localStorage.getItem('ta6_reflex_best') || 0); } catch (e) { return 0; }
+      }
+      function saveReflexBest(val) {
+        var best = Math.max(getReflexBest(), Number(val) || 0);
+        try { localStorage.setItem('ta6_reflex_best', String(best)); } catch (e) {}
+        return best;
+      }
+
+      function updateRankBar() {
+        var api = window.SubjectProgress;
+        var all = api ? api.getAll() : { lessons: {}, hk1Principles: {}, hk1Tasks: {}, exams: {} };
+        var stars = 0;
+        Object.keys(all.lessons || {}).forEach(function (k) { stars += Number(all.lessons[k].stars || 0); });
+        var prinDone = PRINCIPLES.filter(function (p) { return !!(all.hk1Principles && all.hk1Principles[p.id]); }).length;
+        var fcDone = FLASHCARDS.filter(function (f) { return !!(all.hk1Tasks && all.hk1Tasks['fc-' + f.id]); }).length;
+        var examBest = all.exams && all.exams.ta6 ? Number(all.exams.ta6.best) : null;
+        var refBest = getReflexBest();
+
+        var scorePct = Math.min(100, Math.round(
+          (Math.min(stars, 60) / 60) * 45 +
+          (prinDone / PRINCIPLES.length) * 15 +
+          (fcDone / FLASHCARDS.length) * 15 +
+          (Math.min(refBest, 150) / 150) * 10 +
+          ((examBest || 0) / 10) * 15
+        ));
+
+        var tierIdx = scorePct >= 88 ? 3 : scorePct >= 65 ? 2 : scorePct >= 30 ? 1 : 0;
+        var names = ['🧭 Tân binh 6A03', '⚔️ Thám hiểm Tiếng Anh', '🛡️ Chuyên gia 9+', '👑 Huyền thoại 10 Điểm'];
+
+        var bEl = document.getElementById('rankBadgeText');
+        var sEl = document.getElementById('rankStatsText');
+        var fEl = document.getElementById('rankProgressFill');
+        if (bEl) bEl.textContent = names[tierIdx] + ' · ' + scorePct + '%';
+        if (sEl) sEl.textContent = '⭐ ' + stars + '/60 sao · 🃏 ' + fcDone + '/14 thẻ · 🔥 Kỉ lục 60s: ' + refBest + 'đ · 📝 Thi thử: ' + (examBest !== null ? (examBest + '/10đ') : 'Chưa thi');
+        if (fEl) fEl.style.width = scorePct + '%';
+
+        for (var i = 0; i < 4; i++) {
+          var tEl = document.getElementById('tier' + i);
+          if (tEl) {
+            tEl.style.color = i <= tierIdx ? 'var(--page-accent)' : 'var(--muted)';
+            tEl.style.fontWeight = i === tierIdx ? '800' : '600';
+          }
+        }
+        var rb = document.getElementById('reflexBest');
+        if (rb) rb.textContent = String(refBest);
+      }
+
+      function renderPrinciples() {
+        var box = document.getElementById('principlesMount');
+        if (!box) return;
+        var api = window.SubjectProgress;
+        var all = api ? api.getAll() : { hk1Principles: {} };
+        box.innerHTML = PRINCIPLES.map(function (p, i) {
+          var done = !!(all.hk1Principles && all.hk1Principles[p.id]);
+          return (
+            '<article class="khtn-surface p-4 space-y-2.5" style="border-top: 2.5px solid ' + (done ? 'var(--ok)' : 'var(--page-accent)') + ';">' +
+              '<h3 class="text-base font-extrabold" style="color: ' + (done ? 'var(--ok)' : 'var(--page-accent)') + ';">' + p.title + '</h3>' +
+              '<p class="text-base leading-relaxed">' + p.body + '</p>' +
+              '<div class="flex flex-wrap gap-2 pt-1">' +
+                '<button type="button" data-prin-toggle="' + p.id + '" class="' + (done ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px]">' + (done ? '✅ Đã thông' : '○ Đánh dấu đã thông') + '</button>' +
+                '<button type="button" data-prin-tts="' + i + '" class="khtn-cta-subtle min-h-[44px]">🔊 Nghe</button>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+        box.querySelectorAll('[data-prin-toggle]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (window.SubjectProgress) window.SubjectProgress.togglePrinciple(btn.getAttribute('data-prin-toggle'));
+            renderPrinciples();
+            updateRankBar();
+          });
+        });
+        box.querySelectorAll('[data-prin-tts]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var p = PRINCIPLES[Number(btn.getAttribute('data-prin-tts'))];
+            if (p && window.startTTS) window.startTTS('prin-' + p.id, p.title, p.title + '. ' + p.body, 'vi-VN');
+          });
+        });
+      }
+
+      /* =====================================================================
+       * LỚP 2: ĐẤU PHẢN XẠ 60S COMBO STREAK + WEB AUDIO SYNTH
+       * ===================================================================== */
+      var reflex = { running: false, soundOn: true, time: 60, score: 0, streak: 0, maxStreak: 0, idx: 0, deck: [], wrongs: [], correctCount: 0, timerId: null, ctx: null };
+
+      function playTone(ok) {
+        if (!reflex.soundOn) return;
+        try {
+          var AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          if (!reflex.ctx) reflex.ctx = new AudioCtx();
+          var osc = reflex.ctx.createOscillator();
+          var gain = reflex.ctx.createGain();
+          osc.type = ok ? 'triangle' : 'sawtooth';
+          osc.frequency.setValueAtTime(ok ? 587 : 210, reflex.ctx.currentTime);
+          if (ok) osc.frequency.exponentialRampToValueAtTime(880, reflex.ctx.currentTime + 0.12);
+          gain.gain.setValueAtTime(0.11, reflex.ctx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, reflex.ctx.currentTime + 0.16);
+          osc.connect(gain);
+          gain.connect(reflex.ctx.destination);
+          osc.start();
+          osc.stop(reflex.ctx.currentTime + 0.16);
+        } catch (e) {}
+      }
+
+      function shuffle(arr) {
+        var a = arr.slice();
+        for (var i = a.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+      }
+
+      function updateReflexHud() {
+        var t = document.getElementById('reflexTimer');
+        var s = document.getElementById('reflexScore');
+        var st = document.getElementById('reflexStreak');
+        var b = document.getElementById('reflexBest');
+        if (t) t.textContent = reflex.time + 's';
+        if (s) s.textContent = String(reflex.score);
+        if (st) st.textContent = '🔥 ' + reflex.streak;
+        if (b) b.textContent = String(getReflexBest());
+      }
+
+      function renderReflexQuestion(feedbackHtml) {
+        var stage = document.getElementById('reflexStage');
+        if (!stage) return;
+        var item = reflex.deck[reflex.idx % reflex.deck.length];
+        var letters = ['A', 'B', 'C', 'D'];
+        var mult = reflex.streak >= 5 ? 3 : reflex.streak >= 2 ? 2 : 1;
+        stage.innerHTML =
+          (feedbackHtml || '') +
+          '<div class="flex flex-wrap items-center justify-between gap-2 text-sm font-extrabold">' +
+            '<span style="color: var(--page-accent);">' + item.u + ' · Câu #' + (reflex.idx + 1) + '</span>' +
+            '<span style="color: var(--sub-nangcao);">Hệ số Combo: ×' + mult + '</span>' +
+          '</div>' +
+          '<div class="text-base sm:text-lg font-extrabold leading-snug">' + item.q + '</div>' +
+          '<div class="grid sm:grid-cols-2 gap-2.5">' +
+            item.opts.map(function (opt, oi) {
+              return '<button type="button" data-rf-opt="' + oi + '" class="ch-qc-opt"><span class="font-extrabold">' + letters[oi] + '.</span><span>' + opt + '</span></button>';
+            }).join('') +
+          '</div>';
+
+        stage.querySelectorAll('[data-rf-opt]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (!reflex.running) return;
+            var chosen = Number(btn.getAttribute('data-rf-opt'));
+            var ok = chosen === item.ans;
+            playTone(ok);
+            var fb = '';
+            if (ok) {
+              reflex.streak++;
+              reflex.correctCount++;
+              if (reflex.streak > reflex.maxStreak) reflex.maxStreak = reflex.streak;
+              var gainPts = (reflex.streak >= 5 ? 3 : reflex.streak >= 2 ? 2 : 1) * 10;
+              reflex.score += gainPts;
+              fb = '<div class="khtn-lab-readout" style="border-left: 3px solid var(--ok);"><strong>✅ +' + gainPts + 'đ (Combo 🔥' + reflex.streak + ')!</strong> ' + item.exp + '</div>';
+            } else {
+              reflex.streak = 0;
+              reflex.wrongs.push({ item: item, chosen: chosen });
+              fb = '<div class="khtn-lab-readout" style="border-left: 3px solid var(--active-beacon);"><strong>❌ Đáp án đúng: ' + letters[item.ans] + '. ' + item.opts[item.ans] + '</strong> — ' + item.exp + '</div>';
+            }
+            reflex.idx++;
+            if (reflex.idx >= reflex.deck.length) {
+              reflex.deck = shuffle(REFLEX_BANK);
+              reflex.idx = 0;
+            }
+            updateReflexHud();
+            renderReflexQuestion(fb);
+          });
+        });
+      }
+
+      function finishReflex() {
+        reflex.running = false;
+        if (reflex.timerId) { clearInterval(reflex.timerId); reflex.timerId = null; }
+        var best = saveReflexBest(reflex.score);
+        updateReflexHud();
+        updateRankBar();
+        var letters = ['A', 'B', 'C', 'D'];
+        var stage = document.getElementById('reflexStage');
+        var startBtn = document.getElementById('reflexStartBtn');
+        if (startBtn) startBtn.textContent = '🔁 Đấu lại 60s';
+        if (!stage) return;
+
+        var wrongListHtml = reflex.wrongs.length
+          ? '<div class="space-y-2.5 pt-2"><h3 class="text-lg font-extrabold" style="color: var(--active-beacon);">📋 Danh sách đúng ' + reflex.wrongs.length + ' câu vừa sai (Xem để vá ngay):</h3>' +
+            reflex.wrongs.map(function (w, i) {
+              return '<div class="khtn-surface p-3.5 space-y-1 text-base">' +
+                '<div class="font-bold">' + (i + 1) + '. [' + w.item.u + '] ' + w.item.q + '</div>' +
+                '<div style="color: var(--active-beacon);">❌ Con chọn: ' + letters[w.chosen] + '. ' + w.item.opts[w.chosen] + '</div>' +
+                '<div style="color: var(--ok);">✅ Đáp án chuẩn: ' + letters[w.item.ans] + '. ' + w.item.opts[w.item.ans] + ' — ' + w.item.exp + '</div>' +
+              '</div>';
+            }).join('') + '</div>'
+          : '<div class="ch-qc-banner is-ok">🎉 Tuyệt đối không sai câu nào trong suốt 60 giây! Khải phản xạ quá đỉnh!</div>';
+
+        stage.innerHTML =
+          '<div class="space-y-2">' +
+            '<div class="text-xl font-extrabold" style="color: var(--page-accent);">⏱️ Hết giờ! Tổng điểm: ' + reflex.score + 'đ (Kỉ lục: ' + best + 'đ)</div>' +
+            '<p class="text-base">Đúng <strong>' + reflex.correctCount + ' câu</strong> · Sai <strong>' + reflex.wrongs.length + ' câu</strong> · Chuỗi Combo dài nhất: <strong>🔥 ' + reflex.maxStreak + '</strong>.</p>' +
+          '</div>' + wrongListHtml;
+      }
+
+      function startReflex() {
+        if (reflex.timerId) clearInterval(reflex.timerId);
+        reflex.running = true;
+        reflex.time = 60;
+        reflex.score = 0;
+        reflex.streak = 0;
+        reflex.maxStreak = 0;
+        reflex.idx = 0;
+        reflex.correctCount = 0;
+        reflex.wrongs = [];
+        reflex.deck = shuffle(REFLEX_BANK);
+        var startBtn = document.getElementById('reflexStartBtn');
+        if (startBtn) startBtn.textContent = '⏱️ Đang đấu...';
+        updateReflexHud();
+        renderReflexQuestion('');
+        reflex.timerId = setInterval(function () {
+          reflex.time--;
+          updateReflexHud();
+          if (reflex.time <= 0) finishReflex();
+        }, 1000);
+      }
+
+      /* =====================================================================
+       * LỚP 3A: BẢNG NGỮ PHÁP CHE Ô
+       * ===================================================================== */
+      var maskOn = false;
+      function initGrammarTable() {
+        var tbody = document.getElementById('arenaGrammarBody');
+        if (!tbody) return;
+        tbody.innerHTML = GRAMMAR_TABLE.map(function (row) {
+          return '<tr><td class="font-bold">' + row[0] + '</td><td class="khtn-mask-cell" data-amask="1">' + row[1] + '</td><td class="khtn-mask-cell" data-amask="1">' + row[2] + '</td></tr>';
+        }).join('');
+        var tbl = document.getElementById('arenaGrammarTable');
+        var tog = document.getElementById('arenaMaskToggle');
+        var rev = document.getElementById('arenaMaskReveal');
+        if (tog && tbl) {
+          tog.addEventListener('click', function () {
+            maskOn = !maskOn;
+            tbl.classList.toggle('khtn-mask-active', maskOn);
+            tbl.querySelectorAll('[data-amask]').forEach(function (c) { c.classList.remove('is-revealed'); });
+            tog.textContent = maskOn ? '🔓 Tắt Che ô' : '🙈 Bật Che ô';
+            if (rev) rev.classList.toggle('hidden', !maskOn);
+          });
+        }
+        if (rev && tbl) {
+          rev.addEventListener('click', function () {
+            tbl.querySelectorAll('[data-amask]').forEach(function (c) { c.classList.add('is-revealed'); });
+          });
+        }
+        if (tbl) {
+          tbl.querySelectorAll('[data-amask]').forEach(function (c) {
+            c.addEventListener('click', function (ev) {
+              if (ev.target && ev.target.closest && ev.target.closest('[data-en-tts]')) return;
+              if (maskOn) c.classList.toggle('is-revealed');
+            });
+          });
+        }
+      }
+
+      /* =====================================================================
+       * LỚP 3B: FLASHCARD VIẾT LẠI CÂU SONG SONG DANH SÁCH ĐẦY ĐỦ
+       * ===================================================================== */
+      var fcState = { mode: 'card', idx: 0, flipped: false };
+      function renderFlashcards() {
+        var box = document.getElementById('flashcardMount');
+        if (!box) return;
+        var api = window.SubjectProgress;
+        var tasks = (api ? api.getAll().hk1Tasks : {}) || {};
+
+        var btnC = document.getElementById('fcModeCard');
+        var btnL = document.getElementById('fcModeList');
+        if (btnC) btnC.className = (fcState.mode === 'card' ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px]';
+        if (btnL) btnL.className = (fcState.mode === 'list' ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px]';
+
+        if (fcState.mode === 'list') {
+          box.innerHTML = FLASHCARDS.map(function (f, i) {
+            var ok = !!tasks['fc-' + f.id];
+            return (
+              '<article class="khtn-surface p-4 space-y-2" style="border-left: 3.5px solid ' + (ok ? 'var(--ok)' : 'var(--page-accent)') + ';">' +
+                '<div class="flex flex-wrap items-center justify-between gap-2 text-sm font-extrabold">' +
+                  '<span style="color: var(--page-accent);">Mẫu ' + (i + 1) + ' · ' + f.unit + (ok ? ' · ✅ Đã thuộc' : '') + '</span>' +
+                  '<button type="button" data-en-tts="' + f.answer.replace(/"/g, '&quot;') + '" class="en-tts-chip">🔊 Nghe en-US</button>' +
+                '</div>' +
+                '<div class="text-base font-bold">Đề: ' + f.prompt + '</div>' +
+                '<div class="khtn-surface-soft p-3 rounded-xl text-base"><strong>🔑 Công thức:</strong> ' + f.formula + '</div>' +
+                '<div class="khtn-lab-readout"><strong>✅ Đáp án chuẩn:</strong> ' + f.answer + ' <span class="khtn-muted">(' + f.note + ')</span></div>' +
+              '</article>'
+            );
+          }).join('');
+          return;
+        }
+
+        var item = FLASHCARDS[fcState.idx];
+        var done = !!tasks['fc-' + item.id];
+        var doneTotal = FLASHCARDS.filter(function (f) { return !!tasks['fc-' + f.id]; }).length;
+        box.innerHTML =
+          '<article class="khtn-surface p-5 sm:p-6 space-y-4" style="border-top: 3px solid ' + (done ? 'var(--ok)' : 'var(--page-accent)') + ';">' +
+            '<div class="flex flex-wrap items-center justify-between gap-2 text-sm font-extrabold">' +
+              '<span style="color: var(--page-accent);">Thẻ ' + (fcState.idx + 1) + ' / ' + FLASHCARDS.length + ' · ' + item.unit + '</span>' +
+              '<span class="khtn-nums khtn-muted">Đã thuộc: <strong style="color: var(--ok);">' + doneTotal + '/' + FLASHCARDS.length + '</strong></span>' +
+            '</div>' +
+            '<div class="khtn-surface-soft rounded-xl p-5 space-y-2">' +
+              '<div class="text-sm font-bold khtn-muted">Mặt trước — Tự nhẩm câu viết lại trong 5 giây:</div>' +
+              '<div class="text-lg sm:text-xl font-extrabold leading-snug">' + item.prompt + '</div>' +
+            '</div>' +
+            (fcState.flipped
+              ? '<div class="space-y-3">' +
+                  '<div class="khtn-lab-readout"><strong>🔑 Công thức:</strong> ' + item.formula + '</div>' +
+                  '<div class="rounded-xl border border-emerald-300 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/40 p-4 text-base text-emerald-900 dark:text-emerald-100 space-y-2">' +
+                    '<div><strong>✅ Đáp án chuẩn:</strong> ' + item.answer + '</div>' +
+                    '<div class="text-sm"><strong>💡 Lưu ý barem:</strong> ' + item.note + '</div>' +
+                    '<button type="button" data-en-tts="' + item.answer.replace(/"/g, '&quot;') + '" class="en-tts-chip">🔊 Nghe phát âm en-US</button>' +
+                  '</div>' +
+                  '<div class="flex flex-wrap gap-2">' +
+                    '<button type="button" id="fcMarkOk" class="khtn-cta min-h-[44px]">😎 Trúng phóc (Lưu ✓)</button>' +
+                    '<button type="button" id="fcMarkRetry" class="khtn-cta-subtle min-h-[44px]">😅 Luyện lại sau</button>' +
+                  '</div>' +
+                '</div>'
+              : '<button type="button" id="fcFlipBtn" class="khtn-cta min-h-[44px]">🔄 Lật mặt sau xem đáp án</button>'
+            ) +
+            '<div class="flex items-center justify-between pt-3 border-t khtn-divider">' +
+              '<button type="button" id="fcPrev" class="khtn-cta-subtle min-h-[44px]">← Thẻ trước</button>' +
+              '<button type="button" id="fcNext" class="khtn-cta-subtle min-h-[44px]">Thẻ sau →</button>' +
+            '</div>' +
+          '</article>';
+
+        var flip = document.getElementById('fcFlipBtn');
+        if (flip) flip.addEventListener('click', function () { fcState.flipped = true; renderFlashcards(); });
+        var mkOk = document.getElementById('fcMarkOk');
+        if (mkOk) mkOk.addEventListener('click', function () {
+          if (window.SubjectProgress) window.SubjectProgress.markTaskDone('fc-' + item.id, true);
+          fcState.idx = (fcState.idx + 1) % FLASHCARDS.length;
+          fcState.flipped = false;
+          renderFlashcards();
+          updateRankBar();
+        });
+        var mkRe = document.getElementById('fcMarkRetry');
+        if (mkRe) mkRe.addEventListener('click', function () {
+          if (window.SubjectProgress) window.SubjectProgress.markTaskDone('fc-' + item.id, false);
+          fcState.idx = (fcState.idx + 1) % FLASHCARDS.length;
+          fcState.flipped = false;
+          renderFlashcards();
+          updateRankBar();
+        });
+        var prev = document.getElementById('fcPrev');
+        var next = document.getElementById('fcNext');
+        if (prev) prev.addEventListener('click', function () { fcState.idx = (fcState.idx - 1 + FLASHCARDS.length) % FLASHCARDS.length; fcState.flipped = false; renderFlashcards(); });
+        if (next) next.addEventListener('click', function () { fcState.idx = (fcState.idx + 1) % FLASHCARDS.length; fcState.flipped = false; renderFlashcards(); });
+      }
+
+      /* =====================================================================
+       * PHÒNG THI THỬ 20 CÂU (1 CÂU/MÀN HÌNH HOẶC CẢ ĐỀ + LÀM LẠI CÂU SAI)
+       * ===================================================================== */
+      var exam = { mode: 'one', activeList: EXAM_BANK.map(function (_, i) { return i; }), curPos: 0, answers: {}, graded: false };
+
+      function renderExam() {
+        var box = document.getElementById('examMount');
+        if (!box) return;
+        var letters = ['A', 'B', 'C', 'D'];
+        var btnOne = document.getElementById('examModeOne');
+        var btnAll = document.getElementById('examModeAll');
+        if (btnOne) btnOne.className = (exam.mode === 'one' ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px]';
+        if (btnAll) btnAll.className = (exam.mode === 'all' ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px]';
+
+        var answered = exam.activeList.filter(function (i) { return exam.answers[i] !== undefined; }).length;
+        var bannerHtml = '';
+        if (exam.graded) {
+          var rightCount = 0;
+          var wrongList = [];
+          exam.activeList.forEach(function (i) {
+            if (exam.answers[i] === EXAM_BANK[i].ans) rightCount++;
+            else wrongList.push(i);
+          });
+          var totalCorrect20 = 0;
+          EXAM_BANK.forEach(function (q, i) { if (exam.answers[i] === q.ans) totalCorrect20++; });
+          var score10 = Math.round((totalCorrect20 / EXAM_BANK.length) * 100) / 10;
+          bannerHtml =
+            '<div class="khtn-surface p-5 space-y-3" style="border: 2px solid ' + (wrongList.length === 0 ? 'var(--ok)' : 'var(--page-accent)') + ';">' +
+              '<div class="flex flex-wrap items-center justify-between gap-3">' +
+                '<div>' +
+                  '<div class="text-sm font-bold khtn-muted">Kết quả Phòng Thi Thử 20 câu</div>' +
+                  '<div class="text-2xl font-extrabold khtn-nums" style="color: var(--page-accent);">' + score10 + ' / 10 điểm (' + rightCount + '/' + exam.activeList.length + ' câu đúng lượt này)</div>' +
+                '</div>' +
+                '<div class="flex flex-wrap gap-2">' +
+                  (wrongList.length > 0 ? '<button type="button" id="examRetryWrong" class="khtn-cta min-h-[44px]">🔁 Chỉ làm lại ' + wrongList.length + ' câu sai</button>' : '') +
+                  '<button type="button" id="examResetAll" class="khtn-cta-subtle min-h-[44px]">🔄 Làm lại đủ 20 câu</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>';
+        }
+
+        function cardFor(idx, pos) {
+          var q = EXAM_BANK[idx];
+          var chosen = exam.answers[idx];
+          var isOk = exam.graded && chosen === q.ans;
+          var isErr = exam.graded && chosen !== q.ans;
+          return (
+            '<article class="khtn-surface p-5 space-y-3.5" style="border-left: 3.5px solid ' + (isOk ? 'var(--ok)' : isErr ? 'var(--active-beacon)' : 'var(--page-accent)') + ';">' +
+              '<div class="flex items-center justify-between gap-2 text-sm font-extrabold">' +
+                '<span style="color: var(--page-accent);">Câu ' + (pos + 1) + ' / ' + exam.activeList.length + ' · ' + q.tag + '</span>' +
+                (exam.graded ? '<span style="color: ' + (isOk ? 'var(--ok)' : 'var(--active-beacon)') + ';">' + (isOk ? '✅ +0.5đ' : '❌ Chưa đúng') + '</span>' : '') +
+              '</div>' +
+              '<div class="text-base sm:text-lg font-bold leading-snug">' + q.q + '</div>' +
+              '<div class="grid sm:grid-cols-2 gap-2.5">' +
+                q.opts.map(function (opt, oi) {
+                  var cls = 'toan-exam-opt';
+                  if (!exam.graded && chosen === oi) cls += ' is-chosen';
+                  else if (exam.graded) {
+                    if (oi === q.ans) cls += ' is-ok';
+                    else if (chosen === oi) cls += ' is-err';
+                  }
+                  return '<button type="button" ' + (exam.graded ? 'disabled ' : '') + 'data-ex-idx="' + idx + '" data-ex-opt="' + oi + '" class="' + cls + '"><span class="font-extrabold">' + letters[oi] + '.</span><span>' + opt + '</span></button>';
+                }).join('') +
+              '</div>' +
+              (exam.graded ? '<div class="khtn-lab-readout"><strong>💡 Giải thích chuẩn:</strong> ' + q.exp + '</div>' : '') +
+            '</article>'
+          );
+        }
+
+        var bodyHtml = '';
+        if (exam.mode === 'one' && !exam.graded) {
+          var curIdx = exam.activeList[exam.curPos] !== undefined ? exam.activeList[exam.curPos] : exam.activeList[0];
+          bodyHtml =
+            cardFor(curIdx, exam.curPos) +
+            '<div class="flex flex-wrap items-center justify-between gap-2">' +
+              '<button type="button" id="exPrev" class="khtn-cta-subtle min-h-[44px]" ' + (exam.curPos === 0 ? 'disabled' : '') + '>← Câu trước</button>' +
+              '<span class="text-sm font-bold khtn-muted khtn-nums">Đã chọn ' + answered + ' / ' + exam.activeList.length + ' câu</span>' +
+              (exam.curPos < exam.activeList.length - 1
+                ? '<button type="button" id="exNext" class="khtn-cta min-h-[44px]">Câu tiếp →</button>'
+                : '<button type="button" id="exGradeBtn" class="khtn-cta min-h-[44px]">✅ Nộp bài &amp; Chấm điểm</button>') +
+            '</div>';
+        } else {
+          bodyHtml =
+            '<div class="space-y-4">' + exam.activeList.map(function (idx, pos) { return cardFor(idx, pos); }).join('') + '</div>' +
+            (!exam.graded ? '<div class="flex flex-wrap items-center justify-between gap-3 pt-2"><span class="text-base font-bold khtn-nums">Đã chọn: ' + answered + ' / ' + exam.activeList.length + ' câu</span><button type="button" id="exGradeBtn" class="khtn-cta min-h-[44px]">✅ Nộp bài &amp; Chấm thang 10</button></div>' : '');
+        }
+
+        box.innerHTML = bannerHtml + bodyHtml;
+
+        box.querySelectorAll('[data-ex-idx]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (exam.graded) return;
+            exam.answers[Number(btn.getAttribute('data-ex-idx'))] = Number(btn.getAttribute('data-ex-opt'));
+            renderExam();
+          });
+        });
+
+        var pBtn = document.getElementById('exPrev');
+        var nBtn = document.getElementById('exNext');
+        if (pBtn) pBtn.addEventListener('click', function () { if (exam.curPos > 0) { exam.curPos--; renderExam(); } });
+        if (nBtn) nBtn.addEventListener('click', function () { if (exam.curPos < exam.activeList.length - 1) { exam.curPos++; renderExam(); } });
+
+        var gBtn = document.getElementById('exGradeBtn');
+        if (gBtn) gBtn.addEventListener('click', function () {
+          exam.graded = true;
+          var totalRight = 0;
+          EXAM_BANK.forEach(function (q, i) { if (exam.answers[i] === q.ans) totalRight++; });
+          var score10 = Math.round((totalRight / EXAM_BANK.length) * 100) / 10;
+          if (window.SubjectProgress) window.SubjectProgress.saveExamScore('ta6', score10);
+          if (window.SubjectAtlas && window.SubjectAtlas.refresh) window.SubjectAtlas.refresh();
+          updateRankBar();
+          renderExam();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        var rw = document.getElementById('examRetryWrong');
+        if (rw) rw.addEventListener('click', function () {
+          var wrongs = exam.activeList.filter(function (i) { return exam.answers[i] !== EXAM_BANK[i].ans; });
+          if (!wrongs.length) return;
+          exam.activeList = wrongs;
+          wrongs.forEach(function (i) { delete exam.answers[i]; });
+          exam.curPos = 0;
+          exam.graded = false;
+          renderExam();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        var ra = document.getElementById('examResetAll');
+        if (ra) ra.addEventListener('click', function () {
+          exam.activeList = EXAM_BANK.map(function (_, i) { return i; });
+          exam.answers = {};
+          exam.curPos = 0;
+          exam.graded = false;
+          renderExam();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      /* KHỞI TẠO */
+      function initArena() {
+        renderPrinciples();
+        initGrammarTable();
+        renderFlashcards();
+        renderExam();
+        updateRankBar();
+        showPanel(window.location.hash || '#chien-luoc');
+
+        var startBtn = document.getElementById('reflexStartBtn');
+        if (startBtn) startBtn.addEventListener('click', startReflex);
+        var sndBtn = document.getElementById('reflexSoundBtn');
+        if (sndBtn) sndBtn.addEventListener('click', function () {
+          reflex.soundOn = !reflex.soundOn;
+          sndBtn.textContent = reflex.soundOn ? '🔊 Âm thanh: Bật' : '🔇 Âm thanh: Tắt';
+        });
+        var fcC = document.getElementById('fcModeCard');
+        var fcL = document.getElementById('fcModeList');
+        if (fcC) fcC.addEventListener('click', function () { fcState.mode = 'card'; renderFlashcards(); });
+        if (fcL) fcL.addEventListener('click', function () { fcState.mode = 'list'; renderFlashcards(); });
+
+        var exO = document.getElementById('examModeOne');
+        var exA = document.getElementById('examModeAll');
+        if (exO) exO.addEventListener('click', function () { exam.mode = 'one'; renderExam(); });
+        if (exA) exA.addEventListener('click', function () { exam.mode = 'all'; renderExam(); });
+
+        var pickBtn = document.getElementById('arenaQuickPickerBtn');
+        if (pickBtn) pickBtn.addEventListener('click', function () {
+          if (window.SubjectAtlas && window.SubjectAtlas.openLessonPicker) window.SubjectAtlas.openLessonPicker();
+        });
+      }
+
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initArena);
+      else initArena();
+    })();
+  </script>
+</body>
+</html>

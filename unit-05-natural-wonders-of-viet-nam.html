@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 5: Natural Wonders of Viet Nam · Tiếng Anh 6</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-1" class="antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="flex items-center gap-2 font-extrabold text-base"><span>📘</span><span>Unit 5 · Natural Wonders</span></div>
+      <div class="khtn-header-actions">
+        <button type="button" id="themeToggle" class="khtn-icon-btn" aria-pressed="false" title="Đổi giao diện Sáng / Tối"><span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel" class="khtn-btn-text">Tối</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="mainContent" class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-6">
+    <header class="khtn-surface p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3" style="border-left: 4px solid var(--page-accent);">
+      <div class="space-y-1">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">📘 Tập 1 · Unit 5 · SGK Global Success &amp; Nâng cao NSHM Q1</div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">Natural Wonders of Viet Nam</h1>
+        <p class="text-base khtn-muted">Nắm chắc <strong>Nguyên lý</strong> Danh từ C/U, 7 Lượng từ, <em>must / mustn't</em> và kỳ quan thiên nhiên Việt Nam.</p>
+      </div>
+      <div class="flex flex-col sm:items-end gap-1">
+        <span id="chStarStatus" class="text-sm font-extrabold khtn-nums" style="color: var(--page-accent);">Chưa làm Quiz (0/5 ⭐)</span>
+        <span id="u05LabBadge" class="text-sm font-semibold khtn-muted">🧪 Phòng Lab SVG tương tác sẵn sàng</span>
+      </div>
+    </header>
+
+    <section id="panel-ly-thuyet" class="space-y-6">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <section id="panel-lab" class="hidden space-y-5" aria-label="Phòng Lab SVG Unit 5">
+      <div class="khtn-masthead space-y-2">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 PHÒNG LAB SVG TƯƠNG TÁC · C/U &amp; MUST LAB</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Máy Soi Danh Từ C/U &amp; Biển Báo Luật Rừng Quốc Gia</h2>
+        <p class="text-base khtn-muted">Chạm từng thẻ từ hoặc biển báo để thấy ngay <strong>Nguyên lý</strong> phân loại C/U, lượng từ chuẩn và câu luật <em>must / mustn't</em> kèm phát âm chuẩn <em>en-US</em>.</p>
+      </div>
+      <div class="khtn-lab-split">
+        <div class="khtn-surface p-4 space-y-3">
+          <div class="khtn-svg-canvas">
+            <svg id="u05LabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" class="w-full h-auto" role="img" aria-label="Sân khấu mô phỏng phân loại danh từ C/U và biển báo must mustn't"></svg>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <div id="u05LabSentence" class="text-base font-bold leading-snug"></div>
+            <button id="u05LabSpeakBtn" type="button" class="khtn-cta min-h-[44px] shrink-0">🔊 Nghe câu mẫu (en-US)</button>
+          </div>
+        </div>
+        <div class="khtn-surface p-4 space-y-4">
+          <div class="grid grid-cols-2 gap-2" role="group" aria-label="Chọn chế độ Phòng Lab">
+            <button id="u05ModeNoun" type="button" class="khtn-cta min-h-[44px] text-sm">🔍 Máy Soi C/U</button>
+            <button id="u05ModeSign" type="button" class="khtn-cta-subtle min-h-[44px] text-sm">🌲 Biển Báo Must</button>
+          </div>
+          <div id="u05LabControls" class="grid grid-cols-2 gap-2"></div>
+          <div id="u05LabReadout" class="khtn-lab-readout text-base leading-relaxed"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-tu-luan" class="hidden space-y-6">
+      <div id="chEssayMount" class="space-y-6"></div>
+    </section>
+
+    <section id="panel-quiz" class="hidden space-y-6">
+      <div id="chQuizMount" class="space-y-6"></div>
+    </section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u05-data.js"></script>
+  <script src="assets/data/adv/u05-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var NOUN_ITEMS = [
+        { word: 'information', ipa: '/ˌɪnfəˈmeɪʃn/', cat: 'U', quant: 'much · a little · some · any', verb: 'is (luôn số ít)', sent: 'Excuse me. I need some information about Ha Long Bay.', note: 'Danh từ KHÔNG đếm được kinh điển: cấm thêm -s (informations) và cấm dùng an!' },
+        { word: 'luggage', ipa: '/ˈlʌɡɪdʒ/', cat: 'U', quant: 'too much · a little · some', verb: 'is (luôn số ít)', sent: 'Do not take too much luggage on your trip.', note: 'Hành lý nói chung là U (tương tự baggage) — sửa lỗi SGK: luggages → luggage.' },
+        { word: 'backpack', ipa: '/ˈbækpæk/', cat: 'C', quant: 'a · many · a few · two backpacks', verb: 'is (ít) / are (nhiều)', sent: 'All my travel items are in my backpack.', note: 'Đếm từng chiếc được: one backpack, two backpacks → thuộc khay Countable.' },
+        { word: 'cheese cubes', ipa: '/tʃiːz kjuːbz/', cat: 'C', quant: 'How many · a few · some', verb: 'are (số nhiều)', sent: 'How many cheese cubes have you got in the box?', note: 'Bẫy NSHM Q1: cheese là U, nhưng danh từ chính là cubes (viên) đếm được số nhiều!' },
+        { word: 'experience', ipa: '/ɪkˈspɪəriəns/', cat: 'BOTH', quant: 'much (U: kinh nghiệm) · an / many (C: trải nghiệm)', verb: 'is / are theo nghĩa', sent: 'A trip to Fansipan is an unforgettable experience.', note: 'Danh từ Hai mặt (C–U): kinh nghiệm chung là U, còn 1 chuyến đi/trải nghiệm cụ thể là C.' },
+        { word: 'leaf', ipa: '/liːf/ → leaves', cat: 'C', quant: 'a leaf · many leaves · a few leaves', verb: 'is / are', sent: 'All the leaves have fallen from the trees in autumn.', note: 'Đếm được bất quy tắc: đổi -f thành -ves → leaves (cấm viết leafs!).' },
+        { word: 'suncream', ipa: '/ˈsʌnkriːm/', cat: 'U', quant: 'some · much · a little', verb: 'is (luôn số ít)', sent: 'It is sunny today. Put on some suncream!', note: 'Chất kem/lỏng không đếm từng cái được → đi với some, much, a little (0 a suncream).' },
+        { word: 'scissors', ipa: '/ˈsɪzəz/', cat: 'C', quant: 'a pair of scissors · these scissors', verb: 'are (luôn số nhiều)', sent: 'These scissors are very useful for camping.', note: 'Đồ vật gồm 2 lưỡi giống trousers, glasses → luôn ở dạng số nhiều.' }
+      ];
+      var SIGN_ITEMS = [
+        { label: 'No Littering', type: 'mustn\'t', icon: 'trash', sent: 'You mustn\'t litter in the national park.', note: 'Biển cấm đỏ gạch chéo = không được phép xả rác (Don\'t litter ↔ You mustn\'t litter).' },
+        { label: 'Stay on Trail', type: 'must', icon: 'path', sent: 'You must stay on the trail to keep safe.', note: 'Biển xanh bắt buộc = cần thiết phải đi đúng đường mòn để tránh lạc trong rừng.' },
+        { label: 'No Campfire', type: 'mustn\'t', icon: 'fire', sent: 'You mustn\'t start a fire in the forest.', note: 'Cấm tuyệt đối đốt lửa vì nguy cơ cháy rừng (trích đề NSHM Q1 Ex 7).' },
+        { label: 'Wear Suncream', type: 'must', icon: 'sun', sent: 'You must wear suncream at the Mui Ne Sand Dunes.', note: 'Trời nắng gắt ở đồi cát Mũi Né → rất cần bôi kem chống nắng và mang nước.' },
+        { label: 'No Picking Flowers', type: 'mustn\'t', icon: 'flower', sent: 'You mustn\'t pick flowers or break tree branches.', note: 'Đổi câu NSHM: It is wrong of us to pick flowers ↔ We mustn\'t pick flowers.' },
+        { label: 'Follow Your Guide', type: 'must', icon: 'compass', sent: 'You must follow your tour guide and never travel alone.', note: 'Quy tắc leo dãy Himalaya (SGK p.53): luôn đi theo nhóm và nghe theo hướng dẫn viên.' }
+      ];
+      var labState = { mode: 'noun', nounIdx: 0, signIdx: 0 };
+      function escSvg(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+      function renderNounSvg(item) {
+        var isC = item.cat === 'C', isU = item.cat === 'U', isB = item.cat === 'BOTH';
+        var tx = isC ? 105 : (isU ? 280 : 455);
+        var bc = isC ? 'var(--page-accent)' : (isU ? 'var(--active-beacon)' : 'var(--ok)');
+        return '<rect x="8" y="8" width="544" height="294" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>' +
+          '<text x="280" y="34" text-anchor="middle" font-size="14" font-weight="800" fill="var(--muted)">MÁY SOI DANH TỪ C/U — CHỌN KHAY CHUẨN</text>' +
+          '<rect x="165" y="46" width="230" height="58" rx="14" fill="var(--surface-soft)" stroke="' + bc + '" stroke-width="2.5"/>' +
+          '<text x="280" y="72" text-anchor="middle" font-size="20" font-weight="800" fill="var(--ink)">' + escSvg(item.word) + '</text>' +
+          '<text x="280" y="94" text-anchor="middle" font-size="13" fill="var(--muted)">' + escSvg(item.ipa) + '</text>' +
+          '<line x1="280" y1="104" x2="' + tx + '" y2="146" stroke="' + bc + '" stroke-width="3" stroke-dasharray="6 4"/><circle cx="' + tx + '" cy="146" r="5" fill="' + bc + '"/>' +
+          '<rect x="24" y="152" width="162" height="84" rx="12" fill="var(--surface-soft)" stroke="' + (isC ? 'var(--page-accent)' : 'var(--border)') + '" stroke-width="' + (isC ? '3' : '1.5') + '"/>' +
+          '<text x="105" y="178" text-anchor="middle" font-size="14" font-weight="800" fill="var(--page-accent)">COUNTABLE (C)</text>' +
+          '<text x="105" y="199" text-anchor="middle" font-size="12" fill="var(--ink)">many · a few · a/an</text>' +
+          '<text x="105" y="219" text-anchor="middle" font-size="12" fill="var(--muted)">' + (isC ? '✓ KHỚP KHAY NÀY' : 'Đếm từng cái được') + '</text>' +
+          '<rect x="199" y="152" width="162" height="84" rx="12" fill="var(--surface-soft)" stroke="' + (isU ? 'var(--active-beacon)' : 'var(--border)') + '" stroke-width="' + (isU ? '3' : '1.5') + '"/>' +
+          '<text x="280" y="178" text-anchor="middle" font-size="14" font-weight="800" fill="var(--active-beacon)">UNCOUNTABLE (U)</text>' +
+          '<text x="280" y="199" text-anchor="middle" font-size="12" fill="var(--ink)">much · a little · 0 -s</text>' +
+          '<text x="280" y="219" text-anchor="middle" font-size="12" fill="var(--muted)">' + (isU ? '✓ KHỚP KHAY NÀY' : 'Luôn chia V số ít') + '</text>' +
+          '<rect x="374" y="152" width="162" height="84" rx="12" fill="var(--surface-soft)" stroke="' + (isB ? 'var(--ok)' : 'var(--border)') + '" stroke-width="' + (isB ? '3' : '1.5') + '"/>' +
+          '<text x="455" y="178" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ok)">HAI MẶT (C–U)</text>' +
+          '<text x="455" y="199" text-anchor="middle" font-size="12" fill="var(--ink)">Đổi nghĩa theo câu</text>' +
+          '<text x="455" y="219" text-anchor="middle" font-size="12" fill="var(--muted)">' + (isB ? '✓ KHỚP KHAY NÀY' : 'time · paper · hair...') + '</text>' +
+          '<rect x="24" y="248" width="512" height="42" rx="10" fill="var(--surface-soft)" stroke="' + bc + '" stroke-width="1.5"/>' +
+          '<text x="280" y="274" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--ink)">Lượng từ chuẩn: ' + escSvg(item.quant) + ' · Động từ: ' + escSvg(item.verb) + '</text>';
+      }
+
+      function renderSignSvg(sign) {
+        var forbid = sign.type === 'mustn\'t', c = forbid ? 'var(--active-beacon)' : 'var(--ok)', g = '';
+        if (sign.icon === 'trash') g = '<rect x="132" y="128" width="36" height="44" rx="5" fill="none" stroke="var(--ink)" stroke-width="3"/><line x1="125" y1="128" x2="175" y2="128" stroke="var(--ink)" stroke-width="3"/><line x1="143" y1="138" x2="143" y2="162" stroke="var(--ink)" stroke-width="2.5"/><line x1="157" y1="138" x2="157" y2="162" stroke="var(--ink)" stroke-width="2.5"/>';
+        else if (sign.icon === 'path') g = '<path d="M132 176 L144 122 L156 122 L168 176 Z" fill="none" stroke="var(--ink)" stroke-width="3"/><line x1="150" y1="130" x2="150" y2="168" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="6 5"/>';
+        else if (sign.icon === 'fire') g = '<path d="M150 120 C166 138 170 156 150 174 C130 156 134 138 150 120 Z" fill="none" stroke="var(--ink)" stroke-width="3"/><path d="M150 144 C157 152 157 162 150 168 C143 162 143 152 150 144 Z" fill="' + c + '"/>';
+        else if (sign.icon === 'sun') g = '<circle cx="150" cy="148" r="16" fill="none" stroke="var(--ink)" stroke-width="3"/><line x1="150" y1="118" x2="150" y2="126" stroke="var(--ink)" stroke-width="3"/><line x1="150" y1="170" x2="150" y2="178" stroke="var(--ink)" stroke-width="3"/><line x1="120" y1="148" x2="128" y2="148" stroke="var(--ink)" stroke-width="3"/><line x1="172" y1="148" x2="180" y2="148" stroke="var(--ink)" stroke-width="3"/>';
+        else if (sign.icon === 'flower') g = '<circle cx="150" cy="138" r="10" fill="none" stroke="var(--ink)" stroke-width="3"/><circle cx="138" cy="146" r="8" fill="none" stroke="var(--ink)" stroke-width="2.5"/><circle cx="162" cy="146" r="8" fill="none" stroke="var(--ink)" stroke-width="2.5"/><line x1="150" y1="148" x2="150" y2="176" stroke="var(--ink)" stroke-width="3"/>';
+        else g = '<circle cx="150" cy="148" r="24" fill="none" stroke="var(--ink)" stroke-width="3"/><polygon points="150,130 157,148 150,166 143,148" fill="' + c + '"/>';
+        return '<rect x="8" y="8" width="544" height="294" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>' +
+          '<text x="280" y="34" text-anchor="middle" font-size="14" font-weight="800" fill="var(--muted)">BIỂN BÁO CÔNG VIÊN QUỐC GIA — MUST vs MUSTN&#39;T</text>' +
+          '<circle cx="150" cy="150" r="66" fill="var(--surface-soft)" stroke="' + c + '" stroke-width="8"/>' + g +
+          (forbid ? '<line x1="104" y1="104" x2="196" y2="196" stroke="' + c + '" stroke-width="8" stroke-linecap="round"/>' : '') +
+          '<rect x="245" y="76" width="286" height="152" rx="14" fill="var(--surface-soft)" stroke="' + c + '" stroke-width="2"/>' +
+          '<text x="388" y="108" text-anchor="middle" font-size="16" font-weight="800" fill="' + c + '">' + (forbid ? '🚫 CẤM ĐOÁN · MUSTN&#39;T + V-inf' : '✅ BẮT BUỘC · MUST + V-inf') + '</text>' +
+          '<text x="388" y="142" text-anchor="middle" font-size="18" font-weight="800" fill="var(--ink)">' + escSvg(sign.label) + '</text>' +
+          '<text x="388" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--page-accent)">Động từ sau ' + escSvg(sign.type) + ' LUÔN nguyên thể!</text>' +
+          '<text x="388" y="204" text-anchor="middle" font-size="12.5" fill="var(--muted)">' + (forbid ? 'Đổi câu: Don&#39;t + V ↔ mustn&#39;t + V' : 'Đổi câu: It is necessary to V ↔ must + V') + '</text>' +
+          '<rect x="24" y="248" width="512" height="42" rx="10" fill="var(--surface-soft)" stroke="' + c + '" stroke-width="1.5"/>' +
+          '<text x="280" y="274" text-anchor="middle" font-size="14" font-weight="800" fill="var(--ink)">' + escSvg(sign.sent) + '</text>';
+      }
+
+      function renderLab() {
+        var svg = document.getElementById('u05LabSvg'), ctrl = document.getElementById('u05LabControls');
+        var readout = document.getElementById('u05LabReadout'), sentEl = document.getElementById('u05LabSentence');
+        var bNoun = document.getElementById('u05ModeNoun'), bSign = document.getElementById('u05ModeSign');
+        if (!svg || !ctrl) return;
+        bNoun.className = (labState.mode === 'noun' ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px] text-sm';
+        bSign.className = (labState.mode === 'sign' ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px] text-sm';
+        if (labState.mode === 'noun') {
+          var item = NOUN_ITEMS[labState.nounIdx];
+          svg.innerHTML = renderNounSvg(item);
+          sentEl.innerHTML = '🗣️ <em>' + item.sent + '</em>';
+          readout.innerHTML = '<strong>🔑 Nguyên lý phân loại (' + item.word + '):</strong> ' + item.note + '<br/><strong>Lượng từ chuẩn:</strong> ' + item.quant + '.';
+          ctrl.innerHTML = NOUN_ITEMS.map(function (it, idx) {
+            return '<button type="button" data-noun-idx="' + idx + '" class="' + (idx === labState.nounIdx ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px] text-sm font-bold">' + it.word + '</button>';
+          }).join('');
+          ctrl.querySelectorAll('[data-noun-idx]').forEach(function (btn) {
+            btn.addEventListener('click', function () { labState.nounIdx = parseInt(btn.getAttribute('data-noun-idx'), 10); renderLab(); });
+          });
+        } else {
+          var sign = SIGN_ITEMS[labState.signIdx];
+          svg.innerHTML = renderSignSvg(sign);
+          sentEl.innerHTML = '🗣️ <em>' + sign.sent + '</em>';
+          readout.innerHTML = '<strong>🔑 Nguyên lý Luật rừng (' + sign.type + '):</strong> ' + sign.note;
+          ctrl.innerHTML = SIGN_ITEMS.map(function (sg, idx) {
+            return '<button type="button" data-sign-idx="' + idx + '" class="' + (idx === labState.signIdx ? 'khtn-cta' : 'khtn-cta-subtle') + ' min-h-[44px] text-sm font-bold">' + sg.label + '</button>';
+          }).join('');
+          ctrl.querySelectorAll('[data-sign-idx]').forEach(function (btn) {
+            btn.addEventListener('click', function () { labState.signIdx = parseInt(btn.getAttribute('data-sign-idx'), 10); renderLab(); });
+          });
+        }
+      }
+
+      function initU05Lab() {
+        var bNoun = document.getElementById('u05ModeNoun'), bSign = document.getElementById('u05ModeSign'), speakBtn = document.getElementById('u05LabSpeakBtn');
+        if (bNoun) bNoun.addEventListener('click', function () { labState.mode = 'noun'; renderLab(); });
+        if (bSign) bSign.addEventListener('click', function () { labState.mode = 'sign'; renderLab(); });
+        if (speakBtn) speakBtn.addEventListener('click', function () {
+          var text = labState.mode === 'noun' ? NOUN_ITEMS[labState.nounIdx].sent : SIGN_ITEMS[labState.signIdx].sent;
+          if (window.startTTS) window.startTTS('u05-lab-en', '🇬🇧 Unit 5 Lab', text, 'en-US');
+          if (window.SubjectProgress && window.SubjectProgress.markTaskDone) window.SubjectProgress.markTaskDone('u05-lab-used', true);
+        });
+        renderLab();
+      }
+
+      if (window.SubjectProgress && window.SubjectProgress.getLessonStars) {
+        var rec = window.SubjectProgress.getLessonStars('u05'), badge = document.getElementById('u05LabBadge');
+        if (badge && rec && rec.stars > 0) badge.textContent = '🏅 Đã ghi nhận ' + rec.stars + '/5 ⭐ trong bộ nhớ bền vững';
+      }
+
+      window.ChapterEngine.init({
+        id: 'u05',
+        code: 'Unit 5',
+        title: 'Natural Wonders of Viet Nam',
+        principleTitle: 'Soi Đếm được / Không đếm được trước khi ghép lượng từ — Must (bắt buộc) vs Mustn\'t (cấm đoán)',
+        principle: 'Trước khi chọn lượng từ hay chia động từ <em>is / are</em>, hãy hỏi đúng 1 câu: <strong>Danh từ này có đếm từng cái được không?</strong> Còn <strong>must + V-inf</strong> là bắt buộc phải làm, <strong>mustn\'t + V-inf</strong> là lệnh cấm tuyệt đối.',
+        ttsSummary: 'Unit 5: Natural Wonders of Viet Nam. Nguyên lý gốc: luôn kiểm tra danh từ đếm được hay không đếm được trước khi chọn many, much, a few, a little và chia động từ số ít hay số nhiều. Dùng must cộng động từ nguyên thể cho điều bắt buộc, và mustn\'t cho lệnh cấm.',
+        bridge: {
+          prev: { label: 'Unit 4 · My Neighbourhood', href: 'unit-04-my-neighbourhood.html' },
+          next: { label: 'Unit 6 · Our Tet Holiday', href: 'unit-06-our-tet-holiday.html' },
+          why: 'Từ khu phố quen thuộc (Unit 4), Khải khám phá kỳ quan thiên nhiên Việt Nam, nắm vững Danh từ C/U & must/mustn\'t để nối thẳng sang should/shouldn\'t và some/any ở Unit 6.'
+        },
+        lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u05) || [],
+        formulaHeading: '🙈 Bảng Quy tắc Vàng Unit 5 — Bật Che ô tự kiểm tra',
+        formulaCols: ['Hạng mục', 'Quy tắc & Công thức chuẩn', 'Ví dụ & Bẫy NSHM cần nhớ'],
+        formulaTable: [
+          ['Danh từ đếm được (C)', 'Có a/an, số nhiều (-s/-es/-ves); dùng <strong>many, a few, How many</strong>', '<em>a rock → rocks, leaf → leaves, How many cheese cubes</em>'],
+          ['Danh từ không đếm được (U)', '0 a/an, 0 thêm -s, <strong>luôn chia V số ít (is)</strong>; dùng <strong>much, a little</strong>', '<em>information, luggage, knowledge, traffic, mathematics, sand</em>'],
+          ['Lượng từ chung (C-pl & U)', '<strong>some</strong> (+, lời mời) · <strong>any</strong> (−, ?) · <strong>a lot of / lots of</strong>', '<em>some furniture / isn\'t any milk / a lot of islands</em>'],
+          ['Modal verb: must / mustn\'t', '<strong>S + must / mustn\'t + V-inf</strong> (không đổi ngôi, không to)', '<em>must be on time</em> (bắt buộc) ≠ <em>mustn\'t litter</em> (cấm đoán)'],
+          ['Hẹn gặp & Biến đổi NSHM', '<em>Let\'s + V / How about + giờ</em> · <em>Not many ↔ Only a few</em>', '<em>How high is X? ↔ What is the height of X?</em> · <em>because of + NP</em>']
+        ],
+        traps: [
+          { title: 'Bẫy #1: Thêm -s vào luggage / information / knowledge & chia "are" với mathematics', wrong: '<em>too much luggages · many mathematics are · an information</em>.', right: 'Cả bốn đều là <strong>Uncountable</strong> → <strong>too much luggage · too much mathematics is · some information</strong>.' },
+          { title: 'Bẫy #2: Nhìn chữ cái bỏ quên âm thật (nature, listen, education, a one-hour tour)', wrong: 'Đọc <em>nature, listen</em> là /t/, đọc <em>education</em> là /d/, hoặc viết <em>an one-hour tour</em>.', right: '<strong>nature / question</strong> (/tʃ/), <strong>listen</strong> (câm <em>t</em>), <strong>education</strong> (/dʒ/), <strong>sure/sugar</strong> (/ʃ/) và <strong>a one-hour tour</strong> (âm /w/).' },
+          { title: 'Bẫy #3: Nhầm mustn\'t với "không cần" & bỏ quên chữ "forget"', wrong: '<em>You must forget your compass</em> · <em>Nga must is home by 10 p.m.</em>', right: '<strong>mustn\'t = cấm tuyệt đối</strong> (<em>You mustn\'t forget your compass</em>); sau <em>must/mustn\'t</em> luôn là <strong>V-inf</strong> (<em>must be</em>).' }
+        ],
+        essays: [
+          {
+            id: 'u05-es-1', badge: 'Chuẩn SGK · Writing ~50 words (p.55)', level: 'basic',
+            title: 'Viết đoạn văn khoảng 50–60 từ giới thiệu một kỳ quan thiên nhiên Việt Nam (VD: Mui Ne) theo sơ đồ 5 nhánh SGK.',
+            hint: 'Bám đủ 5 vòng tròn: ① Tên địa danh → ② Ở tỉnh nào → ③ Đi bằng gì → ④ Đặc điểm nổi bật → ⑤ Hoạt động & lời nhắc must/mustn\'t.',
+            steps: [
+              '<strong>Bước 1 (Tên &amp; Vị trí):</strong> <em>I am writing about Mui Ne. It is in Binh Thuan Province, in the south-central coast of Viet Nam.</em>',
+              '<strong>Bước 2 (Cách đi &amp; Đặc điểm):</strong> <em>You can go there by bus or car. Mui Ne is famous for its amazing sand dunes with white, yellow, and red sand, which looks like a desert.</em>',
+              '<strong>Bước 3 (Hoạt động &amp; Quy tắc):</strong> <em>Visitors can ride a bike down the slopes, fly kites, and have a picnic by the beach. Remember that you must wear suncream and you mustn\'t litter there!</em>'
+            ]
+          },
+          {
+            id: 'u05-es-2', badge: 'Nâng cao NSHM Q1 · Rewrite 4 câu vàng', level: 'adv',
+            title: 'Viết lại 4 câu chuẩn đề NSHM Q1: (1) <em>It is wrong of us to pick up flowers.</em> → We... (2) <em>Not many tourists visit this cave in winter.</em> → Only... (3) <em>How high is Mount Fansipan?</em> → What... (4) <em>Visitors love Phu Quoc because it has white beaches.</em> → Visitors love Phu Quoc because of...',
+            hint: 'Dùng đúng 4 công thức Chiêu 3: <em>It is wrong ↔ mustn\'t</em> · <em>Not many ↔ Only a few</em> · <em>How high ↔ What is the height of</em> · <em>because ↔ because of + NP</em>.',
+            steps: [
+              '<strong>Câu 1:</strong> <strong>We mustn\'t pick up flowers.</strong> (<em>It is wrong of sb to V</em> = cấm làm gì → <em>mustn\'t + V-inf</em>).',
+              '<strong>Câu 2:</strong> <strong>Only a few tourists visit this cave in winter.</strong> (<em>tourists</em> đếm được số nhiều → <em>Only a few</em>).',
+              '<strong>Câu 3:</strong> <strong>What is the height of Mount Fansipan?</strong> (đổi tính từ <em>high</em> sang danh từ <em>height</em>).',
+              '<strong>Câu 4:</strong> <strong>Visitors love Phu Quoc because of its white beaches.</strong> (mệnh đề → cụm danh từ <em>its white beaches</em>).'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Phonetics bẫy NSHM', q: 'Chọn từ có phần gạch chân phát âm KHÁC với ba từ còn lại:', opts: ['boa<u>t</u>', 'deser<u>t</u>', 'ques<u>t</u>ion', 'moun<u>t</u>ain'], ans: 2, exp: 'Trong <strong>question</strong> /ˈkwestʃən/, chữ <u>t</u> đọc là <strong>/tʃ/</strong> (giống <em>nature</em>); ba từ còn lại đọc <strong>/t/</strong>.' },
+          { tag: 'Danh từ U & Bất quy tắc', q: 'Chọn câu ĐÚNG ngữ pháp hoàn toàn:', opts: ['There are too much traffic on the bridge today.', 'I think too much mathematics is taught in schools.', 'All the leafs have fallen onto the forest trail.', 'Can you give me an information about Phu Quoc?'], ans: 1, exp: '<strong>mathematics</strong> là danh từ không đếm được → đi với <em>too much</em> và động từ số ít <strong>is</strong>! (A sai <em>are → is</em>; C sai <em>leafs → leaves</em>; D sai <em>an → some</em>).' },
+          { tag: 'Cụm đo lường & Lượng từ', q: '___ cheese cubes did you pack for our picnic, and is there ___ water left?', opts: ['How much / some', 'How many / any', 'How many / many', 'How much / any'], ans: 1, exp: '<strong>cheese cubes</strong> (viên phô mai) đếm được số nhiều → <strong>How many</strong>; <em>water</em> trong câu hỏi nghi vấn → <strong>any</strong>.' },
+          { tag: 'Must / Mustn\'t & a one-hour', q: 'The guide takes tourists on ___ one-hour cave tour. Visitors ___ touch the stalactites inside.', opts: ['an / must', 'a / mustn\'t', 'an / mustn\'t', 'a / must'], ans: 1, exp: '<strong>one-hour</strong> phát âm bắt đầu bằng phụ âm <strong>/w/</strong> → dùng <strong>a</strong>; du khách <strong>không được phép</strong> chạm vào nhũ đá → <strong>mustn\'t</strong>.' },
+          { tag: 'Biến đổi câu NSHM 9–10đ', q: 'Câu nào đồng nghĩa chính xác với: <em>"How high is Mount Everest?"</em> và <em>"Not many people can climb it."</em>', opts: ['What is the high of Mount Everest? / Only a little people can climb it.', 'What is the height of Mount Everest? / Only a few people can climb it.', 'How height is Mount Everest? / Only much people can climb it.', 'What is the tall of Mount Everest? / Only a few person can climb it.'], ans: 1, exp: 'Công thức chuẩn NSHM: <em>How high is X? ↔ <strong>What is the height of X?</strong></em> và <em>Not many + N(pl) ↔ <strong>Only a few + N(pl)</strong></em>.' }
+        ],
+        onLabInit: initU05Lab,
+        onLabShow: renderLab
+      });
+    })();
+  </script>
+</body>
+</html>

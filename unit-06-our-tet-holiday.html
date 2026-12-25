@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 6: Our Tet Holiday · Tiếng Anh 6 (Lớp 6A03)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-1" class="khtn-page antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="khtn-legacy-header-left flex items-center gap-2 min-w-0">
+        <a href="index.html" class="khtn-cta-subtle min-h-[40px]">← Bản đồ Tiếng Anh 6</a>
+      </div>
+      <div class="flex items-center gap-2 ml-auto shrink-0">
+        <span id="chStarStatus" class="khtn-star-pill" aria-live="polite">⭐ 0 / 5 sao</span>
+        <button id="shareBtn" type="button" onclick="copyShareLink('shareBtn')" class="khtn-cta-subtle min-h-[40px] text-sm">🔗 Chia sẻ</button>
+        <button id="themeToggle" type="button" class="khtn-cta-subtle min-h-[40px] text-sm" aria-pressed="false">
+          <span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <!-- CHẶNG 1: LÝ THUYẾT & ÔN NHANH 5 PHÚT -->
+    <section id="panel-ly-thuyet" class="space-y-6">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <!-- CHẶNG 2: LAB TƯƠNG TÁC SVG (SPLIT-WORKBENCH) -->
+    <section id="panel-lab" class="hidden space-y-5">
+      <div class="khtn-masthead space-y-2">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 Phòng Lab Tương Tác SVG · Unit 6 · Our Tet Holiday</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Trạm Lời Khuyên Tết &amp; Bộ Lọc Some / Any</h2>
+        <p class="text-base khtn-muted">Chọn tình huống ngày Tết để đèn lồng SVG bật xanh <strong>should</strong> hoặc đỏ <strong>shouldn't</strong>, rồi chuyển 4 ngữ cảnh <strong>some / any</strong> để thấy ngay <strong>Nguyên lý</strong> hoạt động và nghe câu mẫu chuẩn Mỹ!</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-lab-stage">
+          <svg id="tetLabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" role="img" aria-label="Sân khấu đèn lồng should shouldn't và bộ lọc some any" class="w-full h-auto">
+            <rect x="6" y="6" width="548" height="338" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <rect x="20" y="18" width="520" height="162" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="36" y="42" font-size="13" font-weight="800" fill="var(--muted)">PHẦN 1 · ĐÈN LỒNG LỜI KHUYÊN TẾT (SHOULD / SHOULDN'T)</text>
+            <line x1="94" y1="48" x2="94" y2="66" stroke="var(--ink)" stroke-width="2.5"/>
+            <rect x="78" y="64" width="32" height="9" rx="3" fill="var(--ink)"/>
+            <ellipse id="labLanternHalo" cx="94" cy="108" rx="46" ry="42" fill="var(--ok)" opacity="0.16"/>
+            <ellipse id="labLanternBody" cx="94" cy="108" rx="36" ry="34" fill="var(--ok)" stroke="var(--ink)" stroke-width="2"/>
+            <ellipse cx="94" cy="108" rx="18" ry="33" fill="none" stroke="var(--surface)" stroke-width="1.4" opacity="0.65"/>
+            <rect x="80" y="140" width="28" height="8" rx="3" fill="var(--ink)"/>
+            <line x1="88" y1="148" x2="86" y2="168" stroke="var(--active-beacon)" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="94" y1="148" x2="94" y2="171" stroke="var(--active-beacon)" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="100" y1="148" x2="102" y2="168" stroke="var(--active-beacon)" stroke-width="2.5" stroke-linecap="round"/>
+            <text id="labLanternMark" x="94" y="116" text-anchor="middle" font-size="24" font-weight="800" fill="#FFFFFF">✓</text>
+            <rect id="labAdviceBadge" x="158" y="56" width="142" height="30" rx="15" fill="var(--ok)"/>
+            <text id="labAdviceBadgeTxt" x="229" y="76" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">SHOULD + V-inf</text>
+            <text id="labAdviceLabel" x="314" y="76" font-size="14" font-weight="700" fill="var(--muted)">Việc nên làm dịp Tết</text>
+            <rect x="158" y="96" width="366" height="68" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <text id="labAdviceEn" x="174" y="125" font-size="16" font-weight="800" fill="var(--ink)">We should clean the house before Tet.</text>
+            <text id="labAdviceVi" x="174" y="149" font-size="13.5" font-weight="600" fill="var(--muted)">Chúng mình nên dọn dẹp nhà cửa trước Tết.</text>
+            <rect x="20" y="192" width="520" height="138" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="36" y="216" font-size="13" font-weight="800" fill="var(--muted)">PHẦN 2 · BỘ LỌC LƯỢNG TỪ (SOME / ANY) THEO 4 NGỮ CẢNH</text>
+            <rect id="labQuantPill" x="36" y="230" width="94" height="44" rx="12" fill="var(--page-accent)"/>
+            <text id="labQuantWord" x="83" y="259" text-anchor="middle" font-size="20" font-weight="800" fill="#FFFFFF">SOME</text>
+            <rect x="144" y="230" width="380" height="84" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <text id="labQuantTag" x="160" y="253" font-size="13" font-weight="800" fill="var(--page-accent)">(+) Câu khẳng định thông thường</text>
+            <text id="labQuantEn" x="160" y="279" font-size="15.5" font-weight="800" fill="var(--ink)">My mother bought some peach flowers.</text>
+            <text id="labQuantVi" x="160" y="302" font-size="13" font-weight="600" fill="var(--muted)">Mẹ mình đã mua vài cành hoa đào.</text>
+          </svg>
+          <div class="flex flex-wrap justify-center gap-2.5 w-full pt-1">
+            <button id="labSpeakAdvice" type="button" class="khtn-cta min-h-[44px] text-sm">🔊 Nghe câu Should (en-US)</button>
+            <button id="labSpeakQuant" type="button" class="khtn-cta-subtle min-h-[44px] text-sm">🔊 Nghe câu Some / Any (en-US)</button>
+          </div>
+        </div>
+
+        <div class="khtn-lab-controls">
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🏮 Bước 1 · Chọn tình huống ngày Tết</div>
+            <div id="labAdviceBtns" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button type="button" data-adv-key="clean" class="khtn-cta min-h-[44px] text-sm">🧹 clean the house</button>
+              <button type="button" data-adv-key="break" class="khtn-cta-subtle min-h-[44px] text-sm">💥 break things</button>
+              <button type="button" data-adv-key="visit" class="khtn-cta-subtle min-h-[44px] text-sm">👵 visit grandparents</button>
+              <button type="button" data-adv-key="lucky" class="khtn-cta-subtle min-h-[44px] text-sm">🧧 ask for lucky money</button>
+              <button type="button" data-adv-key="wish" class="khtn-cta-subtle min-h-[44px] text-sm sm:col-span-2">🌠 make a wish</button>
+            </div>
+          </div>
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🎛️ Bước 2 · Chọn 4 ngữ cảnh Some / Any</div>
+            <div id="labQuantBtns" class="grid grid-cols-2 gap-2">
+              <button type="button" data-q-key="pos" class="khtn-cta min-h-[44px] text-sm">(+) Khẳng định</button>
+              <button type="button" data-q-key="neg" class="khtn-cta-subtle min-h-[44px] text-sm">(−) Phủ định</button>
+              <button type="button" data-q-key="ask" class="khtn-cta-subtle min-h-[44px] text-sm">(?) Câu hỏi thường</button>
+              <button type="button" data-q-key="offer" class="khtn-cta-subtle min-h-[44px] text-sm">★ Mời Would you like...</button>
+            </div>
+          </div>
+          <div id="tetLabReadout" class="khtn-lab-readout text-base" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 3: BẪY, TỰ LUẬN & NÂNG CAO NSHM -->
+    <section id="panel-tu-luan" class="hidden space-y-6"><div id="chEssayMount" class="space-y-6"></div></section>
+    <!-- CHẶNG 4: THỬ THÁCH 5 SAO -->
+    <section id="panel-quiz" class="hidden space-y-6"><div id="chQuizMount" class="space-y-6"></div></section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u06-data.js"></script>
+  <script src="assets/data/adv/u06-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var ADVICE_DATA = {
+        clean: { good: true, badge: 'SHOULD + V-inf', tag: 'Việc nên làm dịp Tết', en: 'We should clean the house before Tet.', vi: 'Chúng mình nên dọn dẹp nhà cửa trước Tết.', note: 'Đèn lồng bật XANH: dọn nhà là việc tốt nên dùng <strong>should + clean</strong> (nguyên mẫu, không to).' },
+        break: { good: false, badge: 'SHOULDN\'T + V-inf', tag: 'Kiêng kỵ ngày Tết', en: 'We shouldn\'t break things at Tet.', vi: 'Chúng mình không nên làm vỡ đồ vào dịp Tết.', note: 'Đèn lồng bật ĐỎ: làm vỡ bát đĩa bị kiêng kỵ vì sợ xui xẻo → dùng <strong>shouldn\'t + break</strong>.' },
+        visit: { good: true, badge: 'SHOULD + V-inf', tag: 'Phong tục hiếu thảo', en: 'Children should visit their grandparents.', vi: 'Trẻ em nên đi thăm ông bà ngày Tết.', note: 'Đèn lồng bật XANH: thăm hỏi chúc Tết ông bà là việc nên làm → <strong>should + visit</strong>.' },
+        lucky: { good: false, badge: 'SHOULDN\'T + V-inf', tag: 'Phép lịch sự ngày Tết', en: 'Children shouldn\'t ask for lucky money.', vi: 'Trẻ em không nên đòi tiền lì xì.', note: 'Đèn lồng bật ĐỎ: đòi lì xì là kém lịch sự → khuyên nhẹ nhàng bằng <strong>shouldn\'t + ask for</strong>.' },
+        wish:  { good: true, badge: 'SHOULD + V-inf', tag: 'Điều đẹp đầu năm', en: 'We should make a wish at Tet.', vi: 'Chúng mình nên ước một điều ước dịp Tết.', note: 'Đèn lồng bật XANH: nhớ cụm cố định <strong>make a wish</strong> (không dùng do) sau <strong>should</strong>.' }
+      };
+      var QUANT_DATA = {
+        pos:   { word: 'SOME', color: 'var(--page-accent)', tag: '(+) Câu khẳng định thông thường', en: 'My mother bought some peach flowers.', vi: 'Mẹ mình đã mua vài cành hoa đào.', note: '<strong>Nguyên lý Some:</strong> câu khẳng định đi trước danh từ số nhiều (<em>peach flowers</em>) hoặc không đếm được (<em>milk</em>) dùng <strong>some</strong>.' },
+        neg:   { word: 'ANY', color: 'var(--active-beacon)', tag: '(−) Câu phủ định có not', en: 'I didn\'t use any paint for this card.', vi: 'Mình không dùng chút màu vẽ nào cho tấm thiệp này.', note: '<strong>Nguyên lý Any:</strong> thấy phủ định (<em>didn\'t / don\'t / isn\'t / can\'t</em>) lập tức chuyển sang <strong>any</strong>.' },
+        ask:   { word: 'ANY', color: 'var(--active-beacon)', tag: '(?) Câu hỏi lấy thông tin', en: 'Do you have any sugar for the cake?', vi: 'Cậu có chút đường nào để làm bánh không?', note: '<strong>Nguyên lý Any:</strong> câu hỏi thông thường để hỏi xem có hay không luôn dùng <strong>any</strong>.' },
+        offer: { word: 'SOME', color: 'var(--ok)', tag: '★ Ngoại lệ vàng: Lời mời lịch sự', en: 'Would you like some green tea?', vi: 'Bạn có muốn dùng một chút trà xanh không?', note: '<strong>Ngoại lệ vàng hay ra thi:</strong> dù cuối câu có dấu hỏi (?) nhưng <strong>Would you like...?</strong> là lời mời lịch sự → bắt buộc dùng <strong>some</strong>!' }
+      };
+      var curAdv = 'clean', curQuant = 'pos';
+
+      function updateTetLab() {
+        var a = ADVICE_DATA[curAdv], q = QUANT_DATA[curQuant], advColor = a.good ? 'var(--ok)' : 'var(--active-beacon)';
+        document.getElementById('labLanternHalo').setAttribute('fill', advColor);
+        document.getElementById('labLanternBody').setAttribute('fill', advColor);
+        document.getElementById('labLanternMark').textContent = a.good ? '✓' : '✕';
+        document.getElementById('labAdviceBadge').setAttribute('fill', advColor);
+        document.getElementById('labAdviceBadgeTxt').textContent = a.badge;
+        document.getElementById('labAdviceLabel').textContent = a.tag;
+        document.getElementById('labAdviceEn').textContent = a.en;
+        document.getElementById('labAdviceVi').textContent = a.vi;
+        document.getElementById('labQuantPill').setAttribute('fill', q.color);
+        document.getElementById('labQuantWord').textContent = q.word;
+        document.getElementById('labQuantTag').setAttribute('fill', q.color);
+        document.getElementById('labQuantTag').textContent = q.tag;
+        document.getElementById('labQuantEn').textContent = q.en;
+        document.getElementById('labQuantVi').textContent = q.vi;
+        document.querySelectorAll('[data-adv-key]').forEach(function (b) { var on = b.getAttribute('data-adv-key') === curAdv; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.querySelectorAll('[data-q-key]').forEach(function (b) { var on = b.getAttribute('data-q-key') === curQuant; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.getElementById('tetLabReadout').innerHTML = '<p class="text-base"><strong>🏮 Lời khuyên:</strong> ' + a.note + '</p><p class="text-base mt-2"><strong>🎛️ Lượng từ:</strong> ' + q.note + '</p>';
+      }
+
+      function initTetLab() {
+        document.querySelectorAll('[data-adv-key]').forEach(function (b) { b.addEventListener('click', function () { curAdv = b.getAttribute('data-adv-key'); updateTetLab(); }); });
+        document.querySelectorAll('[data-q-key]').forEach(function (b) { b.addEventListener('click', function () { curQuant = b.getAttribute('data-q-key'); updateTetLab(); }); });
+        document.getElementById('labSpeakAdvice').addEventListener('click', function () { if (window.startTTS) window.startTTS('u06-lab-adv-' + curAdv, 'Tet Advice', ADVICE_DATA[curAdv].en, 'en-US'); });
+        document.getElementById('labSpeakQuant').addEventListener('click', function () { if (window.startTTS) window.startTTS('u06-lab-q-' + curQuant, 'Some / Any', QUANT_DATA[curQuant].en, 'en-US'); });
+        updateTetLab();
+        if (window.SubjectProgress && window.SubjectProgress.markNodeVisited) window.SubjectProgress.markNodeVisited('u06-lt');
+      }
+
+      ChapterEngine.init({
+        id: 'u06',
+        code: 'Unit 6',
+        title: 'Our Tet Holiday',
+        principleTitle: 'Lời khuyên mềm Should / Shouldn\'t & Cặp lượng từ Some / Any',
+        principle: '<strong>Nguyên lý gốc:</strong> <strong>Should / shouldn\'t + V nguyên thể</strong> dùng để khuyên nên hay không nên làm (khác với luật cấm <em>mustn\'t</em> ở Unit 5); <strong>some</strong> dùng trong câu khẳng định &amp; lời mời lịch sự (<em>Would you like some...?</em>), còn <strong>any</strong> dùng trong câu phủ định, câu hỏi và nghĩa “bất kỳ”.',
+        ttsSummary: 'Unit 6: Our Tet Holiday. Nguyên lý gốc: dùng should hoặc shouldn\'t cộng động từ nguyên thể để khuyên nhủ dịp Tết; dùng some trong câu khẳng định và lời mời lịch sự Would you like some, dùng any trong câu phủ định, câu hỏi thông thường và câu khẳng định mang nghĩa bất kỳ.',
+        bridge: {
+          prev: { label: 'Unit 5 · Natural Wonders', href: 'unit-05-natural-wonders-of-viet-nam.html' },
+          next: { label: 'Unit 7 · Television', href: 'unit-07-television.html' },
+          why: 'Chuyển từ luật cấm bắt buộc must/mustn\'t & danh từ C/U (Unit 5) sang lời khuyên should/shouldn\'t và some/any — khép lại trọn vẹn Tập 1!'
+        },
+        lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u06) || [],
+        formulaHeading: '🙈 Bảng Quy Tắc Vàng Unit 6 — Chế độ Che ô tự kiểm tra',
+        formulaCols: ['Hạng mục', 'Công thức / Quy tắc chuẩn', 'Bẫy & Ngoại lệ cần nhớ'],
+        formulaTable: [
+          ['Lời khuyên (Advice)', 'S + should / shouldn\'t + V-inf', 'Không thêm -s, không thêm to (It\'s a good idea ↔ should)'],
+          ['Some (vài / một ít)', 'Câu khẳng định (+) + N(pl) / N(U)', 'Ngoại lệ: dùng trong lời mời Would you like some...?'],
+          ['Any (tí nào / bất kỳ)', 'Câu phủ định (−) & Câu hỏi (?)', 'Ngoại lệ: câu khẳng định nghĩa “bất kỳ” (Any day is fun)'],
+          ['Giới từ dịp Tết', 'at Tet · on New Year\'s Eve/Day · in Feb/spring', 'Cứ thấy chữ Day/Eve dùng on; trên bàn thờ: on the altar'],
+          ['Email & Tính từ bẫy', 'should ..., too  |  shouldn\'t ..., either', 'Tính từ sau đại từ bất định: something red; By luck (không luckily)']
+        ],
+        traps: [
+          { title: 'Bẫy phát âm mặt chữ sugar / special / chorus', wrong: 'Đọc <em>sugar, special</em> thành /s/ và đọc <em>chorus</em> thành /tʃ/.', right: '<strong>sugar, sure, special → /ʃ/</strong>; <strong>chorus → /k/</strong>; trọng âm 2 ở <strong>pa\'goda</strong>.' },
+          { title: 'Nhầm giới từ at Tet với on New Year\'s Eve', wrong: 'Viết <em>at New Year\'s Eve</em> hoặc <em>in New Year\'s Day</em>.', right: 'Không có Day/Eve dùng <strong>at Tet</strong>; có Day/Eve luôn dùng <strong>on New Year\'s Eve / Day</strong>; tháng/mùa dùng <strong>in</strong>.' },
+          { title: 'Thấy dấu ? liền điền any vào lời mời & đảo trợ động từ câu gián tiếp', wrong: 'Viết <em>Would you like any coffee?</em> và <em>He asked me how much lucky money did I get.</em>', right: 'Lời mời dùng <strong>Would you like some coffee?</strong>; câu hỏi gián tiếp giữ xuôi <strong>how much lucky money I got</strong>.' }
+        ],
+        essays: [
+          {
+            id: 'u06-es-email', badge: 'Chuẩn SGK · Writing Email (Skills 2)',
+            title: 'Viết Email (50–60 từ) gửi bạn nước ngoài kể 2 việc trẻ em nên làm và 2 việc không nên làm dịp Tết.',
+            hint: 'Dùng đủ 4 phần Email: Dear..., 2 câu should (câu 2 thêm , too), 2 câu shouldn\'t (câu 4 thêm , either), kết thư Yours,...',
+            steps: [
+              '<strong>Bước 1 (Mở đầu):</strong> <em>Dear Tom, Tet is coming! I will tell you what children should and shouldn\'t do during Tet in Viet Nam.</em>',
+              '<strong>Bước 2 (2 việc Nên làm + too):</strong> <em>At Tet, we should help our parents clean and decorate the house. We should visit our grandparents and say New Year wishes, <strong>too</strong>.</em>',
+              '<strong>Bước 3 (2 việc Không nên + either &amp; Kết thư):</strong> <em>However, we shouldn\'t break anything because it brings bad luck. We shouldn\'t ask for lucky money, <strong>either</strong>. Please write and tell me about your New Year! Yours, Khai.</em>'
+            ]
+          },
+          {
+            id: 'u06-es-adv', level: 'adv', badge: 'Nâng cao NSHM · Viết lại câu & Idioms',
+            title: 'Viết lại 3 câu giữ nguyên nghĩa (2–5 từ): (1) It\'s a good idea for you to visit pagodas. (SHOULD) · (2) She was very nervous before the test. (BUTTERFLIES) · (3) “How much lucky money did you get?” → He asked me...',
+            hint: 'Câu 1 đổi sang should + V-inf; câu 2 chia quá khứ thành ngữ butterflies + đổi sở hữu; câu 3 bỏ trợ động từ did!',
+            steps: [
+              '<strong>Bước 1 (Câu 1):</strong> <em>It\'s a good idea for you to V</em> → <strong>You should visit pagodas.</strong>',
+              '<strong>Bước 2 (Câu 2):</strong> <em>was very nervous</em> (Quá khứ đơn, chủ ngữ <em>She</em>) → <strong>She had butterflies in her stomach before the test.</strong>',
+              '<strong>Bước 3 (Câu 3):</strong> Câu hỏi gián tiếp không đảo trợ động từ, lùi <em>you → I</em>, giữ quá khứ <em>got</em> → <strong>He asked me how much lucky money I got.</strong>'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Phát âm bẫy', q: 'Chọn từ có phần gạch chân phát âm KHÁC với 3 từ còn lại:', opts: ['<u>s</u>ofa', '<u>s</u>ummer', '<u>s</u>ugar', '<u>s</u>eason'], ans: 2, exp: '<strong>sugar</strong> /ˈʃʊɡər/ viết chữ s nhưng đọc <strong>/ʃ/</strong>; 3 từ còn lại đọc <strong>/s/</strong>.' },
+          { tag: 'Ngoại lệ Some / Any', q: '“Would you like ______ candied fruits?” — “Yes, please. ______ flavour is fine with me!”', opts: ['any / Some', 'some / Any', 'any / Any', 'some / Some'], ans: 1, exp: 'Câu mời <em>Would you like...?</em> dùng <strong>some</strong>; câu khẳng định nghĩa “bất kỳ vị nào cũng được” dùng <strong>Any</strong>.' },
+          { tag: 'Giới từ lễ Tết', q: 'Families in Viet Nam often watch fireworks ______ New Year\'s Eve and visit relatives ______ Tet.', opts: ['at / on', 'in / at', 'on / at', 'on / in'], ans: 2, exp: 'Có chữ <strong>Eve</strong> dùng <strong>on</strong> (<em>on New Year\'s Eve</em>); tên dịp lễ không có Day/Eve dùng <strong>at</strong> (<em>at Tet</em>).' },
+          { tag: 'Idiom NSHM', q: 'Before giving her first speech in front of the class, Lan felt very nervous. She ______.', opts: ['broke the ice', 'hit the books', 'had butterflies in her stomach', 'let her hair down'], ans: 2, exp: '<strong>have butterflies in one\'s stomach</strong> = cảm thấy rất hồi hộp, lo lắng (chia quá khứ: <em>had butterflies in her stomach</em>).' },
+          { tag: 'Viết lại câu & Gián tiếp', q: 'Chọn câu viết ĐÚNG ngữ pháp nhất (không mắc bẫy câu hỏi gián tiếp hoặc should):', opts: ['My cousin asked me how much lucky money did I get.', 'My cousin asked me how much lucky money I got.', 'You should to learn how to make banh chung.', 'We watch the New Year\'s Eve Ball drops at midnight.'], ans: 1, exp: 'Câu hỏi gián tiếp sau <em>asked me</em> giữ trật tự xuôi <strong>S + V</strong> (<strong>how much lucky money I got</strong>), không đảo <em>did</em>!' }
+        ],
+        onLabInit: initTetLab,
+        onLabShow: updateTetLab
+      });
+    })();
+  </script>
+</body>
+</html>

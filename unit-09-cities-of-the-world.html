@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 9: Cities of the World · Tiếng Anh 6 (Lớp 6A03)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-2" class="khtn-page antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="khtn-legacy-header-left flex items-center gap-2 min-w-0">
+        <a href="index.html" class="khtn-cta-subtle min-h-[40px]">← Bản đồ Tiếng Anh 6</a>
+      </div>
+      <div class="flex items-center gap-2 ml-auto shrink-0">
+        <span id="chStarStatus" class="khtn-star-pill" aria-live="polite">⭐ 0 / 5 sao</span>
+        <button id="shareBtn" type="button" onclick="copyShareLink('shareBtn')" class="khtn-cta-subtle min-h-[40px] text-sm">🔗 Chia sẻ</button>
+        <button id="themeToggle" type="button" class="khtn-cta-subtle min-h-[40px] text-sm" aria-pressed="false">
+          <span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel">Tối</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <!-- CHẶNG 1: LÝ THUYẾT & ÔN NHANH 5 PHÚT -->
+    <section id="panel-ly-thuyet" class="space-y-6">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <!-- CHẶNG 2: LAB TƯƠNG TÁC SVG (SPLIT-WORKBENCH) -->
+    <section id="panel-lab" class="hidden space-y-5">
+      <div class="khtn-masthead space-y-2">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 Phòng Lab Tương Tác SVG · Unit 9 · Cities of the World</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Máy Biến Hình Sở Hữu 4 Chiều (Possessive Transformer Lab)</h2>
+        <p class="text-base khtn-muted">Chọn <strong>chủ sở hữu</strong> và <strong>đồ vật du lịch</strong> để xem phép gộp khối SVG <strong>Tính từ SH + Danh từ → Đại từ SH</strong>, sinh ngay 4 câu biến đổi tương đương theo đúng <strong>Nguyên lý</strong> và nghe phát âm chuẩn Mỹ!</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-lab-stage">
+          <svg id="possLabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 368" role="img" aria-label="Máy biến hình sở hữu 4 chiều minh họa phép gộp tính từ sở hữu và danh từ" class="w-full h-auto">
+            <rect x="6" y="6" width="548" height="356" rx="16" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5"/>
+            <rect x="20" y="18" width="520" height="114" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="36" y="40" font-size="13" font-weight="800" fill="var(--muted)">PHÉP GỘP KHỐI: TÍNH TỪ SỞ HỮU + DANH TỪ = ĐẠI TỪ SỞ HỮU</text>
+            <rect id="labAdjBox" x="36" y="54" width="128" height="62" rx="12" fill="var(--page-accent)"/>
+            <text id="labAdjWord" x="100" y="83" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF">her</text>
+            <text x="100" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Tính từ SH (+ N)</text>
+            <text x="184" y="92" text-anchor="middle" font-size="24" font-weight="800" fill="var(--ink)">+</text>
+            <rect x="204" y="54" width="136" height="62" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.8"/>
+            <text id="labNounWord" x="272" y="83" text-anchor="middle" font-size="20" font-weight="800" fill="var(--ink)">camera</text>
+            <text id="labNounVi" x="272" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted)">máy ảnh du lịch</text>
+            <text x="362" y="92" text-anchor="middle" font-size="24" font-weight="800" fill="var(--ok)">→</text>
+            <rect id="labProBox" x="384" y="54" width="140" height="62" rx="12" fill="var(--ok)"/>
+            <text id="labProWord" x="454" y="83" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF">hers</text>
+            <text x="454" y="104" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Đứng 1 mình (0 N)</text>
+            <rect x="20" y="144" width="520" height="204" rx="14" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2"/>
+            <text x="36" y="167" font-size="13" font-weight="800" fill="var(--muted)">4 CÂU TƯƠNG ĐƯƠNG 100% NGHĨA (BIẾN ĐỔI 4 CHIỀU NSHM)</text>
+            <rect x="34" y="178" width="492" height="36" rx="10" fill="var(--surface)" stroke="var(--page-accent)" stroke-width="1.4"/>
+            <rect x="42" y="185" width="94" height="22" rx="7" fill="var(--page-accent)"/>
+            <text x="89" y="200" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FFFFFF">1. TTSH + N</text>
+            <text id="labSent1" x="148" y="201" font-size="15" font-weight="800" fill="var(--ink)">This is her camera.</text>
+            <rect x="34" y="220" width="492" height="36" rx="10" fill="var(--surface)" stroke="var(--ok)" stroke-width="1.4"/>
+            <rect x="42" y="227" width="94" height="22" rx="7" fill="var(--ok)"/>
+            <text x="89" y="242" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FFFFFF">2. Đại từ SH</text>
+            <text id="labSent2" x="148" y="243" font-size="15" font-weight="800" fill="var(--ink)">This camera is hers.</text>
+            <rect x="34" y="262" width="492" height="36" rx="10" fill="var(--surface)" stroke="var(--active-beacon)" stroke-width="1.4"/>
+            <rect x="42" y="269" width="94" height="22" rx="7" fill="var(--active-beacon)"/>
+            <text x="89" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FFFFFF">3. belong to</text>
+            <text id="labSent3" x="148" y="285" font-size="15" font-weight="800" fill="var(--ink)">This camera belongs to her.</text>
+            <rect x="34" y="304" width="492" height="36" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1.4"/>
+            <rect x="42" y="311" width="94" height="22" rx="7" fill="var(--ink)"/>
+            <text x="89" y="326" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--surface)">4. SH kép</text>
+            <text id="labSent4" x="148" y="327" font-size="15" font-weight="800" fill="var(--ink)">This is a camera of hers.</text>
+          </svg>
+          <div class="flex flex-wrap justify-center gap-2.5 w-full pt-1">
+            <button id="labSpeakAll" type="button" class="khtn-cta min-h-[44px] text-sm">🔊 Nghe câu mẫu (en-US)</button>
+            <button id="labSpeakDouble" type="button" class="khtn-cta-subtle min-h-[44px] text-sm">🔊 Nghe riêng câu 3 &amp; 4</button>
+          </div>
+        </div>
+
+        <div class="khtn-lab-controls">
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">👤 Bước 1 · Chọn chủ sở hữu (Subject)</div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-owner="i" class="khtn-cta-subtle min-h-[44px] text-sm">I (tôi)</button>
+              <button type="button" data-owner="you" class="khtn-cta-subtle min-h-[44px] text-sm">You (bạn)</button>
+              <button type="button" data-owner="he" class="khtn-cta-subtle min-h-[44px] text-sm">He (anh ấy)</button>
+              <button type="button" data-owner="she" class="khtn-cta min-h-[44px] text-sm">She (cô ấy)</button>
+              <button type="button" data-owner="we" class="khtn-cta-subtle min-h-[44px] text-sm">We (chúng ta)</button>
+              <button type="button" data-owner="they" class="khtn-cta-subtle min-h-[44px] text-sm">They (họ)</button>
+            </div>
+          </div>
+          <div class="khtn-surface p-4 space-y-2.5">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">🎒 Bước 2 · Chọn đồ vật du lịch (Noun)</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-item="camera" class="khtn-cta min-h-[44px] text-sm">📷 camera</button>
+              <button type="button" data-item="postcard" class="khtn-cta-subtle min-h-[44px] text-sm">💌 postcard</button>
+              <button type="button" data-item="helmet" class="khtn-cta-subtle min-h-[44px] text-sm">🪖 helmet</button>
+              <button type="button" data-item="hotel" class="khtn-cta-subtle min-h-[44px] text-sm">🏨 hotel</button>
+            </div>
+          </div>
+          <div id="possLabReadout" class="khtn-lab-readout text-base" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHẶNG 3: BẪY, TỰ LUẬN & NÂNG CAO NSHM -->
+    <section id="panel-tu-luan" class="hidden space-y-6"><div id="chEssayMount" class="space-y-6"></div></section>
+    <!-- CHẶNG 4: THỬ THÁCH 5 SAO -->
+    <section id="panel-quiz" class="hidden space-y-6"><div id="chQuizMount" class="space-y-6"></div></section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u09-data.js"></script>
+  <script src="assets/data/adv/u09-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      var OWNERS = {
+        i:    { sub: 'I',    adj: 'my',    pro: 'mine',   obj: 'me',   ownVerb: 'own',  vi: 'của tôi',      note: 'Riêng ngôi <strong>I</strong> đổi hẳn mặt chữ: <strong>my + N → mine</strong> (không thêm -s!), còn sau <em>belong to</em> dùng tân ngữ <strong>me</strong>.' },
+        you:  { sub: 'You',  adj: 'your',  pro: 'yours',  obj: 'you',  ownVerb: 'own',  vi: 'của bạn',      note: '<strong>your + N → yours</strong> (thêm -s, KHÔNG có dấu nháy đơn!); sau <em>belong to</em> dùng tân ngữ <strong>you</strong>.' },
+        he:   { sub: 'He',   adj: 'his',   pro: 'his',    obj: 'him',  ownVerb: 'owns', vi: 'của anh ấy',   note: 'Đặc biệt: <strong>his</strong> vừa là Tính từ SH vừa là Đại từ SH (không viết <em>hiss</em>!), nhưng sau <em>belong to</em> phải đổi thành tân ngữ <strong>him</strong>!' },
+        she:  { sub: 'She',  adj: 'her',   pro: 'hers',   obj: 'her',  ownVerb: 'owns', vi: 'của cô ấy',    note: '<strong>her + N → hers</strong> (đứng một mình); bẫy kinh điển: sau <em>belong to</em> dùng tân ngữ <strong>her</strong>, cấm viết <em>belongs to hers</em>!' },
+        we:   { sub: 'We',   adj: 'our',   pro: 'ours',   obj: 'us',   ownVerb: 'own',  vi: 'của chúng ta', note: '<strong>our + N → ours</strong> (có thể làm chủ ngữ: <em>Ours is bigger</em>); sau <em>belong to</em> phải dùng <strong>us</strong>.' },
+        they: { sub: 'They', adj: 'their', pro: 'theirs', obj: 'them', ownVerb: 'own',  vi: 'của họ',       note: '<strong>their + N → theirs</strong> (tránh lặp danh từ khi so sánh: <em>not as modern as theirs</em>); sau <em>belong to</em> dùng <strong>them</strong>.' }
+      };
+      var ITEMS = {
+        camera:   { en: 'camera',   vi: 'máy ảnh du lịch' },
+        postcard: { en: 'postcard', vi: 'tấm bưu thiếp' },
+        helmet:   { en: 'helmet',   vi: 'mũ bảo hiểm' },
+        hotel:    { en: 'hotel',    vi: 'khách sạn' }
+      };
+      var curOwner = 'she', curItem = 'camera';
+
+      function getSentences() {
+        var o = OWNERS[curOwner], it = ITEMS[curItem].en;
+        return {
+          s1: 'This is ' + o.adj + ' ' + it + '.',
+          s2: 'This ' + it + ' is ' + o.pro + '.',
+          s3: 'This ' + it + ' belongs to ' + o.obj + '.',
+          s4: 'This is a ' + it + ' of ' + o.pro + '.',
+          s5: o.sub + ' ' + o.ownVerb + ' this ' + it + '.'
+        };
+      }
+
+      function updatePossLab() {
+        var o = OWNERS[curOwner], it = ITEMS[curItem], s = getSentences();
+        document.getElementById('labAdjWord').textContent = o.adj;
+        document.getElementById('labNounWord').textContent = it.en;
+        document.getElementById('labNounVi').textContent = it.vi;
+        document.getElementById('labProWord').textContent = o.pro;
+        document.getElementById('labSent1').textContent = s.s1;
+        document.getElementById('labSent2').textContent = s.s2;
+        document.getElementById('labSent3').textContent = s.s3;
+        document.getElementById('labSent4').textContent = s.s4;
+        document.querySelectorAll('[data-owner]').forEach(function (b) { var on = b.getAttribute('data-owner') === curOwner; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.querySelectorAll('[data-item]').forEach(function (b) { var on = b.getAttribute('data-item') === curItem; b.classList.toggle('khtn-cta', on); b.classList.toggle('khtn-cta-subtle', !on); });
+        document.getElementById('possLabReadout').innerHTML =
+          '<p class="text-base"><strong>🔑 Nguyên lý phép gộp:</strong> ' + o.note + '</p>' +
+          '<p class="text-base mt-2"><strong>⚡ Dạng thứ 5 với động từ own:</strong> <em>' + s.s5 + '</em> (Cũng cùng nghĩa <strong>' + it.vi + ' ' + o.vi + '</strong>!). Lưu ý thêm: <strong>its</strong> (của nó) không có dấu nháy đơn, khác hẳn <strong>it\'s</strong> (= it is).</p>';
+      }
+
+      function initPossLab() {
+        document.querySelectorAll('[data-owner]').forEach(function (b) { b.addEventListener('click', function () { curOwner = b.getAttribute('data-owner'); updatePossLab(); }); });
+        document.querySelectorAll('[data-item]').forEach(function (b) { b.addEventListener('click', function () { curItem = b.getAttribute('data-item'); updatePossLab(); }); });
+        document.getElementById('labSpeakAll').addEventListener('click', function () {
+          var s = getSentences();
+          if (window.startTTS) window.startTTS('u09-lab-all-' + curOwner + '-' + curItem, 'Possessive 4-Way', s.s1 + ' ' + s.s2 + ' ' + s.s3 + ' ' + s.s4, 'en-US');
+        });
+        document.getElementById('labSpeakDouble').addEventListener('click', function () {
+          var s = getSentences();
+          if (window.startTTS) window.startTTS('u09-lab-d-' + curOwner + '-' + curItem, 'Belong to & Double Possessive', s.s3 + ' ' + s.s4, 'en-US');
+        });
+        updatePossLab();
+        if (window.SubjectProgress && window.SubjectProgress.markNodeVisited) window.SubjectProgress.markNodeVisited('u09-lt');
+      }
+
+      ChapterEngine.init({
+        id: 'u09',
+        code: 'Unit 9',
+        title: 'Cities of the World',
+        principleTitle: 'Phép gộp Sở hữu (my + N = mine) & Câu cảm thán What...!',
+        principle: '<strong>Nguyên lý gốc:</strong> <strong>Tính từ sở hữu</strong> (<em>my, her, their...</em>) BẮT BUỘC dắt tay một danh từ theo sau, còn <strong>Đại từ sở hữu</strong> (<em>mine, hers, theirs...</em>) đã nuốt luôn danh từ vào bên trong nên luôn đứng một mình! Câu cảm thán <strong>What + (a/an) + adj + N!</strong> chỉ thêm <em>a/an</em> khi danh từ đếm được số ít.',
+        ttsSummary: 'Unit 9: Cities of the World. Nguyên lý gốc: Tính từ sở hữu my, her, their bắt buộc có danh từ theo sau; Đại từ sở hữu mine, hers, theirs đã nuốt luôn danh từ nên luôn đứng một mình. Không nhầm its của nó với it phẩy s là it is. Câu cảm thán What chỉ thêm a hoặc an với danh từ đếm được số ít.',
+        bridge: {
+          prev: { label: 'Unit 8 · Sports and Games', href: 'unit-08-sports-and-games.html' },
+          next: { label: 'Unit 10 · Our Houses in the Future', href: 'unit-10-our-houses-in-the-future.html' },
+          why: 'Nối tiếp Sở hữu cách (Unit 2) và Quá khứ đơn kể chuyện (Unit 8) để hoàn thiện hệ thống Sở hữu & câu cảm thán tả các thành phố thế giới!'
+        },
+        lessons: (window.TA6_UNIT_LESSONS && window.TA6_UNIT_LESSONS.u09) || [],
+        formulaHeading: '🙈 Bảng Quy Tắc Vàng Unit 9 — Chế độ Che ô tự kiểm tra',
+        formulaCols: ['Hạng mục', 'Công thức / Quy tắc chuẩn', 'Bẫy & Ngoại lệ cần nhớ'],
+        formulaTable: [
+          ['Tính từ sở hữu (+ N)', 'my · your · his · her · its · our · their + N', 'Cấm dùng its có dấu nháy (it\'s = it is / it has)'],
+          ['Đại từ sở hữu (0 N)', 'mine · yours · his · hers · ours · theirs', 'Đứng 1 mình (= TTSH + N); cấm viết Hers city!'],
+          ['Biến đổi 4 chiều NSHM', 'her N = N is hers = belongs to her = a N of hers', 'Sau belong to dùng tân ngữ (me/him/her/them), cấm hers!'],
+          ['Câu cảm thán What...!', 'What + (a/an) + adj + N!', 'Số nhiều & không đếm được (weather, food): KHÔNG có a/an'],
+          ['Phát âm & Trọng âm bẫy', '/əʊ/ (boat, coast) vs /aʊ/ (town, crowded)', 'break/great/steak /eɪ/ · hour câm h · chemist /k/ · ca\'nal, ba\'zaar']
+        ],
+        traps: [
+          { title: 'Bẫy đọc mặt chữ break/great/steak, hour, chemist & trọng âm canal', wrong: 'Xếp <em>break, great, steak</em> cùng âm /iː/ với <em>sea</em>; đọc <em>hour</em> có /h/; nhấn âm 1 cho <em>canal, bazaar, downtown</em>.', right: '<strong>break – great – steak → /eɪ/</strong>; <strong>hour</strong> câm <em>h</em>; <strong>chemist → /k/</strong>; <strong>ca\'nal, ba\'zaar, down\'town</strong> nhấn âm 2.' },
+          { title: 'Dùng Đại từ SH sau belong to hoặc đứng trước danh từ & nhầm its/it\'s', wrong: 'Viết <em>This camera belongs to hers</em>, <em>Hers city is big</em> hoặc <em>I love it\'s beaches</em>.', right: '<strong>belongs to her</strong> (tân ngữ), <strong>Her city</strong> (hoặc <strong>Hers</strong> đứng 1 mình), và <strong>its beaches</strong> (KHÔNG dấu nháy đơn).' },
+          { title: 'Thêm a/an sai vào câu cảm thán & sập bẫy Reference khi đọc hiểu', wrong: 'Viết <em>What a bad weather!</em>; đọc <em>“New York is known as the Big Apple. It never sleeps”</em> lại chọn <em>It = the Big Apple</em>.', right: '<em>weather</em> không đếm được → <strong>What bad weather!</strong>; câu hỏi Reference luôn chọn chủ ngữ thật <strong>New York</strong>.' }
+        ],
+        essays: [
+          {
+            id: 'u09-es-postcard', badge: 'Chuẩn SGK · Writing Holiday Postcard (Skills 2)',
+            title: 'Viết một tấm bưu thiếp kỳ nghỉ (50–60 từ) gửi bố mẹ hoặc ông bà kể về chuyến du lịch tới một thành phố em thích.',
+            hint: 'Đủ 5 mảnh bưu thiếp: Dear..., thành phố & thời tiết (HTĐ), khách sạn/đồ ăn/con người, hoạt động hôm qua (QKĐ) + What...!, kết Wish you were here! Love,...',
+            steps: [
+              '<strong>Bước 1 (Mở đầu &amp; Thành phố):</strong> <em>Dear Grandpa and Grandma, Da Nang is fantastic! Its weather is sunny and warm, and its beaches are very clean.</em>',
+              '<strong>Bước 2 (Khách sạn, Con người &amp; Hôm qua):</strong> <em>Our hotel has a nice swimming pool. The local people are friendly, and the street food is delicious. Yesterday, Mum, Dad and I visited the Dragon Bridge and took many photos. What an exciting place!</em>',
+              '<strong>Bước 3 (Kết thư &amp; Địa chỉ):</strong> <em>Wish you were here! Love, Khai.</em> (Cột phải dán tem và ghi <em>To: Grandpa &amp; Grandma, Hoang Mai, Ha Noi, Viet Nam</em>).'
+            ]
+          },
+          {
+            id: 'u09-es-adv', level: 'adv', badge: 'Nâng cao NSHM · Viết lại câu 9–10đ',
+            title: 'Viết lại 3 câu giữ nguyên nghĩa: (1) This is her maths notebook. (TO) · (2) Their city is more modern than our city. (THEIRS) · (3) What is the distance between the art gallery and the bus stop? (FAR)',
+            hint: 'Câu 1 dùng belong to + tân ngữ; câu 2 đổi sang not as...as + đại từ sở hữu; câu 3 dùng How far is it from A to B?',
+            steps: [
+              '<strong>Bước 1 (Câu 1 — TO):</strong> <em>maths notebook</em> số ít → <strong>This maths notebook belongs to her.</strong> (dùng tân ngữ <em>her</em>, không dùng <em>hers</em>).',
+              '<strong>Bước 2 (Câu 2 — THEIRS):</strong> So sánh hơn đổi ngược sang so sánh không bằng → <strong>Our city is not as modern as theirs.</strong>',
+              '<strong>Bước 3 (Câu 3 — FAR):</strong> Công thức hỏi khoảng cách chuẩn → <strong>How far is it from the art gallery to the bus stop?</strong>'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Phát âm & Trọng âm bẫy', q: 'Chọn đáp án có từ gạch chân phát âm KHÁC: A. s<u>ea</u> · B. br<u>ea</u>k · C. gr<u>ea</u>t · D. st<u>ea</u>k', opts: ['A. sea', 'B. break', 'C. great', 'D. steak'], ans: 0, exp: 'Bộ 3 ngoại lệ NSHM <strong>break – great – steak</strong> đều đọc <strong>/eɪ/</strong>; riêng <strong>sea</strong> /siː/ đọc <strong>/iː/</strong>!' },
+          { tag: 'Sở hữu & its / it\'s', q: 'Singapore is famous for ______ clean streets. Your city is big, and ______ is very modern too!', opts: ['A. it\'s / our', 'B. its / ours', 'C. its / our', 'D. it\'s / ours'], ans: 1, exp: 'Trước <em>clean streets</em> dùng Tính từ sở hữu <strong>its</strong>; vế sau đứng làm chủ ngữ 1 mình (thay <em>our city</em>) dùng Đại từ sở hữu <strong>ours</strong>.' },
+          { tag: 'Biến đổi 4 chiều NSHM', q: 'Chọn câu viết ĐÚNG ngữ pháp nhất cho câu gốc “This is her camera”:', opts: ['A. This camera belongs to hers.', 'B. This is hers camera.', 'C. This camera belongs to her, so it is a camera of hers.', 'D. Hers is owns this camera.'], ans: 2, exp: 'Sau <em>belongs to</em> dùng tân ngữ <strong>her</strong>, và Sở hữu kép chuẩn là <strong>a camera of hers</strong>!' },
+          { tag: 'Cảm thán & -ing / -ed', q: 'Chọn đáp án hoàn chỉnh: “Tokyo is such an ______ city! ______ delicious street food!”', opts: ['A. excited / What a', 'B. exciting / What', 'C. exciting / What a', 'D. excited / What'], ans: 1, exp: 'Miêu tả tính chất thành phố dùng <strong>exciting</strong>; <em>street food</em> không đếm được nên câu cảm thán là <strong>What delicious street food!</strong> (không có <em>a</em>).' },
+          { tag: 'Viết lại câu mở rộng', q: 'Chọn cặp biến đổi ĐÚNG của “Their apartment is bigger than ours” và “What is the distance between A and B?”:', opts: ['A. Our apartment is not as big as their. / How far between A and B?', 'B. Our apartment is not as big as theirs. / How far is it from A to B?', 'C. Ours apartment is not so big as theirs. / How far is it between A to B?', 'D. Our apartment is bigger than theirs. / How far does it from A to B?'], ans: 1, exp: 'So sánh không bằng kết hợp Đại từ SH: <strong>Our apartment is not as big as theirs.</strong>; hỏi khoảng cách chuẩn: <strong>How far is it from A to B?</strong>' }
+        ],
+        onLabInit: initPossLab,
+        onLabShow: updatePossLab
+      });
+    })();
+  </script>
+</body>
+</html>

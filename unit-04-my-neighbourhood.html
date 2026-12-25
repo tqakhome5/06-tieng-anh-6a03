@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="subject-theme-key" content="tieng_anh_6_theme" />
+  <meta name="subject-progress-key" content="tienganh6_progress_v1" />
+  <title>Unit 4: My Neighbourhood · Tiếng Anh 6 (Lớp 6A03)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'] } } } };</script>
+  <link rel="stylesheet" href="assets/theme-warm-lab.css" />
+  <script src="assets/common.js"></script>
+</head>
+<body data-subject="tap-1" class="antialiased">
+  <header class="khtn-header">
+    <div class="khtn-header-inner">
+      <div class="flex items-center gap-2 font-extrabold text-base"><span>📘</span><span>Unit 4 · My Neighbourhood</span></div>
+      <div class="khtn-header-actions">
+        <button type="button" id="themeToggle" class="khtn-icon-btn" aria-pressed="false" title="Đổi giao diện Sáng / Tối"><span id="themeIcon" aria-hidden="true">🌙</span><span id="themeLabel" class="khtn-btn-text">Tối</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="mainContent" class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-6">
+    <header class="khtn-surface p-5 sm:p-6 space-y-2.5" style="border-top: 3px solid var(--page-accent);">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="text-sm font-extrabold" style="color: var(--page-accent);">📘 Tập 1 · Unit 4 · Global Success &amp; NSHM Q1</span>
+        <span id="chStarStatus" class="text-sm font-extrabold khtn-nums" style="color: var(--page-accent);">Chưa làm Quiz (0/5 ⭐)</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight">Unit 4 · My Neighbourhood</h1>
+      <p class="text-base khtn-muted">Nắm trọn <strong>Nguyên lý</strong> So sánh hơn (<em>Comparative Adjectives</em>), cặp âm <em>/ɪ/ – /iː/</em>, bản đồ chỉ đường và 3 chiêu ăn trọn 9–10 điểm NSHM Q1.</p>
+    </header>
+
+    <section id="panel-ly-thuyet" class="space-y-6" aria-label="Lý thuyết và Ôn nhanh 5 phút Unit 4">
+      <div id="chTheoryMount" class="space-y-6"></div>
+    </section>
+
+    <section id="panel-lab" class="hidden space-y-5" aria-label="Phòng Lab Bản đồ chỉ đường và So sánh hơn">
+      <div class="khtn-surface p-5 space-y-1.5" style="border-top: 3px solid var(--page-accent);">
+        <div class="text-sm font-extrabold" style="color: var(--page-accent);">🧪 Phòng Lab Tương Tác SVG · Spatial Contiguity</div>
+        <h2 class="text-xl sm:text-2xl font-extrabold">Bản Đồ Chỉ Đường &amp; Cân So Sánh Hơn (Map &amp; Comparative Lab)</h2>
+        <p class="text-base khtn-muted">Bấm đích đến để vẽ lộ trình phát sáng trên bản đồ khu phố, rồi chọn tính từ để thấy <strong>Nguyên lý</strong> biến hình So sánh hơn giữa <em>City</em> và <em>Suburb</em> ngay trên cùng khung hình.</p>
+      </div>
+
+      <div class="khtn-lab-split">
+        <div class="khtn-surface p-4 sm:p-5 space-y-4">
+          <div class="khtn-svg-canvas">
+            <svg id="u4LabSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" class="w-full h-auto block" role="img" aria-label="Bản đồ khu phố chỉ đường và cân so sánh hơn City với Suburb">
+              <rect x="4" y="4" width="552" height="222" rx="14" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5" />
+              <text x="18" y="25" font-size="13" font-weight="800" fill="var(--page-accent)">🗺️ NEIGHBOURHOOD MAP · Ly Thuong Kiet St.</text>
+              <rect x="258" y="34" width="44" height="178" rx="6" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2" />
+              <rect x="34" y="70" width="492" height="28" rx="5" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2" />
+              <rect x="34" y="138" width="492" height="28" rx="5" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.2" />
+              <text x="280" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--muted)">2nd St: Quang Trung</text>
+              <text x="445" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--muted)">1st St: Le Hoan St.</text>
+              <g id="u4Node-station" style="cursor:pointer;"><rect id="u4Box-station" x="48" y="34" width="142" height="32" rx="8" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.5" /><text x="119" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">🚆 Railway Station</text></g>
+              <g id="u4Node-square" style="cursor:pointer;"><rect id="u4Box-square" x="370" y="34" width="142" height="32" rx="8" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.5" /><text x="441" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">🏛️ Town Square</text></g>
+              <g id="u4Node-cathedral" style="cursor:pointer;"><rect id="u4Box-cathedral" x="48" y="102" width="142" height="32" rx="8" fill="var(--surface-soft)" stroke="var(--page-accent)" stroke-width="2" /><text x="119" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">⛪ Cathedral</text></g>
+              <g id="u4Node-gallery" style="cursor:pointer;"><rect id="u4Box-gallery" x="370" y="102" width="142" height="32" rx="8" fill="var(--surface-soft)" stroke="var(--border)" stroke-width="1.5" /><text x="441" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">🖼️ Art Gallery</text></g>
+              <circle cx="280" cy="152" r="5" fill="var(--active-beacon)" />
+              <polyline id="u4RouteLine" points="280,202 280,152 119,152 119,134" fill="none" stroke="var(--active-beacon)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5" />
+              <circle cx="280" cy="202" r="7" fill="var(--page-accent)" stroke="var(--surface)" stroke-width="2" />
+              <text x="352" y="207" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--page-accent)">📍 You are here</text>
+              <circle id="u4DestDot" cx="119" cy="134" r="7" fill="var(--ok)" stroke="var(--surface)" stroke-width="2" />
+
+              <rect x="4" y="236" width="552" height="126" rx="14" fill="var(--surface)" stroke="var(--border)" stroke-width="1.5" />
+              <text x="18" y="258" font-size="13" font-weight="800" fill="var(--page-accent)">⚖️ COMPARATIVE SCALE · City vs. Suburb</text>
+              <text id="u4RulePill" x="540" y="258" text-anchor="end" font-size="12" font-weight="800" fill="var(--ok)">Ngắn (-y → -ier)</text>
+              <rect x="18" y="272" width="166" height="44" rx="10" fill="var(--surface-soft)" stroke="var(--page-accent)" stroke-width="1.5" />
+              <text x="101" y="291" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">🏙️ City Centre</text>
+              <rect x="32" y="300" width="138" height="8" rx="4" fill="var(--border)" />
+              <rect id="u4CityBar" x="32" y="300" width="118" height="8" rx="4" fill="var(--page-accent)" />
+              <rect x="194" y="272" width="172" height="44" rx="10" fill="var(--page-accent)" />
+              <text id="u4CompBadge" x="280" y="299" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">noisier than</text>
+              <rect x="376" y="272" width="166" height="44" rx="10" fill="var(--surface-soft)" stroke="var(--ok)" stroke-width="1.5" />
+              <text x="459" y="291" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ink)">🌳 The Suburbs</text>
+              <rect x="390" y="300" width="138" height="8" rx="4" fill="var(--border)" />
+              <rect id="u4SubBar" x="390" y="300" width="44" height="8" rx="4" fill="var(--ok)" />
+              <text id="u4SvgSentence" x="280" y="344" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">The city centre is noisier than the suburbs.</text>
+            </svg>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <button id="u4LabTtsBtn" type="button" class="khtn-cta min-h-[44px]">🔊 Nghe câu mẫu (en-US)</button>
+            <span id="u4LabStatus" class="text-sm font-bold khtn-muted">Bấm đích đến &amp; tính từ bên phải</span>
+          </div>
+        </div>
+
+        <div class="khtn-surface p-4 sm:p-5 space-y-4">
+          <div class="space-y-2">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">1️⃣ Chọn đích đến trên Bản đồ</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" data-u4-place="cathedral" class="khtn-step-btn is-active min-h-[44px] text-sm">⛪ Cathedral</button>
+              <button type="button" data-u4-place="gallery" class="khtn-step-btn min-h-[44px] text-sm">🖼️ Art Gallery</button>
+              <button type="button" data-u4-place="station" class="khtn-step-btn min-h-[44px] text-sm">🚆 Railway Station</button>
+              <button type="button" data-u4-place="square" class="khtn-step-btn min-h-[44px] text-sm">🏛️ Square</button>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="text-sm font-extrabold" style="color: var(--page-accent);">2️⃣ Chọn tính từ So sánh hơn (City ↔ Suburb)</div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-u4-adj="noisy" class="khtn-step-btn is-active min-h-[44px] text-sm">noisy</button>
+              <button type="button" data-u4-adj="modern" class="khtn-step-btn min-h-[44px] text-sm">modern</button>
+              <button type="button" data-u4-adj="narrow" class="khtn-step-btn min-h-[44px] text-sm">narrow</button>
+              <button type="button" data-u4-adj="good" class="khtn-step-btn min-h-[44px] text-sm">good</button>
+              <button type="button" data-u4-adj="bad" class="khtn-step-btn min-h-[44px] text-sm">bad</button>
+              <button type="button" data-u4-adj="convenient" class="khtn-step-btn min-h-[44px] text-sm">convenient</button>
+            </div>
+          </div>
+          <div id="u4LabReadout" class="khtn-lab-readout space-y-2"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-tu-luan" class="hidden space-y-6" aria-label="Bẫy hay sai, Tự luận và Nâng cao NSHM Unit 4">
+      <div id="chEssayMount" class="space-y-6"></div>
+    </section>
+
+    <section id="panel-quiz" class="hidden space-y-5" aria-label="Thử thách 5 câu kiếm 5 sao Unit 4">
+      <div id="chQuizMount" class="space-y-5"></div>
+    </section>
+  </main>
+
+  <script src="assets/atlas-data.js"></script>
+  <script src="assets/atlas-nav.js"></script>
+  <script src="assets/data/u04-data.js"></script>
+  <script src="assets/data/adv/u04-adv.js"></script>
+  <script src="assets/chapter-engine.js"></script>
+  <script>
+    (function () {
+      var PLACES = {
+        cathedral: { name: 'the cathedral', pts: '280,202 280,152 119,152 119,134', dot: [119, 134], dir: 'Go straight. Take the first turning on the left at the traffic lights. The cathedral is on your right.', vi: 'Đi thẳng, rẽ trái ở ngã rẽ thứ nhất tại đèn giao thông; Nhà thờ Lớn nằm bên phải.' },
+        gallery: { name: 'the art gallery', pts: '280,202 280,152 441,152 441,134', dot: [441, 134], dir: 'Go straight. Take the first turning on the right at the traffic lights. The art gallery is on your left.', vi: 'Đi thẳng, rẽ phải ở ngã rẽ thứ nhất tại đèn giao thông; Phòng tranh nằm bên trái.' },
+        station: { name: 'the railway station', pts: '280,202 280,84 119,84 119,66', dot: [119, 66], dir: 'Go straight along Ly Thuong Kiet Street. Take the second turning on the left. The railway station is on your right.', vi: 'Đi thẳng qua ngã tư thứ nhất, rẽ trái ở ngã rẽ thứ hai; Nhà ga ở bên phải.' },
+        square: { name: 'the town square', pts: '280,202 280,84 441,84 441,66', dot: [441, 66], dir: 'Go straight along Ly Thuong Kiet Street. Take the second turning on the right. The town square is on your left.', vi: 'Đi thẳng qua ngã tư thứ nhất, rẽ phải ở ngã rẽ thứ hai; Quảng trường nằm bên trái.' }
+      };
+      var ADJS = {
+        noisy: { form: 'noisier than', rule: 'Ngắn (-y → -ier)', cityW: 122, subW: 40, sent: 'The city centre is noisier than the suburbs.', why: '2 âm tiết tận cùng -y → đổi y thành i rồi thêm -er (noisy → noisier).' },
+        modern: { form: 'more modern than', rule: 'Dài (more + adj)', cityW: 124, subW: 54, sent: 'The city centre is more modern than the suburbs.', why: 'Tính từ dài 2 âm tiết không thuộc đuôi ngắn → đặt more đằng trước.' },
+        narrow: { form: 'narrower than', rule: '2 âm tiết (-ow → -er)', cityW: 112, subW: 46, sent: 'Streets in the old city are narrower than roads in the new suburbs.', why: '2 âm tiết tận cùng -ow → thêm -er bình thường (không gấp đôi w!).' },
+        good: { form: 'better than', rule: 'Bất quy tắc', cityW: 52, subW: 124, sent: 'The air in the suburbs is much better than in the city centre.', why: 'Bất quy tắc: good → better (nhấn mạnh thêm much, cấm more better!).' },
+        bad: { form: 'worse than', rule: 'Bất quy tắc', cityW: 126, subW: 36, sent: 'Traffic jams in the city are worse than in the suburbs.', why: 'Bất quy tắc: bad → worse (không viết badder hay more bad!).' },
+        convenient: { form: 'more convenient than', rule: 'Dài (more + adj)', cityW: 120, subW: 62, sent: 'Shopping in the city is more convenient than in the suburbs.', why: 'Tính từ 3 âm tiết bắt buộc dùng more convenient (cấm dùng much thay more).' }
+      };
+      var curPlace = 'cathedral';
+      var curAdj = 'noisy';
+
+      function renderU4Lab() {
+        var p = PLACES[curPlace];
+        var a = ADJS[curAdj];
+        var line = document.getElementById('u4RouteLine');
+        var dot = document.getElementById('u4DestDot');
+        if (line) line.setAttribute('points', p.pts);
+        if (dot) { dot.setAttribute('cx', p.dot[0]); dot.setAttribute('cy', p.dot[1]); }
+        Object.keys(PLACES).forEach(function (k) {
+          var bx = document.getElementById('u4Box-' + k);
+          if (bx) { bx.setAttribute('stroke', k === curPlace ? 'var(--page-accent)' : 'var(--border)'); bx.setAttribute('stroke-width', k === curPlace ? '2.5' : '1.5'); }
+        });
+        document.getElementById('u4RulePill').textContent = a.rule;
+        document.getElementById('u4CompBadge').textContent = a.form;
+        document.getElementById('u4CityBar').setAttribute('width', a.cityW);
+        document.getElementById('u4SubBar').setAttribute('width', a.subW);
+        document.getElementById('u4SvgSentence').textContent = a.sent;
+        document.getElementById('u4LabReadout').innerHTML =
+          '<div><strong>🧭 Chỉ đường tới ' + p.name + ':</strong> <em>' + p.dir + '</em><br/><span class="khtn-muted">' + p.vi + '</span></div>' +
+          '<div class="pt-2 border-t khtn-divider"><strong>⚖️ Nguyên lý biến đổi (' + curAdj + ' → ' + a.form + '):</strong> <em>' + a.sent + '</em><br/><span class="khtn-muted">' + a.why + '</span></div>';
+        document.querySelectorAll('[data-u4-place]').forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-u4-place') === curPlace); });
+        document.querySelectorAll('[data-u4-adj]').forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-u4-adj') === curAdj); });
+      }
+
+      function initU4Lab() {
+        document.querySelectorAll('[data-u4-place]').forEach(function (btn) { btn.addEventListener('click', function () { curPlace = btn.getAttribute('data-u4-place'); renderU4Lab(); }); });
+        Object.keys(PLACES).forEach(function (k) { var g = document.getElementById('u4Node-' + k); if (g) g.addEventListener('click', function () { curPlace = k; renderU4Lab(); }); });
+        document.querySelectorAll('[data-u4-adj]').forEach(function (btn) { btn.addEventListener('click', function () { curAdj = btn.getAttribute('data-u4-adj'); renderU4Lab(); }); });
+        var ttsBtn = document.getElementById('u4LabTtsBtn');
+        if (ttsBtn) {
+          ttsBtn.addEventListener('click', function () {
+            var p = PLACES[curPlace], a = ADJS[curAdj];
+            if (window.startTTS) window.startTTS('u4-lab-tts-' + curPlace + '-' + curAdj, '🇬🇧 Map & Comparative Lab', 'Excuse me. Could you tell me the way to ' + p.name + '? ' + p.dir + ' ' + a.sent, 'en-US');
+            if (window.SubjectProgress && window.SubjectProgress.markTaskDone) {
+              window.SubjectProgress.markTaskDone('u04-lab-done', true);
+              document.getElementById('u4LabStatus').textContent = '✅ Đã thực hành Lab (đã lưu tiến độ)';
+            }
+          });
+        }
+        renderU4Lab();
+      }
+
+      ChapterEngine.init({
+        id: 'u04',
+        code: 'Unit 4',
+        title: 'My Neighbourhood',
+        principleTitle: 'So sánh hơn 2 đối tượng & Chỉ đường 3 nhịp',
+        principle: 'So sánh hơn luôn đối chiếu <strong>2 người hoặc 2 vật</strong> kèm <strong>than</strong>: tính từ ngắn thêm <strong>-er</strong>, tính từ dài đặt <strong>more</strong> phía trước — <strong>tuyệt đối cấm so sánh kép</strong> (<em>more quieter</em> ❌) và nhớ 4 từ bất quy tắc <em>good/bad/far/little</em>.',
+        bridge: {
+          prev: { label: 'Unit 3 · My Friends', href: 'unit-03-my-friends.html' },
+          next: { label: 'Unit 5 · Natural Wonders', href: 'unit-05-natural-wonders-of-viet-nam.html' },
+          why: 'Mở rộng từ ngôi nhà & bạn bè (Units 2–3) ra không gian khu phố với chỉ đường và So sánh hơn — nền tảng cho So sánh nhất ở Unit 12.'
+        },
+        lessons: window.TA6_UNIT_LESSONS.u04,
+        formulaHeading: '🙈 Bảng 5 Công thức Vàng Unit 4 — Bật Che ô tự kiểm tra',
+        formulaCols: ['Nhóm kiến thức', 'Công thức / Quy tắc chuẩn', 'Ví dụ mẫu & Bẫy cần tránh'],
+        formulaTable: [
+          ['Tính từ ngắn (-er)', 'S + be + adj-er + than + N/pronoun', 'hot → hotter, wide → wider, noisy → noisier · Bẫy: new → newer (0 gấp đôi w)'],
+          ['Tính từ dài (more)', 'S + be + more + adj + than + N/pronoun', 'more peaceful / more convenient · Bẫy: cấm dùng much thay cho more'],
+          ['Nhóm 2 dạng & Bất quy tắc', 'quiet/friendly (2 dạng) · good/bad/far/little', 'good → better · bad → worse · far → farther/further · little → less (+ N)'],
+          ['Hỏi & Chỉ đường chuẩn', 'Could you tell me the way to / how to get to...?', 'at the traffic lights · on your left/right · take the 2nd turning on the left'],
+          ['Đưa gợi ý (Suggestions)', 'Shall we + V? = Let\'s + V = Why don\'t we + V?', 'Shall we go to Chua Cau? ↔ Let\'s go to Chua Cau. (Đáp: OK, sure.)']
+        ],
+        trapsHeading: '⚠️ 3 Bẫy Hay Mất Điểm Ở Unit 4 (SGK & NSHM)',
+        traps: [
+          { title: 'Bẫy 1: So sánh kép & Dùng much thay cho more', wrong: '<em>more quieter than, more better</em> ❌ hoặc <em>much convenient than</em> ❌.', right: 'Chỉ chọn 1 dạng: <strong>quieter than / much better / much more convenient than</strong> ✅.' },
+          { title: 'Bẫy 2: Lệch thì quá khứ khi viết lại câu ngược nghĩa', wrong: '<em>The first question <u>was</u> easier...</em> → <em>The second question <u>is</u> more difficult...</em> ❌.', right: 'Giữ chặt thì gốc của câu đề: <strong>was more difficult than</strong> ✅.' },
+          { title: 'Bẫy 3: Giới từ chỉ đường & Phát âm coffee / pleasure / crowd', wrong: '<em>in the traffic lights, in your left</em> ❌; đọc <em>coffee /iː/</em> hay <em>crowd /əʊ/</em> ❌.', right: '<strong>at</strong> the traffic lights · <strong>on</strong> your left · <em>coffee /i/, pleasure /e/, crowd /aʊ/</em> ✅.' }
+        ],
+        essaysHeading: '✍️ 2 Bài Tự Luận Chuẩn Barem (SGK & NSHM)',
+        essays: [
+          {
+            id: 'u04-es-1', badge: 'Chuẩn SGK · Viết đoạn văn 50 từ', level: 'basic',
+            title: 'Viết đoạn văn khoảng 50–60 từ tả khu phố của em (những điều thích và chưa thích theo mô hình Khang\'s Blog).',
+            hint: 'Dùng khung 3 phần: Mở bài (I live in...) → 2–3 điểm thích (parks, markets, friendly people) → Chuyển ý However, + 1–2 điểm chưa thích (heavy traffic, noisy streets).',
+            steps: [
+              '<strong>Bước 1 (Mở bài):</strong> <em>I live in the suburbs of Ha Noi. There are many things I like about my neighbourhood.</em>',
+              '<strong>Bước 2 (Điểm thích — Likes):</strong> <em>It is great for outdoor activities because it has green parks and wide streets. There are also markets and cafés nearby, and the people here are friendlier than in many other places.</em>',
+              '<strong>Bước 3 (Chuyển ý &amp; Điểm chưa thích — Dislikes):</strong> <em>However, there are two things I dislike about it: the streets are crowded at rush hour, and the city centre is quite far away.</em>'
+            ]
+          },
+          {
+            id: 'u04-es-2', badge: 'Nâng cao NSHM · Viết lại câu & Gộp câu 9–10đ', level: 'adv',
+            title: 'Chinh phục 3 câu Transformation NSHM: (1) The first question was easier than the second one. (DIFFICULT) · (2) Would you mind telling me the way to the museum? (CAN) · (3) I have $10. My brother has $2. (little)',
+            hint: 'Câu 1 giữ nguyên thì quá khứ was; Câu 2 đổi sang Can you tell me; Câu 3 đổi little → less và nhớ thêm danh từ money.',
+            steps: [
+              '<strong>Câu 1 (4 từ):</strong> The second question <strong>was more difficult than</strong> the first one.',
+              '<strong>Câu 2 (4 từ):</strong> <strong>Can you tell me</strong> the way to the museum?',
+              '<strong>Câu 3 (Gộp câu):</strong> <strong>My brother has less money than I do</strong> (hoặc <em>me</em>).'
+            ]
+          }
+        ],
+        quiz: [
+          { tag: 'Phát âm bẫy NSHM', q: 'Chọn từ có phần gạch chân phát âm KHÁC với các từ còn lại: A. narr<u>ow</u> · B. cr<u>ow</u>d · C. wid<u>ow</u> · D. shall<u>ow</u>', opts: ['A. narrow', 'B. crowd', 'C. widow', 'D. shallow'], ans: 1, exp: '<strong>crowd</strong> /kraʊd/ đọc /aʊ/, còn <em>narrow, widow, shallow</em> đều có đuôi <em>-ow</em> không nhấn đọc /əʊ/.' },
+          { tag: 'Chống so sánh kép', q: 'I think your town is much _______ than my town, and the air is cleaner too.', opts: ['more ancient', 'more older', 'more new', 'modern'], ans: 0, exp: 'Sau <strong>much</strong> phải là dạng so sánh hơn chuẩn: <strong>more ancient</strong> (loại <em>more older / more new</em> sai dạng và <em>modern</em> thiếu <em>more</em>).' },
+          { tag: 'Chỉ đường & Giới từ', q: 'Excuse me. Could you tell me how _______ the art gallery? — Turn left _______ the traffic lights and it is on your right.', opts: ['getting to / in', 'to get to / at', 'get to / on', 'to get / at'], ans: 1, exp: 'Cấu trúc chuẩn: <strong>how to get to + địa điểm</strong> và giới từ cố định <strong>at the traffic lights</strong>.' },
+          { tag: 'Which & Bất quy tắc', q: '_______ is _______ for your health, heavy smoke in a big city or fresh air in a quiet suburb?', opts: ['Where / badder', 'What / more bad', 'Which / worse', 'Which / more worse'], ans: 2, exp: 'Chọn 1 trong 2 đối tượng cụ thể dùng <strong>Which</strong>; so sánh hơn bất quy tắc của <em>bad</em> là <strong>worse</strong>.' },
+          { tag: 'Đổi câu giữ thì Quá khứ', q: 'Viết lại câu giữ nguyên nghĩa: <em>Yesterday\'s history test was easier than today\'s maths test.</em>', opts: ['Today\'s maths test is more difficult than yesterday\'s history test.', 'Today\'s maths test was more difficult than yesterday\'s history test.', 'Today\'s maths test was difficulter than yesterday\'s history test.', 'Yesterday\'s history test was more difficult than today\'s maths test.'], ans: 1, exp: 'Đảo chủ ngữ sang <em>Today\'s maths test</em>, đổi trái nghĩa sang <em>more difficult than</em> và <strong>giữ nguyên thì quá khứ was</strong>!' }
+        ],
+        onLabInit: initU4Lab,
+        onLabShow: renderU4Lab
+      });
+    })();
+  </script>
+</body>
+</html>
