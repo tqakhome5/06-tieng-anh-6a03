@@ -39,6 +39,7 @@
         </div>
         <div class="flex flex-wrap items-center gap-2.5 min-w-0 max-w-full">
           <button type="button" id="homeQuickPickerBtn" class="khtn-cta min-h-[44px] max-w-full">⚡ Chọn nhanh Bài học</button>
+          <a href="#sec-nangcao" id="homeJumpNshmBtn" class="khtn-cta-subtle min-h-[44px] max-w-full inline-flex items-center" style="border-color: var(--sub-nangcao); color: var(--sub-nangcao);">🚀 Nâng cao NSHM</a>
           <a href="tieng-anh-tong-quan-on-thi.html" class="khtn-cta-subtle min-h-[44px] max-w-full inline-flex items-center" style="border-color: var(--sub-onthi); color: var(--sub-onthi);">🏆 Đấu trường Tổng ôn</a>
         </div>
       </div>
@@ -145,6 +146,33 @@
       </div>
     </section>
 
+    <!-- Kho Chuyên đề Nâng cao NSHM (Quyển 1 & Quyển 2 · 36 Chiêu 9–10đ) -->
+    <section id="sec-nangcao" class="khtn-surface p-5 space-y-4 min-w-0" style="border-top: 3px solid var(--sub-nangcao);" aria-label="Kho Chuyên đề Nâng cao NSHM Quyển 1 và Quyển 2">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <div class="space-y-1 khtn-prose min-w-0">
+          <h2 class="text-xl font-extrabold" style="color: var(--sub-nangcao);">🚀 Kho Chuyên đề Nâng cao NSHM (Quyển 1 &amp; Quyển 2 · 36 Chiêu 9–10đ)</h2>
+          <p class="text-base khtn-muted">Bấm trực tiếp 1 chạm để mở đúng bộ lọc <strong>🚀 Nâng cao 9–10đ</strong> (Word Form, Key Word Transformation, Idioms, Trọng âm &amp; Thực chiến đổi ngữ cảnh).</p>
+        </div>
+        <span id="homeNshmCount" class="text-base font-extrabold khtn-nums shrink-0" style="color: var(--sub-nangcao);">0 / 36 chiêu ✓</span>
+      </div>
+
+      <div class="space-y-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base font-extrabold" style="color: var(--sub-nangcao);">📙 NSHM Quyển 1 (Units 1–6)</h3>
+          <span id="nshmQ1Count" class="text-sm font-bold khtn-muted khtn-nums">0 / 18 chiêu ✓</span>
+        </div>
+        <div id="gridNshmQ1" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+
+      <div class="space-y-2 pt-1 border-t khtn-divider">
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+          <h3 class="text-base font-extrabold" style="color: var(--sub-nangcao);">📕 NSHM Quyển 2 (Units 7–12)</h3>
+          <span id="nshmQ2Count" class="text-sm font-bold khtn-muted khtn-nums">0 / 18 chiêu ✓</span>
+        </div>
+        <div id="gridNshmQ2" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+    </section>
+
     <!-- Cửa vào Đấu trường Tổng ôn năm học -->
     <section class="khtn-surface p-5 flex flex-wrap items-center justify-between gap-4 min-w-0" style="border-left: 4px solid var(--sub-onthi);">
       <div class="space-y-1 khtn-prose min-w-0">
@@ -218,6 +246,47 @@
         return starsSum;
       }
 
+      var NSHM_Q1 = [
+        { id: 'u01', code: 'Unit 1', topic: 'Word Form -ed/-ing & 6 Rewrite', href: 'unit-01-my-new-school.html#nang-cao' },
+        { id: 'u02', code: 'Unit 2', topic: 'Sở hữu bẫy, houses & There is/are', href: 'unit-02-my-house.html#nang-cao' },
+        { id: 'u03', code: 'Unit 3', topic: 'Stative Verbs, OSASCOMP & Âm câm', href: 'unit-03-my-friends.html#nang-cao' },
+        { id: 'u04', code: 'Unit 4', topic: 'So sánh kép, Ngược nghĩa & Trọng âm', href: 'unit-04-my-neighbourhood.html#nang-cao' },
+        { id: 'u05', code: 'Unit 5', topic: 'Danh từ C/U, Must vs Have to & 6 KWT', href: 'unit-05-natural-wonders-of-viet-nam.html#nang-cao' },
+        { id: 'u06', code: 'Unit 6', topic: 'at Tet, 6 Thành ngữ vàng & HK1', href: 'unit-06-our-tet-holiday.html#nang-cao' }
+      ];
+      var NSHM_Q2 = [
+        { id: 'u07', code: 'Unit 7', topic: ', but vs ; however,, 5 Họ từ & KWT', href: 'unit-07-television.html#nang-cao' },
+        { id: 'u08', code: 'Unit 8', topic: 'Past Simple ↔ HTHT, equipment & prefer', href: 'unit-08-sports-and-games.html#nang-cao' },
+        { id: 'u09', code: 'Unit 9', topic: 'belong to, famous/infamous & not as...as', href: 'unit-09-cities-of-the-world.html#nang-cao' },
+        { id: 'u10', code: 'Unit 10', topic: 'might have V3, Bị động will & 5 KWT', href: 'unit-10-our-houses-in-the-future.html#nang-cao' },
+        { id: 'u11', code: 'Unit 11', topic: 'If ↔ Unless, Ø vs The & Phrasal Verbs', href: 'unit-11-our-greener-world.html#nang-cao' },
+        { id: 'u12', code: 'Unit 12', topic: 'Superlatives, The more... & able to', href: 'unit-12-robots.html#nang-cao' }
+      ];
+
+      function renderNshmGrid(list, mountId, tasks) {
+        var box = document.getElementById(mountId);
+        if (!box) return 0;
+        var doneSum = 0;
+        box.innerHTML = list.map(function (u) {
+          var uDone = 0;
+          for (var i = 1; i <= 3; i++) {
+            if (tasks['adv-' + u.id + '-adv-' + i] || tasks['adv-' + u.id + '-' + (i - 1)]) uDone++;
+          }
+          doneSum += uDone;
+          var badgeColor = uDone >= 3 ? 'var(--ok)' : 'var(--sub-nangcao)';
+          return (
+            '<a href="' + u.href + '" class="khtn-surface-soft rounded-xl px-3.5 py-3 min-h-[44px] flex items-center justify-between gap-2 hover:border-amber-600 min-w-0" style="border: 1px solid var(--border); border-left: 3px solid var(--sub-nangcao);">' +
+              '<div class="min-w-0">' +
+                '<div class="text-sm font-extrabold" style="color: var(--sub-nangcao);">🚀 ' + u.code + '</div>' +
+                '<div class="text-sm khtn-muted truncate">' + u.topic + '</div>' +
+              '</div>' +
+              '<span class="text-sm font-extrabold khtn-nums shrink-0" style="color: ' + badgeColor + ';">' + uDone + '/3' + (uDone >= 3 ? ' ✓' : ' →') + '</span>' +
+            '</a>'
+          );
+        }).join('');
+        return doneSum;
+      }
+
       function initHome() {
         var s1 = renderCards(UNITS_T1, 'gridTap1', 'var(--sub-tap1)');
         var s2 = renderCards(UNITS_T2, 'gridTap2', 'var(--sub-tap2)');
@@ -231,13 +300,31 @@
         var api = window.SubjectProgress;
         var allProg = api ? api.getAll() : { hk1Tasks: {}, exams: {}, lastVisited: null };
         var tasks = allProg.hk1Tasks || {};
+        var q1Done = renderNshmGrid(NSHM_Q1, 'gridNshmQ1', tasks);
+        var q2Done = renderNshmGrid(NSHM_Q2, 'gridNshmQ2', tasks);
         var lessonsDone = 0;
-        var advDone = 0;
+        var advDone = q1Done + q2Done;
         Object.keys(tasks).forEach(function (k) {
           if (!tasks[k]) return;
           if (k.indexOf('lesson-u') === 0) lessonsDone++;
-          else if (k.indexOf('adv-u') === 0) advDone++;
         });
+        var nshmTotalEl = document.getElementById('homeNshmCount');
+        var nshmQ1El = document.getElementById('nshmQ1Count');
+        var nshmQ2El = document.getElementById('nshmQ2Count');
+        if (nshmTotalEl) nshmTotalEl.textContent = advDone + ' / 36 chiêu ✓';
+        if (nshmQ1El) nshmQ1El.textContent = q1Done + ' / 18 chiêu ✓';
+        if (nshmQ2El) nshmQ2El.textContent = q2Done + ' / 18 chiêu ✓';
+
+        var jumpNshm = document.getElementById('homeJumpNshmBtn');
+        if (jumpNshm) {
+          jumpNshm.addEventListener('click', function (e) {
+            var sec = document.getElementById('sec-nangcao');
+            if (sec && sec.scrollIntoView) {
+              e.preventDefault();
+              sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
+        }
         var bestExam = allProg.exams && allProg.exams.ta6 ? allProg.exams.ta6.best : null;
 
         var pct = Math.min(100, Math.round((totalStars / 60) * 100));

@@ -9,11 +9,11 @@
 
 | STT | Chủ đề / Phân môn | Tên sản phẩm / Bài học | File nguồn | Trạng thái | Ghi chú |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| 1 | Hạ tầng | Cổng Học Tập Tiếng Anh 6 | [index.html](index.html) | ✅ PASS v4.3 | 281 dòng · Mindmap 12 Units SVG · Quick Lesson Picker · Tiến độ sống |
+| 1 | Hạ tầng | Cổng Học Tập Tiếng Anh 6 | [index.html](index.html) | ✅ PASS v4.3 | Mindmap 12 Units SVG · Quick Lesson Picker (36 bài) · Kho Nâng cao NSHM Q1 & Q2 (`#sec-nangcao`) · Tiến độ sống |
 | 2 | Hạ tầng | Giao diện Warm Interactive Lab v4.3 | [assets/theme-warm-lab.css](assets/theme-warm-lab.css) | ✅ Sẵn sàng | 4 mạch màu WCAG AA (`tap-1`, `tap-2`, `--sub-nangcao`, `on-thi`) + `.en-tts-chip` |
 | 3 | **Bản đồ Bóc tách 5 Tầng v4.3** | Thiết kế tổng thể 12 Unit (SGK + NSHM) cho Giai đoạn 3 | [00-mo-dau/CURRICULUM-MAP.md](00-mo-dau/CURRICULUM-MAP.md) | ✅ Sẵn sàng | 36 mục Ôn 5 phút, 12 Lab SVG, 36 chiêu NSHM 9–10đ *(chặn `.gitignore`)* |
 | 4 | Hạ tầng | Thư viện dùng chung (Dark Mode + TTS + Progress) | [assets/common.js](assets/common.js) | ✅ Sẵn sàng | Theme `tieng_anh_6_theme`, Progress `tienganh6_progress_v1`, TTS `vi-VN` & `en-US` |
-| 5 | Hạ tầng | Động cơ Cây Tri Thức Atlas v4.3 | [assets/atlas-nav.js](assets/atlas-nav.js) · [assets/atlas-data.js](assets/atlas-data.js) | ✅ Sẵn sàng | 6 môn 6A03, 12 Units (5 lá/Unit), `lessonsIndex` 36 mục (lọc Tập 1 / Tập 2) |
+| 5 | Hạ tầng | Động cơ Cây Tri Thức Atlas v4.3 | [assets/atlas-nav.js](assets/atlas-nav.js) · [assets/atlas-data.js](assets/atlas-data.js) | ✅ Sẵn sàng | Chuẩn *1 Nguồn Dữ Liệu — 2 Cửa Vào*: 6 môn 6A03 · 12 Units (4 lá/Unit) + nhánh **🚀 Nâng cao NSHM (Q1 & Q2)** · Quick Picker 36 bài + Ctrl+K 12 chuyên đề NSHM · `legacyHashMap` đủ 13 trang |
 | 6 | Hạ tầng | Động cơ Chương dùng chung v4.3 | [assets/chapter-engine.js](assets/chapter-engine.js) | ✅ Sẵn sàng | 4 chặng + Ôn 5 phút 5 mảnh + `[data-en-tts]` (`en-US`) + `TA6_CHAPTER_ADV` |
 | 7 | Hạ tầng | Quy tắc Fast-Path & GitHub Issues | [GEMINI.md](GEMINI.md) | ✅ Sẵn sàng | 6 quy tắc tối ưu tốc độ & bảo vệ bản quyền chuẩn v4.3 |
 | 8 | Tập 1 | Unit 1 · My New School (SGK + NSHM Q1) | [unit-01-my-new-school.html](unit-01-my-new-school.html) · [u01-data.js](assets/data/u01-data.js) · [u01-adv.js](assets/data/adv/u01-adv.js) | ✅ PASS v4.3 | 257 dòng · 3 bài 5 phút · Lab Hiện tại đơn SVG · 3 chiêu NSHM |
